@@ -7,136 +7,96 @@
     <language>zh-CN</language>
     <generator>github-trending-rss/1.0.0</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Fri, 04 Dec 2026 00:18:39 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:42:10 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <atom:link rel="self" type="application/rss+xml" href="https://raw.githubusercontent.com/naier007/github-trending-rss/main/feed.xml"/>
     <item>
-      <title>elementalsouls/Claude-BugHunter</title>
-      <link>https://github.com/elementalsouls/Claude-BugHunter</link>
-      <guid isPermaLink="true">https://github.com/elementalsouls/Claude-BugHunter</guid>
-      <pubDate>Fri, 04 Dec 2026 00:18:39 GMT</pubDate>
-      <description>claude bughunter — +1,422 stars today · 34,436 stars · 3,367 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;claude bughunter&lt;/p&gt;&lt;p&gt;🔥 +1,422 stars today · ⭐ &lt;b&gt;34,436&lt;/b&gt; stars · 🍴 &lt;b&gt;3,367&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/elementalsouls/Claude-BugHunter&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>mattpocock/skills</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <guid isPermaLink="true">https://github.com/mattpocock/skills</guid>
+      <pubDate>Sat, 05 Dec 2026 06:42:10 GMT</pubDate>
+      <description>&lt;p &lt;a href=&quot;https://www.aihero.dev/s/skills newsletter&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://res.cloudinary.com/total typescript/image/upload/v1777382277/skills repo dark 2x.png&quot; — +694 stars today · 339,773 stars · 28,748 forks · Language: Shell</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p &amp;lt;a href=&amp;quot;https://www.aihero.dev/s/skills newsletter&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;https://res.cloudinary.com/total typescript/image/upload/v1777382277/skills repo dark 2x.png&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +694 stars today · ⭐ &lt;b&gt;339,773&lt;/b&gt; stars · 🍴 &lt;b&gt;28,748&lt;/b&gt; forks · &lt;b&gt;Shell&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/mattpocock/skills&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>firecrawl/firecrawl</title>
-      <link>https://github.com/firecrawl/firecrawl</link>
-      <guid isPermaLink="true">https://github.com/firecrawl/firecrawl</guid>
-      <pubDate>Fri, 04 Dec 2026 00:18:39 GMT</pubDate>
-      <description>&lt;h3 align=&quot;center&quot; &lt;a name=&quot;readme top&quot; &lt;/a &lt;img src=&quot;https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawl logo.png&quot; height=&quot;200&quot; &lt;/h3 — +966 stars today · 216,241 stars · 11,537 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;&amp;lt;h3 align=&amp;quot;center&amp;quot; &amp;lt;a name=&amp;quot;readme top&amp;quot; &amp;lt;/a &amp;lt;img src=&amp;quot;https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawl logo.png&amp;quot; height=&amp;quot;200&amp;quot; &amp;lt;/h3&lt;/p&gt;&lt;p&gt;🔥 +966 stars today · ⭐ &lt;b&gt;216,241&lt;/b&gt; stars · 🍴 &lt;b&gt;11,537&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/firecrawl/firecrawl&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>obra/superpowers</title>
-      <link>https://github.com/obra/superpowers</link>
-      <guid isPermaLink="true">https://github.com/obra/superpowers</guid>
-      <pubDate>Fri, 04 Dec 2026 00:18:39 GMT</pubDate>
-      <description>Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents How it works Commercial Services Getting Started — +904 stars today · 332,250 stars · 29,728 forks · Language: Shell</description>
-      <content:encoded>&lt;p&gt;Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents How it works Commercial Services Getting Started&lt;/p&gt;&lt;p&gt;🔥 +904 stars today · ⭐ &lt;b&gt;332,250&lt;/b&gt; stars · 🍴 &lt;b&gt;29,728&lt;/b&gt; forks · &lt;b&gt;Shell&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/obra/superpowers&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>XiaoYouChR/Ghost-Downloader-3</title>
-      <link>https://github.com/XiaoYouChR/Ghost-Downloader-3</link>
-      <guid isPermaLink="true">https://github.com/XiaoYouChR/Ghost-Downloader-3</guid>
-      <pubDate>Fri, 04 Dec 2026 00:18:39 GMT</pubDate>
-      <description>&lt;h4 align=&quot;right&quot; &lt;a href=&quot;README zh.md&quot; 简体中文&lt;/a English &lt;/h4 &lt;table &lt;thead &lt;tr — +833 stars today · 24,256 stars · 1,715 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;h4 align=&amp;quot;right&amp;quot; &amp;lt;a href=&amp;quot;README zh.md&amp;quot; 简体中文&amp;lt;/a English &amp;lt;/h4 &amp;lt;table &amp;lt;thead &amp;lt;tr&lt;/p&gt;&lt;p&gt;🔥 +833 stars today · ⭐ &lt;b&gt;24,256&lt;/b&gt; stars · 🍴 &lt;b&gt;1,715&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/XiaoYouChR/Ghost-Downloader-3&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>cathrynlavery/diagram-design</title>
-      <link>https://github.com/cathrynlavery/diagram-design</link>
-      <guid isPermaLink="true">https://github.com/cathrynlavery/diagram-design</guid>
-      <pubDate>Fri, 04 Dec 2026 00:18:39 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;h1 &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/hero/hero dark.webp&quot; &lt;img alt=&quot;Diagram Design. Editorial diagrams your designer won't hate.&quot; src=&quot;docs/hero/hero light.webp&quot; &lt;/picture — +759 stars today · 78,567 stars · 5,463 forks · Language: HTML</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;h1 &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;docs/hero/hero dark.webp&amp;quot; &amp;lt;img alt=&amp;quot;Diagram Design. Editorial diagrams your designer won&amp;#x27;t hate.&amp;quot; src=&amp;quot;docs/hero/hero light.webp&amp;quot; &amp;lt;/picture&lt;/p&gt;&lt;p&gt;🔥 +759 stars today · ⭐ &lt;b&gt;78,567&lt;/b&gt; stars · 🍴 &lt;b&gt;5,463&lt;/b&gt; forks · &lt;b&gt;HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/cathrynlavery/diagram-design&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>zhouxiaoka/autoclip</title>
-      <link>https://github.com/zhouxiaoka/autoclip</link>
-      <guid isPermaLink="true">https://github.com/zhouxiaoka/autoclip</guid>
-      <pubDate>Fri, 04 Dec 2026 00:18:39 GMT</pubDate>
-      <description>&lt;! mcp name: io.github.zhouxiaoka/autoclip mcp &lt;div align=&quot;center&quot; &lt;img src=&quot;src tauri/icons/128x128.png&quot; alt=&quot;AutoClip&quot; width=&quot;76&quot; height=&quot;76&quot; AutoClip Turn any video, link, or live stream into ready to post clips. — +694 stars today · 21,560 stars · 2,988 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;! mcp name: io.github.zhouxiaoka/autoclip mcp &amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;src tauri/icons/128x128.png&amp;quot; alt=&amp;quot;AutoClip&amp;quot; width=&amp;quot;76&amp;quot; height=&amp;quot;76&amp;quot; AutoClip Turn any video, link, or live stream into ready to post clips.&lt;/p&gt;&lt;p&gt;🔥 +694 stars today · ⭐ &lt;b&gt;21,560&lt;/b&gt; stars · 🍴 &lt;b&gt;2,988&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/zhouxiaoka/autoclip&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>mvanhorn/last30days-skill</title>
-      <link>https://github.com/mvanhorn/last30days-skill</link>
-      <guid isPermaLink="true">https://github.com/mvanhorn/last30days-skill</guid>
-      <pubDate>Fri, 04 Dec 2026 00:18:39 GMT</pubDate>
-      <description>/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية فارسی Türkçe Tiếng Việt Русский Українська &lt;p align=&quot;center&quot; &lt;img src=&quot;media/pr assets/last30days ad.gif&quot; width=&quot;720&quot; alt=&quot;last30days the 1 agentic social search engine that searches people, not editors&quot; / &lt;/p — +689 stars today · 80,214 stars · 7,390 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية فارسی Türkçe Tiếng Việt Русский Українська &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;media/pr assets/last30days ad.gif&amp;quot; width=&amp;quot;720&amp;quot; alt=&amp;quot;last30days the 1 agentic social search engine that searches people, not editors&amp;quot; / &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +689 stars today · ⭐ &lt;b&gt;80,214&lt;/b&gt; stars · 🍴 &lt;b&gt;7,390&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/mvanhorn/last30days-skill&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>HKUDS/CLI-Anything</title>
-      <link>https://github.com/HKUDS/CLI-Anything</link>
-      <guid isPermaLink="true">https://github.com/HKUDS/CLI-Anything</guid>
-      <pubDate>Fri, 04 Dec 2026 00:18:39 GMT</pubDate>
-      <description>&lt;h1 align=&quot;center&quot; &lt;img src=&quot;assets/icon.png&quot; alt=&quot;&quot; width=&quot;64&quot; style=&quot;vertical align: middle;&quot; &amp;nbsp; CLI Anything: Making ALL Software Agent Native&lt;/h1 &lt;div align=&quot;center&quot; — +585 stars today · 70,536 stars · 6,614 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;assets/icon.png&amp;quot; alt=&amp;quot;&amp;quot; width=&amp;quot;64&amp;quot; style=&amp;quot;vertical align: middle;&amp;quot; &amp;amp;nbsp; CLI Anything: Making ALL Software Agent Native&amp;lt;/h1 &amp;lt;div align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +585 stars today · ⭐ &lt;b&gt;70,536&lt;/b&gt; stars · 🍴 &lt;b&gt;6,614&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/HKUDS/CLI-Anything&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>jingyaogong/minimind</title>
-      <link>https://github.com/jingyaogong/minimind</link>
-      <guid isPermaLink="true">https://github.com/jingyaogong/minimind</guid>
-      <pubDate>Fri, 04 Dec 2026 00:18:39 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;/div &lt;div align=&quot;center&quot; ![GitHub Repo stars](https://github.com/jingyaogong/minimind/stargazers) ![GitHub Code License](LICENSE) ![GitHub last commit](https://github.com/jingyaogong/minimind/commits/master) — +513 stars today · 75,274 stars · 9,974 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;/div &amp;lt;div align=&amp;quot;center&amp;quot; ![GitHub Repo stars](https://github.com/jingyaogong/minimind/stargazers) ![GitHub Code License](LICENSE) ![GitHub last commit](https://github.com/jingyaogong/minimind/commits/master)&lt;/p&gt;&lt;p&gt;🔥 +513 stars today · ⭐ &lt;b&gt;75,274&lt;/b&gt; stars · 🍴 &lt;b&gt;9,974&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/jingyaogong/minimind&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>google-labs-code/stitch-skills</title>
-      <link>https://github.com/google-labs-code/stitch-skills</link>
-      <guid isPermaLink="true">https://github.com/google-labs-code/stitch-skills</guid>
-      <pubDate>Fri, 04 Dec 2026 00:18:39 GMT</pubDate>
-      <description>Stitch Design Skills A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode. Prerequisites — +490 stars today · 16,113 stars · 1,846 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;Stitch Design Skills A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode. Prerequisites&lt;/p&gt;&lt;p&gt;🔥 +490 stars today · ⭐ &lt;b&gt;16,113&lt;/b&gt; stars · 🍴 &lt;b&gt;1,846&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/google-labs-code/stitch-skills&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>toeverything/AFFiNE</title>
-      <link>https://github.com/toeverything/AFFiNE</link>
-      <guid isPermaLink="true">https://github.com/toeverything/AFFiNE</guid>
-      <pubDate>Fri, 04 Dec 2026 00:18:39 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;h1 style=&quot;border bottom: none&quot; &lt;b &lt;a href=&quot;https://affine.pro&quot; AFFiNE.Pro&lt;/a &lt;/b &lt;br / Write, Draw and Plan All at Once &lt;br &lt;/h1 — +446 stars today · 82,137 stars · 6,167 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;h1 style=&amp;quot;border bottom: none&amp;quot; &amp;lt;b &amp;lt;a href=&amp;quot;https://affine.pro&amp;quot; AFFiNE.Pro&amp;lt;/a &amp;lt;/b &amp;lt;br / Write, Draw and Plan All at Once &amp;lt;br &amp;lt;/h1&lt;/p&gt;&lt;p&gt;🔥 +446 stars today · ⭐ &lt;b&gt;82,137&lt;/b&gt; stars · 🍴 &lt;b&gt;6,167&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/toeverything/AFFiNE&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>mjmirza/app-store-compliance</title>
-      <link>https://github.com/mjmirza/app-store-compliance</link>
-      <guid isPermaLink="true">https://github.com/mjmirza/app-store-compliance</guid>
-      <pubDate>Fri, 04 Dec 2026 00:18:39 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;assets/apple.png&quot; alt=&quot;Apple&quot; height=&quot;64&quot; / &amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;img src=&quot;assets/android.png&quot; alt=&quot;Android&quot; height=&quot;64&quot; / App Store Compliance Playbook — +402 stars today · 10,952 stars · 890 forks · Language: Shell</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;assets/apple.png&amp;quot; alt=&amp;quot;Apple&amp;quot; height=&amp;quot;64&amp;quot; / &amp;amp;nbsp;&amp;amp;nbsp;&amp;amp;nbsp;&amp;lt;img src=&amp;quot;assets/android.png&amp;quot; alt=&amp;quot;Android&amp;quot; height=&amp;quot;64&amp;quot; / App Store Compliance Playbook&lt;/p&gt;&lt;p&gt;🔥 +402 stars today · ⭐ &lt;b&gt;10,952&lt;/b&gt; stars · 🍴 &lt;b&gt;890&lt;/b&gt; forks · &lt;b&gt;Shell&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/mjmirza/app-store-compliance&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Tracer-Cloud/opensre</title>
-      <link>https://github.com/Tracer-Cloud/opensre</link>
-      <guid isPermaLink="true">https://github.com/Tracer-Cloud/opensre</guid>
-      <pubDate>Fri, 04 Dec 2026 00:18:39 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;p align=&quot;center&quot; &lt;img src=&quot;docs/logo/opensre logo white.svg&quot; alt=&quot;OpenSRE&quot; width=&quot;360&quot; / &lt;/p &lt;h1 OpenSRE: The open source agent for CI/CD reliability&lt;/h1 — +365 stars today · 18,023 stars · 2,422 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;docs/logo/opensre logo white.svg&amp;quot; alt=&amp;quot;OpenSRE&amp;quot; width=&amp;quot;360&amp;quot; / &amp;lt;/p &amp;lt;h1 OpenSRE: The open source agent for CI/CD reliability&amp;lt;/h1&lt;/p&gt;&lt;p&gt;🔥 +365 stars today · ⭐ &lt;b&gt;18,023&lt;/b&gt; stars · 🍴 &lt;b&gt;2,422&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Tracer-Cloud/opensre&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>andrewyng/openworker</title>
+      <link>https://github.com/andrewyng/openworker</link>
+      <guid isPermaLink="true">https://github.com/andrewyng/openworker</guid>
+      <pubDate>Sat, 05 Dec 2026 06:42:10 GMT</pubDate>
+      <description>&lt;h1 align=&quot;center&quot; OpenWorker&lt;/h1 &lt;p align=&quot;center&quot; &lt;strong A Desktop App for everyday work.&lt;br A Harness SDK to power your AI ideas.&lt;/strong &lt;/p — +297 stars today · 20,529 stars · 2,979 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; OpenWorker&amp;lt;/h1 &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;strong A Desktop App for everyday work.&amp;lt;br A Harness SDK to power your AI ideas.&amp;lt;/strong &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +297 stars today · ⭐ &lt;b&gt;20,529&lt;/b&gt; stars · 🍴 &lt;b&gt;2,979&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/andrewyng/openworker&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>cursor/plugins</title>
       <link>https://github.com/cursor/plugins</link>
       <guid isPermaLink="true">https://github.com/cursor/plugins</guid>
-      <pubDate>Fri, 04 Dec 2026 00:18:39 GMT</pubDate>
-      <description>Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor plugin/plugin.json manifest. Plugins name Plugin Author Category description (from marketplace) : : : : : — +290 stars today · 21,369 stars · 2,532 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor plugin/plugin.json manifest. Plugins name Plugin Author Category description (from marketplace) : : : : :&lt;/p&gt;&lt;p&gt;🔥 +290 stars today · ⭐ &lt;b&gt;21,369&lt;/b&gt; stars · 🍴 &lt;b&gt;2,532&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/cursor/plugins&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Sat, 05 Dec 2026 06:42:10 GMT</pubDate>
+      <description>Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor plugin/plugin.json manifest. Plugins name Plugin Author Category description (from marketplace) : : : : : — +279 stars today · 21,719 stars · 2,654 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor plugin/plugin.json manifest. Plugins name Plugin Author Category description (from marketplace) : : : : :&lt;/p&gt;&lt;p&gt;🔥 +279 stars today · ⭐ &lt;b&gt;21,719&lt;/b&gt; stars · 🍴 &lt;b&gt;2,654&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/cursor/plugins&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>openvinotoolkit/openvino</title>
-      <link>https://github.com/openvinotoolkit/openvino</link>
-      <guid isPermaLink="true">https://github.com/openvinotoolkit/openvino</guid>
-      <pubDate>Fri, 04 Dec 2026 00:18:39 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;https://storage.openvinotoolkit.org/assets/branding/openvino logo transparent white outline.svg&quot; width=&quot;400px&quot; alt=&quot;OpenVINO&quot; &lt;h3 align=&quot;center&quot; Open source software toolkit for optimizing and deploying deep learning models. &lt;/h3 &lt;p align=&quot;center&quot; — +126 stars today · 13,739 stars · 4,052 forks · Language: C++</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;https://storage.openvinotoolkit.org/assets/branding/openvino logo transparent white outline.svg&amp;quot; width=&amp;quot;400px&amp;quot; alt=&amp;quot;OpenVINO&amp;quot; &amp;lt;h3 align=&amp;quot;center&amp;quot; Open source software toolkit for optimizing and deploying deep learning models. &amp;lt;/h3 &amp;lt;p align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +126 stars today · ⭐ &lt;b&gt;13,739&lt;/b&gt; stars · 🍴 &lt;b&gt;4,052&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/openvinotoolkit/openvino&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>thesysdev/openui</title>
+      <link>https://github.com/thesysdev/openui</link>
+      <guid isPermaLink="true">https://github.com/thesysdev/openui</guid>
+      <pubDate>Sat, 05 Dec 2026 06:42:10 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://www.openui.com&quot; target=&quot; blank&quot; rel=&quot;noopener noreferrer&quot; &lt;img src=&quot;./assets/banner.png&quot; alt=&quot;OpenUI The Open Standard for Generative UI&quot; width=&quot;100%&quot; — +231 stars today · 17,430 stars · 1,218 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://www.openui.com&amp;quot; target=&amp;quot; blank&amp;quot; rel=&amp;quot;noopener noreferrer&amp;quot; &amp;lt;img src=&amp;quot;./assets/banner.png&amp;quot; alt=&amp;quot;OpenUI The Open Standard for Generative UI&amp;quot; width=&amp;quot;100%&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +231 stars today · ⭐ &lt;b&gt;17,430&lt;/b&gt; stars · 🍴 &lt;b&gt;1,218&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/thesysdev/openui&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>nginx/nginx</title>
-      <link>https://github.com/nginx/nginx</link>
-      <guid isPermaLink="true">https://github.com/nginx/nginx</guid>
-      <pubDate>Fri, 04 Dec 2026 00:18:39 GMT</pubDate>
-      <description>&lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://github.com/user attachments/assets/9335b488 ffcc 4157 8364 2370a0b70ad0&quot; &lt;source media=&quot;(prefers color scheme: light)&quot; srcset=&quot;https://github.com/user attachments/assets/3a7eeb08 1133 47f5 859c fad4f5a6a013&quot; — +119 stars today · 34,351 stars · 8,696 forks · Language: C</description>
-      <content:encoded>&lt;p&gt;&amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;https://github.com/user attachments/assets/9335b488 ffcc 4157 8364 2370a0b70ad0&amp;quot; &amp;lt;source media=&amp;quot;(prefers color scheme: light)&amp;quot; srcset=&amp;quot;https://github.com/user attachments/assets/3a7eeb08 1133 47f5 859c fad4f5a6a013&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +119 stars today · ⭐ &lt;b&gt;34,351&lt;/b&gt; stars · 🍴 &lt;b&gt;8,696&lt;/b&gt; forks · &lt;b&gt;C&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/nginx/nginx&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>TauricResearch/TradingAgents</title>
+      <link>https://github.com/TauricResearch/TradingAgents</link>
+      <guid isPermaLink="true">https://github.com/TauricResearch/TradingAgents</guid>
+      <pubDate>Sat, 05 Dec 2026 06:42:10 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://tauric.ai/&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;assets/tauric logo dark.svg&quot; &lt;img src=&quot;assets/tauric logo.svg&quot; alt=&quot;Tauric Research&quot; width=&quot;60%&quot; &lt;/picture — +215 stars today · 125,289 stars · 23,952 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://tauric.ai/&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;assets/tauric logo dark.svg&amp;quot; &amp;lt;img src=&amp;quot;assets/tauric logo.svg&amp;quot; alt=&amp;quot;Tauric Research&amp;quot; width=&amp;quot;60%&amp;quot; &amp;lt;/picture&lt;/p&gt;&lt;p&gt;🔥 +215 stars today · ⭐ &lt;b&gt;125,289&lt;/b&gt; stars · 🍴 &lt;b&gt;23,952&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/TauricResearch/TradingAgents&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>ChromeDevTools/chrome-devtools-mcp</title>
+      <link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link>
+      <guid isPermaLink="true">https://github.com/ChromeDevTools/chrome-devtools-mcp</guid>
+      <pubDate>Sat, 05 Dec 2026 06:42:10 GMT</pubDate>
+      <description>Chrome DevTools for agents ![npm chrome devtools mcp package](https://npmjs.org/package/chrome devtools mcp) Chrome DevTools for agents ( chrome devtools mcp ) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a — +158 stars today · 60,697 stars · 4,935 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;Chrome DevTools for agents ![npm chrome devtools mcp package](https://npmjs.org/package/chrome devtools mcp) Chrome DevTools for agents ( chrome devtools mcp ) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a&lt;/p&gt;&lt;p&gt;🔥 +158 stars today · ⭐ &lt;b&gt;60,697&lt;/b&gt; stars · 🍴 &lt;b&gt;4,935&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ChromeDevTools/chrome-devtools-mcp&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>ravindu644/Droidspaces-OSS</title>
+      <link>https://github.com/ravindu644/Droidspaces-OSS</link>
+      <guid isPermaLink="true">https://github.com/ravindu644/Droidspaces-OSS</guid>
+      <pubDate>Sat, 05 Dec 2026 06:42:10 GMT</pubDate>
+      <description>English 简体中文 &lt;img src=&quot;Documentation/resources/readme/hero.png&quot; alt=&quot;Real Linux on Android, systemd and all. Droidspaces runs full Linux distributions directly on your phone's own kernel.&quot; width=&quot;100%&quot; ![Latest release](https://github.com/ravindu644/Droidspaces OSS/releases/latest) — +135 stars today · 3,179 stars · 388 forks · Language: Kotlin</description>
+      <content:encoded>&lt;p&gt;English 简体中文 &amp;lt;img src=&amp;quot;Documentation/resources/readme/hero.png&amp;quot; alt=&amp;quot;Real Linux on Android, systemd and all. Droidspaces runs full Linux distributions directly on your phone&amp;#x27;s own kernel.&amp;quot; width=&amp;quot;100%&amp;quot; ![Latest release](https://github.com/ravindu644/Droidspaces OSS/releases/latest)&lt;/p&gt;&lt;p&gt;🔥 +135 stars today · ⭐ &lt;b&gt;3,179&lt;/b&gt; stars · 🍴 &lt;b&gt;388&lt;/b&gt; forks · &lt;b&gt;Kotlin&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ravindu644/Droidspaces-OSS&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Infisical/infisical</title>
+      <link>https://github.com/Infisical/infisical</link>
+      <guid isPermaLink="true">https://github.com/Infisical/infisical</guid>
+      <pubDate>Sat, 05 Dec 2026 06:42:10 GMT</pubDate>
+      <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;/img/logoname white.svg&quot; &lt;img width=&quot;300&quot; src=&quot;/img/logoname black.svg&quot; alt=&quot;infisical&quot; &lt;/picture &lt;/h1 — +66 stars today · 31,482 stars · 2,595 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;/img/logoname white.svg&amp;quot; &amp;lt;img width=&amp;quot;300&amp;quot; src=&amp;quot;/img/logoname black.svg&amp;quot; alt=&amp;quot;infisical&amp;quot; &amp;lt;/picture &amp;lt;/h1&lt;/p&gt;&lt;p&gt;🔥 +66 stars today · ⭐ &lt;b&gt;31,482&lt;/b&gt; stars · 🍴 &lt;b&gt;2,595&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Infisical/infisical&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Universidade-Livre/ciencia-da-computacao</title>
+      <link>https://github.com/Universidade-Livre/ciencia-da-computacao</link>
+      <guid isPermaLink="true">https://github.com/Universidade-Livre/ciencia-da-computacao</guid>
+      <pubDate>Sat, 05 Dec 2026 06:42:10 GMT</pubDate>
+      <description>&lt;! MIT License Copyright (c) 2021 Universidade Brasileira Livre Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal in the Software without restriction, including without limitation the rights — +59 stars today · 21,356 stars · 1,759 forks</description>
+      <content:encoded>&lt;p&gt;&amp;lt;! MIT License Copyright (c) 2021 Universidade Brasileira Livre Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &amp;quot;Software&amp;quot;), to deal in the Software without restriction, including without limitation the rights&lt;/p&gt;&lt;p&gt;🔥 +59 stars today · ⭐ &lt;b&gt;21,356&lt;/b&gt; stars · 🍴 &lt;b&gt;1,759&lt;/b&gt; forks&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Universidade-Livre/ciencia-da-computacao&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>bitcoin/bitcoin</title>
+      <link>https://github.com/bitcoin/bitcoin</link>
+      <guid isPermaLink="true">https://github.com/bitcoin/bitcoin</guid>
+      <pubDate>Sat, 05 Dec 2026 06:42:10 GMT</pubDate>
+      <description>Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core? — +49 stars today · 91,111 stars · 39,560 forks · Language: C++</description>
+      <content:encoded>&lt;p&gt;Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core?&lt;/p&gt;&lt;p&gt;🔥 +49 stars today · ⭐ &lt;b&gt;91,111&lt;/b&gt; stars · 🍴 &lt;b&gt;39,560&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/bitcoin/bitcoin&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>BitterSecurity/Decepticon</title>
+      <link>https://github.com/BitterSecurity/Decepticon</link>
+      <guid isPermaLink="true">https://github.com/BitterSecurity/Decepticon</guid>
+      <pubDate>Sat, 05 Dec 2026 06:42:10 GMT</pubDate>
+      <description>![English](README.md) ![한국어](README KO.md) &lt;div align=&quot;center&quot; &lt;img src=&quot;assets/logo banner.png&quot; alt=&quot;Decepticon Logo&quot; &lt;/div &lt;h1 align=&quot;center&quot; Decepticon — Autonomous Red Team Agent&lt;/h1 — +28 stars today · 7,312 stars · 1,475 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;![English](README.md) ![한국어](README KO.md) &amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;assets/logo banner.png&amp;quot; alt=&amp;quot;Decepticon Logo&amp;quot; &amp;lt;/div &amp;lt;h1 align=&amp;quot;center&amp;quot; Decepticon — Autonomous Red Team Agent&amp;lt;/h1&lt;/p&gt;&lt;p&gt;🔥 +28 stars today · ⭐ &lt;b&gt;7,312&lt;/b&gt; stars · 🍴 &lt;b&gt;1,475&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/BitterSecurity/Decepticon&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
