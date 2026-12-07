@@ -7,120 +7,104 @@
     <language>zh-CN</language>
     <generator>github-trending-rss/1.0.0</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Sun, 06 Dec 2026 06:29:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:58:21 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <atom:link rel="self" type="application/rss+xml" href="https://raw.githubusercontent.com/naier007/github-trending-rss/main/feed.xml"/>
     <item>
-      <title>VoltAgent/awesome-design-md</title>
-      <link>https://github.com/VoltAgent/awesome-design-md</link>
-      <guid isPermaLink="true">https://github.com/VoltAgent/awesome-design-md</guid>
-      <pubDate>Sun, 06 Dec 2026 06:29:10 GMT</pubDate>
-      <description>&lt;a href=&quot;https://github.com/VoltAgent/voltagent&quot; &lt;img width=&quot;1500&quot; alt=&quot;claude skills&quot; src=&quot;https://cdn.voltagent.dev/awesome repo/logo.json.svg&quot; / &lt;/a &lt;br/ &lt;br/ &lt;div align=&quot;center&quot; — +1,600 stars today · 135,097 stars · 14,844 forks</description>
-      <content:encoded>&lt;p&gt;&amp;lt;a href=&amp;quot;https://github.com/VoltAgent/voltagent&amp;quot; &amp;lt;img width=&amp;quot;1500&amp;quot; alt=&amp;quot;claude skills&amp;quot; src=&amp;quot;https://cdn.voltagent.dev/awesome repo/logo.json.svg&amp;quot; / &amp;lt;/a &amp;lt;br/ &amp;lt;br/ &amp;lt;div align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +1,600 stars today · ⭐ &lt;b&gt;135,097&lt;/b&gt; stars · 🍴 &lt;b&gt;14,844&lt;/b&gt; forks&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/VoltAgent/awesome-design-md&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>mattpocock/skills</title>
-      <link>https://github.com/mattpocock/skills</link>
-      <guid isPermaLink="true">https://github.com/mattpocock/skills</guid>
-      <pubDate>Sun, 06 Dec 2026 06:29:10 GMT</pubDate>
-      <description>&lt;p &lt;a href=&quot;https://www.aihero.dev/s/skills newsletter&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://res.cloudinary.com/total typescript/image/upload/v1777382277/skills repo dark 2x.png&quot; — +1,125 stars today · 340,673 stars · 28,912 forks · Language: Shell</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p &amp;lt;a href=&amp;quot;https://www.aihero.dev/s/skills newsletter&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;https://res.cloudinary.com/total typescript/image/upload/v1777382277/skills repo dark 2x.png&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +1,125 stars today · ⭐ &lt;b&gt;340,673&lt;/b&gt; stars · 🍴 &lt;b&gt;28,912&lt;/b&gt; forks · &lt;b&gt;Shell&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/mattpocock/skills&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>thesysdev/openui</title>
-      <link>https://github.com/thesysdev/openui</link>
-      <guid isPermaLink="true">https://github.com/thesysdev/openui</guid>
-      <pubDate>Sun, 06 Dec 2026 06:29:10 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://www.openui.com&quot; target=&quot; blank&quot; rel=&quot;noopener noreferrer&quot; &lt;img src=&quot;./assets/banner.png&quot; alt=&quot;OpenUI The Open Standard for Generative UI&quot; width=&quot;100%&quot; — +964 stars today · 18,459 stars · 1,350 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://www.openui.com&amp;quot; target=&amp;quot; blank&amp;quot; rel=&amp;quot;noopener noreferrer&amp;quot; &amp;lt;img src=&amp;quot;./assets/banner.png&amp;quot; alt=&amp;quot;OpenUI The Open Standard for Generative UI&amp;quot; width=&amp;quot;100%&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +964 stars today · ⭐ &lt;b&gt;18,459&lt;/b&gt; stars · 🍴 &lt;b&gt;1,350&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/thesysdev/openui&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>RinDig/icm-architect</title>
+      <link>https://github.com/RinDig/icm-architect</link>
+      <guid isPermaLink="true">https://github.com/RinDig/icm-architect</guid>
+      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
+      <description>icm architect — +2,723 stars today · 7,643 stars · 683 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;icm architect&lt;/p&gt;&lt;p&gt;🔥 +2,723 stars today · ⭐ &lt;b&gt;7,643&lt;/b&gt; stars · 🍴 &lt;b&gt;683&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/RinDig/icm-architect&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>Niko1221/Strata</title>
       <link>https://github.com/Niko1221/Strata</link>
       <guid isPermaLink="true">https://github.com/Niko1221/Strata</guid>
-      <pubDate>Sun, 06 Dec 2026 06:29:10 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;app/host/public/brand/strata lockup dark.svg&quot; &lt;img src=&quot;app/host/public/brand/strata lockup light.svg&quot; alt=&quot;Strata&quot; width=&quot;340&quot; &lt;/picture &lt;/p — +804 stars today · 52,285 stars · 6,056 forks · Language: C++</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;app/host/public/brand/strata lockup dark.svg&amp;quot; &amp;lt;img src=&amp;quot;app/host/public/brand/strata lockup light.svg&amp;quot; alt=&amp;quot;Strata&amp;quot; width=&amp;quot;340&amp;quot; &amp;lt;/picture &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +804 stars today · ⭐ &lt;b&gt;52,285&lt;/b&gt; stars · 🍴 &lt;b&gt;6,056&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Niko1221/Strata&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;app/host/public/brand/strata lockup dark.svg&quot; &lt;img src=&quot;app/host/public/brand/strata lockup light.svg&quot; alt=&quot;Strata&quot; width=&quot;340&quot; &lt;/picture &lt;/p — +1,170 stars today · 54,777 stars · 6,324 forks · Language: C++</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;app/host/public/brand/strata lockup dark.svg&amp;quot; &amp;lt;img src=&amp;quot;app/host/public/brand/strata lockup light.svg&amp;quot; alt=&amp;quot;Strata&amp;quot; width=&amp;quot;340&amp;quot; &amp;lt;/picture &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +1,170 stars today · ⭐ &lt;b&gt;54,777&lt;/b&gt; stars · 🍴 &lt;b&gt;6,324&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Niko1221/Strata&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>thesysdev/openui</title>
+      <link>https://github.com/thesysdev/openui</link>
+      <guid isPermaLink="true">https://github.com/thesysdev/openui</guid>
+      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://www.openui.com&quot; target=&quot; blank&quot; rel=&quot;noopener noreferrer&quot; &lt;img src=&quot;./assets/banner.png&quot; alt=&quot;OpenUI The Open Standard for Generative UI&quot; width=&quot;100%&quot; — +1,056 stars today · 19,676 stars · 1,484 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://www.openui.com&amp;quot; target=&amp;quot; blank&amp;quot; rel=&amp;quot;noopener noreferrer&amp;quot; &amp;lt;img src=&amp;quot;./assets/banner.png&amp;quot; alt=&amp;quot;OpenUI The Open Standard for Generative UI&amp;quot; width=&amp;quot;100%&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +1,056 stars today · ⭐ &lt;b&gt;19,676&lt;/b&gt; stars · 🍴 &lt;b&gt;1,484&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/thesysdev/openui&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>Infisical/infisical</title>
       <link>https://github.com/Infisical/infisical</link>
       <guid isPermaLink="true">https://github.com/Infisical/infisical</guid>
-      <pubDate>Sun, 06 Dec 2026 06:29:10 GMT</pubDate>
-      <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;/img/logoname white.svg&quot; &lt;img width=&quot;300&quot; src=&quot;/img/logoname black.svg&quot; alt=&quot;infisical&quot; &lt;/picture &lt;/h1 — +499 stars today · 32,121 stars · 2,731 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;/img/logoname white.svg&amp;quot; &amp;lt;img width=&amp;quot;300&amp;quot; src=&amp;quot;/img/logoname black.svg&amp;quot; alt=&amp;quot;infisical&amp;quot; &amp;lt;/picture &amp;lt;/h1&lt;/p&gt;&lt;p&gt;🔥 +499 stars today · ⭐ &lt;b&gt;32,121&lt;/b&gt; stars · 🍴 &lt;b&gt;2,731&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Infisical/infisical&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Alishahryar1/free-claude-code</title>
-      <link>https://github.com/Alishahryar1/free-claude-code</link>
-      <guid isPermaLink="true">https://github.com/Alishahryar1/free-claude-code</guid>
-      <pubDate>Sun, 06 Dec 2026 06:29:10 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;h1 &lt;picture &lt;source media=&quot;(prefers color scheme: light)&quot; srcset=&quot;assets/free claude code wordmark light.svg&quot; &lt;img src=&quot;assets/free claude code wordmark dark.svg&quot; alt=&quot;Free Claude Code&quot; width=&quot;610&quot; &lt;/picture — +397 stars today · 77,480 stars · 12,107 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;h1 &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: light)&amp;quot; srcset=&amp;quot;assets/free claude code wordmark light.svg&amp;quot; &amp;lt;img src=&amp;quot;assets/free claude code wordmark dark.svg&amp;quot; alt=&amp;quot;Free Claude Code&amp;quot; width=&amp;quot;610&amp;quot; &amp;lt;/picture&lt;/p&gt;&lt;p&gt;🔥 +397 stars today · ⭐ &lt;b&gt;77,480&lt;/b&gt; stars · 🍴 &lt;b&gt;12,107&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Alishahryar1/free-claude-code&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>ChromeDevTools/chrome-devtools-mcp</title>
-      <link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link>
-      <guid isPermaLink="true">https://github.com/ChromeDevTools/chrome-devtools-mcp</guid>
-      <pubDate>Sun, 06 Dec 2026 06:29:10 GMT</pubDate>
-      <description>Chrome DevTools for agents ![npm chrome devtools mcp package](https://npmjs.org/package/chrome devtools mcp) Chrome DevTools for agents ( chrome devtools mcp ) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a — +345 stars today · 61,075 stars · 5,051 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;Chrome DevTools for agents ![npm chrome devtools mcp package](https://npmjs.org/package/chrome devtools mcp) Chrome DevTools for agents ( chrome devtools mcp ) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a&lt;/p&gt;&lt;p&gt;🔥 +345 stars today · ⭐ &lt;b&gt;61,075&lt;/b&gt; stars · 🍴 &lt;b&gt;5,051&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ChromeDevTools/chrome-devtools-mcp&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>bitcoin/bitcoin</title>
-      <link>https://github.com/bitcoin/bitcoin</link>
-      <guid isPermaLink="true">https://github.com/bitcoin/bitcoin</guid>
-      <pubDate>Sun, 06 Dec 2026 06:29:10 GMT</pubDate>
-      <description>Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core? — +307 stars today · 91,365 stars · 39,667 forks · Language: C++</description>
-      <content:encoded>&lt;p&gt;Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core?&lt;/p&gt;&lt;p&gt;🔥 +307 stars today · ⭐ &lt;b&gt;91,365&lt;/b&gt; stars · 🍴 &lt;b&gt;39,667&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/bitcoin/bitcoin&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>cursor/plugins</title>
-      <link>https://github.com/cursor/plugins</link>
-      <guid isPermaLink="true">https://github.com/cursor/plugins</guid>
-      <pubDate>Sun, 06 Dec 2026 06:29:10 GMT</pubDate>
-      <description>Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor plugin/plugin.json manifest. Plugins name Plugin Author Category description (from marketplace) : : : : : — +274 stars today · 21,962 stars · 2,764 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor plugin/plugin.json manifest. Plugins name Plugin Author Category description (from marketplace) : : : : :&lt;/p&gt;&lt;p&gt;🔥 +274 stars today · ⭐ &lt;b&gt;21,962&lt;/b&gt; stars · 🍴 &lt;b&gt;2,764&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/cursor/plugins&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
+      <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;/img/logoname white.svg&quot; &lt;img width=&quot;300&quot; src=&quot;/img/logoname black.svg&quot; alt=&quot;infisical&quot; &lt;/picture &lt;/h1 — +702 stars today · 32,730 stars · 2,836 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;/img/logoname white.svg&amp;quot; &amp;lt;img width=&amp;quot;300&amp;quot; src=&amp;quot;/img/logoname black.svg&amp;quot; alt=&amp;quot;infisical&amp;quot; &amp;lt;/picture &amp;lt;/h1&lt;/p&gt;&lt;p&gt;🔥 +702 stars today · ⭐ &lt;b&gt;32,730&lt;/b&gt; stars · 🍴 &lt;b&gt;2,836&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Infisical/infisical&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>unslothai/unsloth</title>
       <link>https://github.com/unslothai/unsloth</link>
       <guid isPermaLink="true">https://github.com/unslothai/unsloth</guid>
-      <pubDate>Sun, 06 Dec 2026 06:29:10 GMT</pubDate>
-      <description>&lt;h1 align=&quot;center&quot; style=&quot;margin:0;&quot; &lt;a href=&quot;https://unsloth.ai/docs gh light mode only&quot; &lt;img alt=&quot;Unsloth logo&quot; src=&quot;https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png&quot; height=&quot;76&quot; style=&quot;max width:100%;&quot; &lt;/a — +181 stars today · 81,319 stars · 7,682 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; style=&amp;quot;margin:0;&amp;quot; &amp;lt;a href=&amp;quot;https://unsloth.ai/docs gh light mode only&amp;quot; &amp;lt;img alt=&amp;quot;Unsloth logo&amp;quot; src=&amp;quot;https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png&amp;quot; height=&amp;quot;76&amp;quot; style=&amp;quot;max width:100%;&amp;quot; &amp;lt;/a&lt;/p&gt;&lt;p&gt;🔥 +181 stars today · ⭐ &lt;b&gt;81,319&lt;/b&gt; stars · 🍴 &lt;b&gt;7,682&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/unslothai/unsloth&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
+      <description>&lt;h1 align=&quot;center&quot; style=&quot;margin:0;&quot; &lt;a href=&quot;https://unsloth.ai/docs gh light mode only&quot; &lt;img alt=&quot;Unsloth logo&quot; src=&quot;https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png&quot; height=&quot;76&quot; style=&quot;max width:100%;&quot; &lt;/a — +476 stars today · 81,794 stars · 7,772 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; style=&amp;quot;margin:0;&amp;quot; &amp;lt;a href=&amp;quot;https://unsloth.ai/docs gh light mode only&amp;quot; &amp;lt;img alt=&amp;quot;Unsloth logo&amp;quot; src=&amp;quot;https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png&amp;quot; height=&amp;quot;76&amp;quot; style=&amp;quot;max width:100%;&amp;quot; &amp;lt;/a&lt;/p&gt;&lt;p&gt;🔥 +476 stars today · ⭐ &lt;b&gt;81,794&lt;/b&gt; stars · 🍴 &lt;b&gt;7,772&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/unslothai/unsloth&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>ggml-org/llama.cpp</title>
-      <link>https://github.com/ggml-org/llama.cpp</link>
-      <guid isPermaLink="true">https://github.com/ggml-org/llama.cpp</guid>
-      <pubDate>Sun, 06 Dec 2026 06:29:10 GMT</pubDate>
-      <description>llama.cpp &lt;div align=&quot;center&quot; &lt;b LLM inference in C/C++&lt;/b ![License: MIT](https://opensource.org/licenses/MIT) ![Release](https://github.com/ggml org/llama.cpp/releases?q=tag:v1) ![Nightly](https://github.com/ggml org/llama.cpp/releases?q=b) — +173 stars today · 137,732 stars · 26,689 forks · Language: C++</description>
-      <content:encoded>&lt;p&gt;llama.cpp &amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;b LLM inference in C/C++&amp;lt;/b ![License: MIT](https://opensource.org/licenses/MIT) ![Release](https://github.com/ggml org/llama.cpp/releases?q=tag:v1) ![Nightly](https://github.com/ggml org/llama.cpp/releases?q=b)&lt;/p&gt;&lt;p&gt;🔥 +173 stars today · ⭐ &lt;b&gt;137,732&lt;/b&gt; stars · 🍴 &lt;b&gt;26,689&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>andrewyng/openworker</title>
+      <link>https://github.com/andrewyng/openworker</link>
+      <guid isPermaLink="true">https://github.com/andrewyng/openworker</guid>
+      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
+      <description>&lt;h1 align=&quot;center&quot; OpenWorker&lt;/h1 &lt;p align=&quot;center&quot; &lt;strong A Desktop App for everyday work.&lt;br A Harness SDK to power your AI ideas.&lt;/strong &lt;/p — +427 stars today · 21,594 stars · 3,181 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; OpenWorker&amp;lt;/h1 &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;strong A Desktop App for everyday work.&amp;lt;br A Harness SDK to power your AI ideas.&amp;lt;/strong &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +427 stars today · ⭐ &lt;b&gt;21,594&lt;/b&gt; stars · 🍴 &lt;b&gt;3,181&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/andrewyng/openworker&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>ChromeDevTools/chrome-devtools-mcp</title>
+      <link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link>
+      <guid isPermaLink="true">https://github.com/ChromeDevTools/chrome-devtools-mcp</guid>
+      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
+      <description>Chrome DevTools for agents ![npm chrome devtools mcp package](https://npmjs.org/package/chrome devtools mcp) Chrome DevTools for agents ( chrome devtools mcp ) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a — +405 stars today · 61,469 stars · 5,135 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;Chrome DevTools for agents ![npm chrome devtools mcp package](https://npmjs.org/package/chrome devtools mcp) Chrome DevTools for agents ( chrome devtools mcp ) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a&lt;/p&gt;&lt;p&gt;🔥 +405 stars today · ⭐ &lt;b&gt;61,469&lt;/b&gt; stars · 🍴 &lt;b&gt;5,135&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ChromeDevTools/chrome-devtools-mcp&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>ArnasDon/wacrm</title>
       <link>https://github.com/ArnasDon/wacrm</link>
       <guid isPermaLink="true">https://github.com/ArnasDon/wacrm</guid>
-      <pubDate>Sun, 06 Dec 2026 06:29:10 GMT</pubDate>
-      <description>wacrm — open source WhatsApp CRM Free, MIT licensed, self hosted CRM for WhatsApp® — shared inbox, contacts, sales pipelines, broadcasts, and no code automations on the official WhatsApp Business API. Fork it, brand it, host it. Website and docs: wacrm.tech · Docs · — +167 stars today · 3,331 stars · 7,368 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;wacrm — open source WhatsApp CRM Free, MIT licensed, self hosted CRM for WhatsApp® — shared inbox, contacts, sales pipelines, broadcasts, and no code automations on the official WhatsApp Business API. Fork it, brand it, host it. Website and docs: wacrm.tech · Docs ·&lt;/p&gt;&lt;p&gt;🔥 +167 stars today · ⭐ &lt;b&gt;3,331&lt;/b&gt; stars · 🍴 &lt;b&gt;7,368&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ArnasDon/wacrm&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
+      <description>wacrm — open source WhatsApp CRM Free, MIT licensed, self hosted CRM for WhatsApp® — shared inbox, contacts, sales pipelines, broadcasts, and no code automations on the official WhatsApp Business API. Fork it, brand it, host it. Website and docs: wacrm.tech · Docs · — +357 stars today · 3,699 stars · 7,519 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;wacrm — open source WhatsApp CRM Free, MIT licensed, self hosted CRM for WhatsApp® — shared inbox, contacts, sales pipelines, broadcasts, and no code automations on the official WhatsApp Business API. Fork it, brand it, host it. Website and docs: wacrm.tech · Docs ·&lt;/p&gt;&lt;p&gt;🔥 +357 stars today · ⭐ &lt;b&gt;3,699&lt;/b&gt; stars · 🍴 &lt;b&gt;7,519&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ArnasDon/wacrm&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>jundot/omlx</title>
       <link>https://github.com/jundot/omlx</link>
       <guid isPermaLink="true">https://github.com/jundot/omlx</guid>
-      <pubDate>Sun, 06 Dec 2026 06:29:10 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/images/icon rounded dark.svg&quot; width=&quot;140&quot; &lt;source media=&quot;(prefers color scheme: light)&quot; srcset=&quot;docs/images/icon rounded light.svg&quot; width=&quot;140&quot; &lt;img alt=&quot;oMLX&quot; src=&quot;docs/images/icon rounded light.svg&quot; width=&quot;140&quot; — +81 stars today · 24,541 stars · 2,362 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;docs/images/icon rounded dark.svg&amp;quot; width=&amp;quot;140&amp;quot; &amp;lt;source media=&amp;quot;(prefers color scheme: light)&amp;quot; srcset=&amp;quot;docs/images/icon rounded light.svg&amp;quot; width=&amp;quot;140&amp;quot; &amp;lt;img alt=&amp;quot;oMLX&amp;quot; src=&amp;quot;docs/images/icon rounded light.svg&amp;quot; width=&amp;quot;140&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +81 stars today · ⭐ &lt;b&gt;24,541&lt;/b&gt; stars · 🍴 &lt;b&gt;2,362&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/jundot/omlx&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/images/icon rounded dark.svg&quot; width=&quot;140&quot; &lt;source media=&quot;(prefers color scheme: light)&quot; srcset=&quot;docs/images/icon rounded light.svg&quot; width=&quot;140&quot; &lt;img alt=&quot;oMLX&quot; src=&quot;docs/images/icon rounded light.svg&quot; width=&quot;140&quot; — +306 stars today · 24,842 stars · 2,461 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;docs/images/icon rounded dark.svg&amp;quot; width=&amp;quot;140&amp;quot; &amp;lt;source media=&amp;quot;(prefers color scheme: light)&amp;quot; srcset=&amp;quot;docs/images/icon rounded light.svg&amp;quot; width=&amp;quot;140&amp;quot; &amp;lt;img alt=&amp;quot;oMLX&amp;quot; src=&amp;quot;docs/images/icon rounded light.svg&amp;quot; width=&amp;quot;140&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +306 stars today · ⭐ &lt;b&gt;24,842&lt;/b&gt; stars · 🍴 &lt;b&gt;2,461&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/jundot/omlx&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>figma/mcp-server-guide</title>
-      <link>https://github.com/figma/mcp-server-guide</link>
-      <guid isPermaLink="true">https://github.com/figma/mcp-server-guide</guid>
-      <pubDate>Sun, 06 Dec 2026 06:29:10 GMT</pubDate>
-      <description>Figma MCP Server Guide The Figma MCP server brings Figma directly into your workflow by providing important design information and context to AI agents generating code from Figma design files. [!NOTE] — +14 stars today · 2,439 stars · 308 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;Figma MCP Server Guide The Figma MCP server brings Figma directly into your workflow by providing important design information and context to AI agents generating code from Figma design files. [!NOTE]&lt;/p&gt;&lt;p&gt;🔥 +14 stars today · ⭐ &lt;b&gt;2,439&lt;/b&gt; stars · 🍴 &lt;b&gt;308&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/figma/mcp-server-guide&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>jesdga95/basalt</title>
+      <link>https://github.com/jesdga95/basalt</link>
+      <guid isPermaLink="true">https://github.com/jesdga95/basalt</guid>
+      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;assets/basalt lockup dark.png&quot; &lt;img src=&quot;assets/basalt lockup light.png&quot; alt=&quot;Basalt&quot; width=&quot;480&quot; &lt;/picture &lt;/p — +304 stars today · 3,600 stars · 670 forks · Language: C++</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;assets/basalt lockup dark.png&amp;quot; &amp;lt;img src=&amp;quot;assets/basalt lockup light.png&amp;quot; alt=&amp;quot;Basalt&amp;quot; width=&amp;quot;480&amp;quot; &amp;lt;/picture &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +304 stars today · ⭐ &lt;b&gt;3,600&lt;/b&gt; stars · 🍴 &lt;b&gt;670&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/jesdga95/basalt&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>bitcoin/bitcoin</title>
+      <link>https://github.com/bitcoin/bitcoin</link>
+      <guid isPermaLink="true">https://github.com/bitcoin/bitcoin</guid>
+      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
+      <description>Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core? — +276 stars today · 91,855 stars · 39,758 forks · Language: C++</description>
+      <content:encoded>&lt;p&gt;Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core?&lt;/p&gt;&lt;p&gt;🔥 +276 stars today · ⭐ &lt;b&gt;91,855&lt;/b&gt; stars · 🍴 &lt;b&gt;39,758&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/bitcoin/bitcoin&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>BitterSecurity/Decepticon</title>
+      <link>https://github.com/BitterSecurity/Decepticon</link>
+      <guid isPermaLink="true">https://github.com/BitterSecurity/Decepticon</guid>
+      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
+      <description>![English](README.md) ![한국어](README KO.md) &lt;div align=&quot;center&quot; &lt;img src=&quot;assets/logo banner.png&quot; alt=&quot;Decepticon Logo&quot; &lt;/div &lt;h1 align=&quot;center&quot; Decepticon — Autonomous Red Team Agent&lt;/h1 — +73 stars today · 8,022 stars · 1,615 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;![English](README.md) ![한국어](README KO.md) &amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;assets/logo banner.png&amp;quot; alt=&amp;quot;Decepticon Logo&amp;quot; &amp;lt;/div &amp;lt;h1 align=&amp;quot;center&amp;quot; Decepticon — Autonomous Red Team Agent&amp;lt;/h1&lt;/p&gt;&lt;p&gt;🔥 +73 stars today · ⭐ &lt;b&gt;8,022&lt;/b&gt; stars · 🍴 &lt;b&gt;1,615&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/BitterSecurity/Decepticon&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
