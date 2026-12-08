@@ -7,104 +7,136 @@
     <language>zh-CN</language>
     <generator>github-trending-rss/1.0.0</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Mon, 07 Dec 2026 06:58:21 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:16:55 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <atom:link rel="self" type="application/rss+xml" href="https://raw.githubusercontent.com/naier007/github-trending-rss/main/feed.xml"/>
-    <item>
-      <title>RinDig/icm-architect</title>
-      <link>https://github.com/RinDig/icm-architect</link>
-      <guid isPermaLink="true">https://github.com/RinDig/icm-architect</guid>
-      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
-      <description>icm architect — +2,723 stars today · 7,643 stars · 683 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;icm architect&lt;/p&gt;&lt;p&gt;🔥 +2,723 stars today · ⭐ &lt;b&gt;7,643&lt;/b&gt; stars · 🍴 &lt;b&gt;683&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/RinDig/icm-architect&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
     <item>
       <title>Niko1221/Strata</title>
       <link>https://github.com/Niko1221/Strata</link>
       <guid isPermaLink="true">https://github.com/Niko1221/Strata</guid>
-      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;app/host/public/brand/strata lockup dark.svg&quot; &lt;img src=&quot;app/host/public/brand/strata lockup light.svg&quot; alt=&quot;Strata&quot; width=&quot;340&quot; &lt;/picture &lt;/p — +1,170 stars today · 54,777 stars · 6,324 forks · Language: C++</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;app/host/public/brand/strata lockup dark.svg&amp;quot; &amp;lt;img src=&amp;quot;app/host/public/brand/strata lockup light.svg&amp;quot; alt=&amp;quot;Strata&amp;quot; width=&amp;quot;340&amp;quot; &amp;lt;/picture &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +1,170 stars today · ⭐ &lt;b&gt;54,777&lt;/b&gt; stars · 🍴 &lt;b&gt;6,324&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Niko1221/Strata&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Tue, 08 Dec 2026 10:16:55 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;app/host/public/brand/strata lockup dark.svg&quot; &lt;img src=&quot;app/host/public/brand/strata lockup light.svg&quot; alt=&quot;Strata&quot; width=&quot;340&quot; &lt;/picture &lt;/p — +2,852 stars today · 57,103 stars · 6,620 forks · Language: C++</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;app/host/public/brand/strata lockup dark.svg&amp;quot; &amp;lt;img src=&amp;quot;app/host/public/brand/strata lockup light.svg&amp;quot; alt=&amp;quot;Strata&amp;quot; width=&amp;quot;340&amp;quot; &amp;lt;/picture &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +2,852 stars today · ⭐ &lt;b&gt;57,103&lt;/b&gt; stars · 🍴 &lt;b&gt;6,620&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Niko1221/Strata&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>lukasz-madon/awesome-remote-job</title>
+      <link>https://github.com/lukasz-madon/awesome-remote-job</link>
+      <guid isPermaLink="true">https://github.com/lukasz-madon/awesome-remote-job</guid>
+      <pubDate>Tue, 08 Dec 2026 10:16:55 GMT</pubDate>
+      <description>Awesome Remote Job ![Awesome](https://github.com/sindresorhus/awesome) ![Track Awesome List](https://www.trackawesomelist.com/lukasz madon/awesome remote job/) A curated list of awesome remote working resources. Languages English (default) Español Français — +1,780 stars today · 54,898 stars · 5,327 forks</description>
+      <content:encoded>&lt;p&gt;Awesome Remote Job ![Awesome](https://github.com/sindresorhus/awesome) ![Track Awesome List](https://www.trackawesomelist.com/lukasz madon/awesome remote job/) A curated list of awesome remote working resources. Languages English (default) Español Français&lt;/p&gt;&lt;p&gt;🔥 +1,780 stars today · ⭐ &lt;b&gt;54,898&lt;/b&gt; stars · 🍴 &lt;b&gt;5,327&lt;/b&gt; forks&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/lukasz-madon/awesome-remote-job&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>thesysdev/openui</title>
       <link>https://github.com/thesysdev/openui</link>
       <guid isPermaLink="true">https://github.com/thesysdev/openui</guid>
-      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://www.openui.com&quot; target=&quot; blank&quot; rel=&quot;noopener noreferrer&quot; &lt;img src=&quot;./assets/banner.png&quot; alt=&quot;OpenUI The Open Standard for Generative UI&quot; width=&quot;100%&quot; — +1,056 stars today · 19,676 stars · 1,484 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://www.openui.com&amp;quot; target=&amp;quot; blank&amp;quot; rel=&amp;quot;noopener noreferrer&amp;quot; &amp;lt;img src=&amp;quot;./assets/banner.png&amp;quot; alt=&amp;quot;OpenUI The Open Standard for Generative UI&amp;quot; width=&amp;quot;100%&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +1,056 stars today · ⭐ &lt;b&gt;19,676&lt;/b&gt; stars · 🍴 &lt;b&gt;1,484&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/thesysdev/openui&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Tue, 08 Dec 2026 10:16:55 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://www.openui.com&quot; target=&quot; blank&quot; rel=&quot;noopener noreferrer&quot; &lt;img src=&quot;./assets/banner.png&quot; alt=&quot;OpenUI The Open Standard for Generative UI&quot; width=&quot;100%&quot; — +1,306 stars today · 21,104 stars · 1,654 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://www.openui.com&amp;quot; target=&amp;quot; blank&amp;quot; rel=&amp;quot;noopener noreferrer&amp;quot; &amp;lt;img src=&amp;quot;./assets/banner.png&amp;quot; alt=&amp;quot;OpenUI The Open Standard for Generative UI&amp;quot; width=&amp;quot;100%&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +1,306 stars today · ⭐ &lt;b&gt;21,104&lt;/b&gt; stars · 🍴 &lt;b&gt;1,654&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/thesysdev/openui&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>Infisical/infisical</title>
-      <link>https://github.com/Infisical/infisical</link>
-      <guid isPermaLink="true">https://github.com/Infisical/infisical</guid>
-      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
-      <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;/img/logoname white.svg&quot; &lt;img width=&quot;300&quot; src=&quot;/img/logoname black.svg&quot; alt=&quot;infisical&quot; &lt;/picture &lt;/h1 — +702 stars today · 32,730 stars · 2,836 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;/img/logoname white.svg&amp;quot; &amp;lt;img width=&amp;quot;300&amp;quot; src=&amp;quot;/img/logoname black.svg&amp;quot; alt=&amp;quot;infisical&amp;quot; &amp;lt;/picture &amp;lt;/h1&lt;/p&gt;&lt;p&gt;🔥 +702 stars today · ⭐ &lt;b&gt;32,730&lt;/b&gt; stars · 🍴 &lt;b&gt;2,836&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Infisical/infisical&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>RinDig/icm-architect</title>
+      <link>https://github.com/RinDig/icm-architect</link>
+      <guid isPermaLink="true">https://github.com/RinDig/icm-architect</guid>
+      <pubDate>Tue, 08 Dec 2026 10:16:55 GMT</pubDate>
+      <description>icm architect — +1,293 stars today · 9,498 stars · 889 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;icm architect&lt;/p&gt;&lt;p&gt;🔥 +1,293 stars today · ⭐ &lt;b&gt;9,498&lt;/b&gt; stars · 🍴 &lt;b&gt;889&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/RinDig/icm-architect&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>unslothai/unsloth</title>
-      <link>https://github.com/unslothai/unsloth</link>
-      <guid isPermaLink="true">https://github.com/unslothai/unsloth</guid>
-      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
-      <description>&lt;h1 align=&quot;center&quot; style=&quot;margin:0;&quot; &lt;a href=&quot;https://unsloth.ai/docs gh light mode only&quot; &lt;img alt=&quot;Unsloth logo&quot; src=&quot;https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png&quot; height=&quot;76&quot; style=&quot;max width:100%;&quot; &lt;/a — +476 stars today · 81,794 stars · 7,772 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; style=&amp;quot;margin:0;&amp;quot; &amp;lt;a href=&amp;quot;https://unsloth.ai/docs gh light mode only&amp;quot; &amp;lt;img alt=&amp;quot;Unsloth logo&amp;quot; src=&amp;quot;https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png&amp;quot; height=&amp;quot;76&amp;quot; style=&amp;quot;max width:100%;&amp;quot; &amp;lt;/a&lt;/p&gt;&lt;p&gt;🔥 +476 stars today · ⭐ &lt;b&gt;81,794&lt;/b&gt; stars · 🍴 &lt;b&gt;7,772&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/unslothai/unsloth&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>magnitudedev/magnitude</title>
+      <link>https://github.com/magnitudedev/magnitude</link>
+      <guid isPermaLink="true">https://github.com/magnitudedev/magnitude</guid>
+      <pubDate>Tue, 08 Dec 2026 10:16:55 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;assets/brand/icon dark.svg&quot; &lt;source media=&quot;(prefers color scheme: light)&quot; srcset=&quot;assets/brand/icon light.svg&quot; &lt;img alt=&quot;Magnitude icon&quot; src=&quot;assets/brand/icon light.svg&quot; width=&quot;120&quot; &lt;/picture — +1,026 stars today · 12,305 stars · 1,018 forks · Language: Rust</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;assets/brand/icon dark.svg&amp;quot; &amp;lt;source media=&amp;quot;(prefers color scheme: light)&amp;quot; srcset=&amp;quot;assets/brand/icon light.svg&amp;quot; &amp;lt;img alt=&amp;quot;Magnitude icon&amp;quot; src=&amp;quot;assets/brand/icon light.svg&amp;quot; width=&amp;quot;120&amp;quot; &amp;lt;/picture&lt;/p&gt;&lt;p&gt;🔥 +1,026 stars today · ⭐ &lt;b&gt;12,305&lt;/b&gt; stars · 🍴 &lt;b&gt;1,018&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/magnitudedev/magnitude&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>andrewyng/openworker</title>
-      <link>https://github.com/andrewyng/openworker</link>
-      <guid isPermaLink="true">https://github.com/andrewyng/openworker</guid>
-      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
-      <description>&lt;h1 align=&quot;center&quot; OpenWorker&lt;/h1 &lt;p align=&quot;center&quot; &lt;strong A Desktop App for everyday work.&lt;br A Harness SDK to power your AI ideas.&lt;/strong &lt;/p — +427 stars today · 21,594 stars · 3,181 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; OpenWorker&amp;lt;/h1 &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;strong A Desktop App for everyday work.&amp;lt;br A Harness SDK to power your AI ideas.&amp;lt;/strong &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +427 stars today · ⭐ &lt;b&gt;21,594&lt;/b&gt; stars · 🍴 &lt;b&gt;3,181&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/andrewyng/openworker&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>ChromeDevTools/chrome-devtools-mcp</title>
-      <link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link>
-      <guid isPermaLink="true">https://github.com/ChromeDevTools/chrome-devtools-mcp</guid>
-      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
-      <description>Chrome DevTools for agents ![npm chrome devtools mcp package](https://npmjs.org/package/chrome devtools mcp) Chrome DevTools for agents ( chrome devtools mcp ) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a — +405 stars today · 61,469 stars · 5,135 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;Chrome DevTools for agents ![npm chrome devtools mcp package](https://npmjs.org/package/chrome devtools mcp) Chrome DevTools for agents ( chrome devtools mcp ) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a&lt;/p&gt;&lt;p&gt;🔥 +405 stars today · ⭐ &lt;b&gt;61,469&lt;/b&gt; stars · 🍴 &lt;b&gt;5,135&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ChromeDevTools/chrome-devtools-mcp&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>ArnasDon/wacrm</title>
-      <link>https://github.com/ArnasDon/wacrm</link>
-      <guid isPermaLink="true">https://github.com/ArnasDon/wacrm</guid>
-      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
-      <description>wacrm — open source WhatsApp CRM Free, MIT licensed, self hosted CRM for WhatsApp® — shared inbox, contacts, sales pipelines, broadcasts, and no code automations on the official WhatsApp Business API. Fork it, brand it, host it. Website and docs: wacrm.tech · Docs · — +357 stars today · 3,699 stars · 7,519 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;wacrm — open source WhatsApp CRM Free, MIT licensed, self hosted CRM for WhatsApp® — shared inbox, contacts, sales pipelines, broadcasts, and no code automations on the official WhatsApp Business API. Fork it, brand it, host it. Website and docs: wacrm.tech · Docs ·&lt;/p&gt;&lt;p&gt;🔥 +357 stars today · ⭐ &lt;b&gt;3,699&lt;/b&gt; stars · 🍴 &lt;b&gt;7,519&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ArnasDon/wacrm&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>jundot/omlx</title>
-      <link>https://github.com/jundot/omlx</link>
-      <guid isPermaLink="true">https://github.com/jundot/omlx</guid>
-      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/images/icon rounded dark.svg&quot; width=&quot;140&quot; &lt;source media=&quot;(prefers color scheme: light)&quot; srcset=&quot;docs/images/icon rounded light.svg&quot; width=&quot;140&quot; &lt;img alt=&quot;oMLX&quot; src=&quot;docs/images/icon rounded light.svg&quot; width=&quot;140&quot; — +306 stars today · 24,842 stars · 2,461 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;docs/images/icon rounded dark.svg&amp;quot; width=&amp;quot;140&amp;quot; &amp;lt;source media=&amp;quot;(prefers color scheme: light)&amp;quot; srcset=&amp;quot;docs/images/icon rounded light.svg&amp;quot; width=&amp;quot;140&amp;quot; &amp;lt;img alt=&amp;quot;oMLX&amp;quot; src=&amp;quot;docs/images/icon rounded light.svg&amp;quot; width=&amp;quot;140&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +306 stars today · ⭐ &lt;b&gt;24,842&lt;/b&gt; stars · 🍴 &lt;b&gt;2,461&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/jundot/omlx&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>jesdga95/basalt</title>
-      <link>https://github.com/jesdga95/basalt</link>
-      <guid isPermaLink="true">https://github.com/jesdga95/basalt</guid>
-      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;assets/basalt lockup dark.png&quot; &lt;img src=&quot;assets/basalt lockup light.png&quot; alt=&quot;Basalt&quot; width=&quot;480&quot; &lt;/picture &lt;/p — +304 stars today · 3,600 stars · 670 forks · Language: C++</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;assets/basalt lockup dark.png&amp;quot; &amp;lt;img src=&amp;quot;assets/basalt lockup light.png&amp;quot; alt=&amp;quot;Basalt&amp;quot; width=&amp;quot;480&amp;quot; &amp;lt;/picture &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +304 stars today · ⭐ &lt;b&gt;3,600&lt;/b&gt; stars · 🍴 &lt;b&gt;670&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/jesdga95/basalt&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>bitcoin/bitcoin</title>
-      <link>https://github.com/bitcoin/bitcoin</link>
-      <guid isPermaLink="true">https://github.com/bitcoin/bitcoin</guid>
-      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
-      <description>Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core? — +276 stars today · 91,855 stars · 39,758 forks · Language: C++</description>
-      <content:encoded>&lt;p&gt;Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core?&lt;/p&gt;&lt;p&gt;🔥 +276 stars today · ⭐ &lt;b&gt;91,855&lt;/b&gt; stars · 🍴 &lt;b&gt;39,758&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/bitcoin/bitcoin&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>tt-a1i/archify</title>
+      <link>https://github.com/tt-a1i/archify</link>
+      <guid isPermaLink="true">https://github.com/tt-a1i/archify</guid>
+      <pubDate>Tue, 08 Dec 2026 10:16:55 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/assets/archify lockup dark.svg&quot; / &lt;img src=&quot;docs/assets/archify lockup light.svg&quot; alt=&quot;Archify&quot; width=&quot;440&quot; height=&quot;121&quot; / &lt;/picture &lt;/p — +712 stars today · 106,046 stars · 7,333 forks · Language: JavaScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;docs/assets/archify lockup dark.svg&amp;quot; / &amp;lt;img src=&amp;quot;docs/assets/archify lockup light.svg&amp;quot; alt=&amp;quot;Archify&amp;quot; width=&amp;quot;440&amp;quot; height=&amp;quot;121&amp;quot; / &amp;lt;/picture &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +712 stars today · ⭐ &lt;b&gt;106,046&lt;/b&gt; stars · 🍴 &lt;b&gt;7,333&lt;/b&gt; forks · &lt;b&gt;JavaScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/tt-a1i/archify&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>BitterSecurity/Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
       <guid isPermaLink="true">https://github.com/BitterSecurity/Decepticon</guid>
-      <pubDate>Mon, 07 Dec 2026 06:58:21 GMT</pubDate>
-      <description>![English](README.md) ![한국어](README KO.md) &lt;div align=&quot;center&quot; &lt;img src=&quot;assets/logo banner.png&quot; alt=&quot;Decepticon Logo&quot; &lt;/div &lt;h1 align=&quot;center&quot; Decepticon — Autonomous Red Team Agent&lt;/h1 — +73 stars today · 8,022 stars · 1,615 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;![English](README.md) ![한국어](README KO.md) &amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;assets/logo banner.png&amp;quot; alt=&amp;quot;Decepticon Logo&amp;quot; &amp;lt;/div &amp;lt;h1 align=&amp;quot;center&amp;quot; Decepticon — Autonomous Red Team Agent&amp;lt;/h1&lt;/p&gt;&lt;p&gt;🔥 +73 stars today · ⭐ &lt;b&gt;8,022&lt;/b&gt; stars · 🍴 &lt;b&gt;1,615&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/BitterSecurity/Decepticon&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Tue, 08 Dec 2026 10:16:55 GMT</pubDate>
+      <description>![English](README.md) ![한국어](README KO.md) &lt;div align=&quot;center&quot; &lt;img src=&quot;assets/logo banner.png&quot; alt=&quot;Decepticon Logo&quot; &lt;/div &lt;h1 align=&quot;center&quot; Decepticon — Autonomous Red Team Agent&lt;/h1 — +684 stars today · 8,848 stars · 1,782 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;![English](README.md) ![한국어](README KO.md) &amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;assets/logo banner.png&amp;quot; alt=&amp;quot;Decepticon Logo&amp;quot; &amp;lt;/div &amp;lt;h1 align=&amp;quot;center&amp;quot; Decepticon — Autonomous Red Team Agent&amp;lt;/h1&lt;/p&gt;&lt;p&gt;🔥 +684 stars today · ⭐ &lt;b&gt;8,848&lt;/b&gt; stars · 🍴 &lt;b&gt;1,782&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/BitterSecurity/Decepticon&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Infisical/infisical</title>
+      <link>https://github.com/Infisical/infisical</link>
+      <guid isPermaLink="true">https://github.com/Infisical/infisical</guid>
+      <pubDate>Tue, 08 Dec 2026 10:16:55 GMT</pubDate>
+      <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;/img/logoname white.svg&quot; &lt;img width=&quot;300&quot; src=&quot;/img/logoname black.svg&quot; alt=&quot;infisical&quot; &lt;/picture &lt;/h1 — +582 stars today · 33,267 stars · 2,953 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;/img/logoname white.svg&amp;quot; &amp;lt;img width=&amp;quot;300&amp;quot; src=&amp;quot;/img/logoname black.svg&amp;quot; alt=&amp;quot;infisical&amp;quot; &amp;lt;/picture &amp;lt;/h1&lt;/p&gt;&lt;p&gt;🔥 +582 stars today · ⭐ &lt;b&gt;33,267&lt;/b&gt; stars · 🍴 &lt;b&gt;2,953&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Infisical/infisical&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>bitcoin/bitcoin</title>
+      <link>https://github.com/bitcoin/bitcoin</link>
+      <guid isPermaLink="true">https://github.com/bitcoin/bitcoin</guid>
+      <pubDate>Tue, 08 Dec 2026 10:16:55 GMT</pubDate>
+      <description>Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core? — +573 stars today · 92,175 stars · 39,898 forks · Language: C++</description>
+      <content:encoded>&lt;p&gt;Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core?&lt;/p&gt;&lt;p&gt;🔥 +573 stars today · ⭐ &lt;b&gt;92,175&lt;/b&gt; stars · 🍴 &lt;b&gt;39,898&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/bitcoin/bitcoin&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>jesdga95/basalt</title>
+      <link>https://github.com/jesdga95/basalt</link>
+      <guid isPermaLink="true">https://github.com/jesdga95/basalt</guid>
+      <pubDate>Tue, 08 Dec 2026 10:16:55 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;assets/basalt lockup dark.png&quot; &lt;img src=&quot;assets/basalt lockup light.png&quot; alt=&quot;Basalt&quot; width=&quot;480&quot; &lt;/picture &lt;/p — +523 stars today · 4,318 stars · 834 forks · Language: C++</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;assets/basalt lockup dark.png&amp;quot; &amp;lt;img src=&amp;quot;assets/basalt lockup light.png&amp;quot; alt=&amp;quot;Basalt&amp;quot; width=&amp;quot;480&amp;quot; &amp;lt;/picture &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +523 stars today · ⭐ &lt;b&gt;4,318&lt;/b&gt; stars · 🍴 &lt;b&gt;834&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/jesdga95/basalt&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>unslothai/unsloth</title>
+      <link>https://github.com/unslothai/unsloth</link>
+      <guid isPermaLink="true">https://github.com/unslothai/unsloth</guid>
+      <pubDate>Tue, 08 Dec 2026 10:16:55 GMT</pubDate>
+      <description>&lt;h1 align=&quot;center&quot; style=&quot;margin:0;&quot; &lt;a href=&quot;https://unsloth.ai/docs gh light mode only&quot; &lt;img alt=&quot;Unsloth logo&quot; src=&quot;https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png&quot; height=&quot;76&quot; style=&quot;max width:100%;&quot; &lt;/a — +483 stars today · 82,327 stars · 7,915 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; style=&amp;quot;margin:0;&amp;quot; &amp;lt;a href=&amp;quot;https://unsloth.ai/docs gh light mode only&amp;quot; &amp;lt;img alt=&amp;quot;Unsloth logo&amp;quot; src=&amp;quot;https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png&amp;quot; height=&amp;quot;76&amp;quot; style=&amp;quot;max width:100%;&amp;quot; &amp;lt;/a&lt;/p&gt;&lt;p&gt;🔥 +483 stars today · ⭐ &lt;b&gt;82,327&lt;/b&gt; stars · 🍴 &lt;b&gt;7,915&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/unslothai/unsloth&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>ChromeDevTools/chrome-devtools-mcp</title>
+      <link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link>
+      <guid isPermaLink="true">https://github.com/ChromeDevTools/chrome-devtools-mcp</guid>
+      <pubDate>Tue, 08 Dec 2026 10:16:55 GMT</pubDate>
+      <description>Chrome DevTools for agents ![npm chrome devtools mcp package](https://npmjs.org/package/chrome devtools mcp) Chrome DevTools for agents ( chrome devtools mcp ) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a — +432 stars today · 61,954 stars · 5,236 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;Chrome DevTools for agents ![npm chrome devtools mcp package](https://npmjs.org/package/chrome devtools mcp) Chrome DevTools for agents ( chrome devtools mcp ) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a&lt;/p&gt;&lt;p&gt;🔥 +432 stars today · ⭐ &lt;b&gt;61,954&lt;/b&gt; stars · 🍴 &lt;b&gt;5,236&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ChromeDevTools/chrome-devtools-mcp&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>jundot/omlx</title>
+      <link>https://github.com/jundot/omlx</link>
+      <guid isPermaLink="true">https://github.com/jundot/omlx</guid>
+      <pubDate>Tue, 08 Dec 2026 10:16:55 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/images/icon rounded dark.svg&quot; width=&quot;140&quot; &lt;source media=&quot;(prefers color scheme: light)&quot; srcset=&quot;docs/images/icon rounded light.svg&quot; width=&quot;140&quot; &lt;img alt=&quot;oMLX&quot; src=&quot;docs/images/icon rounded light.svg&quot; width=&quot;140&quot; — +305 stars today · 25,096 stars · 2,588 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;docs/images/icon rounded dark.svg&amp;quot; width=&amp;quot;140&amp;quot; &amp;lt;source media=&amp;quot;(prefers color scheme: light)&amp;quot; srcset=&amp;quot;docs/images/icon rounded light.svg&amp;quot; width=&amp;quot;140&amp;quot; &amp;lt;img alt=&amp;quot;oMLX&amp;quot; src=&amp;quot;docs/images/icon rounded light.svg&amp;quot; width=&amp;quot;140&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +305 stars today · ⭐ &lt;b&gt;25,096&lt;/b&gt; stars · 🍴 &lt;b&gt;2,588&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/jundot/omlx&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>flectar/mail</title>
+      <link>https://github.com/flectar/mail</link>
+      <guid isPermaLink="true">https://github.com/flectar/mail</guid>
+      <pubDate>Tue, 08 Dec 2026 10:16:55 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;resources/app icon/flectar mail masked.png&quot; width=&quot;88&quot; alt=&quot;Flectar Mail logo&quot; &lt;h1 align=&quot;center&quot; Flectar Mail &lt;/h1 &lt;p — +270 stars today · 3,401 stars · 303 forks · Language: Rust</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;resources/app icon/flectar mail masked.png&amp;quot; width=&amp;quot;88&amp;quot; alt=&amp;quot;Flectar Mail logo&amp;quot; &amp;lt;h1 align=&amp;quot;center&amp;quot; Flectar Mail &amp;lt;/h1 &amp;lt;p&lt;/p&gt;&lt;p&gt;🔥 +270 stars today · ⭐ &lt;b&gt;3,401&lt;/b&gt; stars · 🍴 &lt;b&gt;303&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/flectar/mail&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>avelino/awesome-go</title>
+      <link>https://github.com/avelino/awesome-go</link>
+      <guid isPermaLink="true">https://github.com/avelino/awesome-go</guid>
+      <pubDate>Tue, 08 Dec 2026 10:16:55 GMT</pubDate>
+      <description>Awesome Go &lt;a href=&quot;https://awesome go.com/&quot; &lt;img align=&quot;right&quot; src=&quot;https://github.com/avelino/awesome go/raw/main/tmpl/assets/logo.png&quot; alt=&quot;awesome go&quot; title=&quot;awesome go&quot; / &lt;/a ![Build Status](https://github.com/avelino/awesome go/actions/workflows/tests.yaml?query=branch%3Amain) — +219 stars today · 198,373 stars · 13,910 forks · Language: Go</description>
+      <content:encoded>&lt;p&gt;Awesome Go &amp;lt;a href=&amp;quot;https://awesome go.com/&amp;quot; &amp;lt;img align=&amp;quot;right&amp;quot; src=&amp;quot;https://github.com/avelino/awesome go/raw/main/tmpl/assets/logo.png&amp;quot; alt=&amp;quot;awesome go&amp;quot; title=&amp;quot;awesome go&amp;quot; / &amp;lt;/a ![Build Status](https://github.com/avelino/awesome go/actions/workflows/tests.yaml?query=branch%3Amain)&lt;/p&gt;&lt;p&gt;🔥 +219 stars today · ⭐ &lt;b&gt;198,373&lt;/b&gt; stars · 🍴 &lt;b&gt;13,910&lt;/b&gt; forks · &lt;b&gt;Go&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/avelino/awesome-go&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>jackwener/OpenCLI</title>
+      <link>https://github.com/jackwener/OpenCLI</link>
+      <guid isPermaLink="true">https://github.com/jackwener/OpenCLI</guid>
+      <pubDate>Tue, 08 Dec 2026 10:16:55 GMT</pubDate>
+      <description>OpenCLI Convert any website into a CLI &amp; run Browser Use on your logged in Chrome. Turn websites and browser sessions into deterministic interfaces for humans and AI agents. Or run Browser Use against any page — navigate, fill forms, click, extract, automate. ![中文文档](./README.zh CN.md) — +124 stars today · 32,499 stars · 3,247 forks · Language: JavaScript</description>
+      <content:encoded>&lt;p&gt;OpenCLI Convert any website into a CLI &amp;amp; run Browser Use on your logged in Chrome. Turn websites and browser sessions into deterministic interfaces for humans and AI agents. Or run Browser Use against any page — navigate, fill forms, click, extract, automate. ![中文文档](./README.zh CN.md)&lt;/p&gt;&lt;p&gt;🔥 +124 stars today · ⭐ &lt;b&gt;32,499&lt;/b&gt; stars · 🍴 &lt;b&gt;3,247&lt;/b&gt; forks · &lt;b&gt;JavaScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/jackwener/OpenCLI&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
