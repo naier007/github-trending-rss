@@ -7,104 +7,104 @@
     <language>zh-CN</language>
     <generator>github-trending-rss/1.0.0</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Wed, 16 Dec 2026 11:20:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:04:23 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <atom:link rel="self" type="application/rss+xml" href="https://raw.githubusercontent.com/naier007/github-trending-rss/main/feed.xml"/>
     <item>
       <title>BitterSecurity/Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
       <guid isPermaLink="true">https://github.com/BitterSecurity/Decepticon</guid>
-      <pubDate>Wed, 16 Dec 2026 11:20:41 GMT</pubDate>
-      <description>![English](README.md) ![한국어](README KO.md) &lt;div align=&quot;center&quot; &lt;img src=&quot;assets/logo banner.png&quot; alt=&quot;Decepticon Logo&quot; &lt;/div &lt;h1 align=&quot;center&quot; Decepticon — Autonomous Red Team Agent&lt;/h1 — +2,615 stars today · 17,141 stars · 3,035 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;![English](README.md) ![한국어](README KO.md) &amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;assets/logo banner.png&amp;quot; alt=&amp;quot;Decepticon Logo&amp;quot; &amp;lt;/div &amp;lt;h1 align=&amp;quot;center&amp;quot; Decepticon — Autonomous Red Team Agent&amp;lt;/h1&lt;/p&gt;&lt;p&gt;🔥 +2,615 stars today · ⭐ &lt;b&gt;17,141&lt;/b&gt; stars · 🍴 &lt;b&gt;3,035&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/BitterSecurity/Decepticon&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Thu, 17 Dec 2026 05:04:23 GMT</pubDate>
+      <description>&lt;a href=&quot;README.md&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://img.shields.io/badge/Language English blue?style=for the badge&amp;amp;labelColor=30363d&quot;/ &lt;img src=&quot;https://img.shields.io/badge/Language English blue?style=for the badge&quot; alt=&quot;English&quot;/ &lt;/picture &lt;/a — +2,614 stars today · 18,194 stars · 3,125 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;a href=&amp;quot;README.md&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;https://img.shields.io/badge/Language English blue?style=for the badge&amp;amp;amp;labelColor=30363d&amp;quot;/ &amp;lt;img src=&amp;quot;https://img.shields.io/badge/Language English blue?style=for the badge&amp;quot; alt=&amp;quot;English&amp;quot;/ &amp;lt;/picture &amp;lt;/a&lt;/p&gt;&lt;p&gt;🔥 +2,614 stars today · ⭐ &lt;b&gt;18,194&lt;/b&gt; stars · 🍴 &lt;b&gt;3,125&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/BitterSecurity/Decepticon&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>heygen-com/hyperframes</title>
       <link>https://github.com/heygen-com/hyperframes</link>
       <guid isPermaLink="true">https://github.com/heygen-com/hyperframes</guid>
-      <pubDate>Wed, 16 Dec 2026 11:20:41 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/logo/dark.svg&quot; &lt;source media=&quot;(prefers color scheme: light)&quot; srcset=&quot;docs/logo/light.svg&quot; &lt;img alt=&quot;HyperFrames&quot; src=&quot;docs/logo/light.svg&quot; width=&quot;300&quot; &lt;/picture — +2,126 stars today · 107,758 stars · 10,152 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;docs/logo/dark.svg&amp;quot; &amp;lt;source media=&amp;quot;(prefers color scheme: light)&amp;quot; srcset=&amp;quot;docs/logo/light.svg&amp;quot; &amp;lt;img alt=&amp;quot;HyperFrames&amp;quot; src=&amp;quot;docs/logo/light.svg&amp;quot; width=&amp;quot;300&amp;quot; &amp;lt;/picture&lt;/p&gt;&lt;p&gt;🔥 +2,126 stars today · ⭐ &lt;b&gt;107,758&lt;/b&gt; stars · 🍴 &lt;b&gt;10,152&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/heygen-com/hyperframes&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Thu, 17 Dec 2026 05:04:23 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/logo/dark.svg&quot; &lt;source media=&quot;(prefers color scheme: light)&quot; srcset=&quot;docs/logo/light.svg&quot; &lt;img alt=&quot;HyperFrames&quot; src=&quot;docs/logo/light.svg&quot; width=&quot;300&quot; &lt;/picture — +2,118 stars today · 108,883 stars · 10,149 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;docs/logo/dark.svg&amp;quot; &amp;lt;source media=&amp;quot;(prefers color scheme: light)&amp;quot; srcset=&amp;quot;docs/logo/light.svg&amp;quot; &amp;lt;img alt=&amp;quot;HyperFrames&amp;quot; src=&amp;quot;docs/logo/light.svg&amp;quot; width=&amp;quot;300&amp;quot; &amp;lt;/picture&lt;/p&gt;&lt;p&gt;🔥 +2,118 stars today · ⭐ &lt;b&gt;108,883&lt;/b&gt; stars · 🍴 &lt;b&gt;10,149&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/heygen-com/hyperframes&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>mattpocock/skills</title>
       <link>https://github.com/mattpocock/skills</link>
       <guid isPermaLink="true">https://github.com/mattpocock/skills</guid>
-      <pubDate>Wed, 16 Dec 2026 11:20:41 GMT</pubDate>
-      <description>&lt;p &lt;a href=&quot;https://www.aihero.dev/s/skills newsletter&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://res.cloudinary.com/total typescript/image/upload/v1777382277/skills repo dark 2x.png&quot; — +1,313 stars today · 348,942 stars · 29,639 forks · Language: Shell</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p &amp;lt;a href=&amp;quot;https://www.aihero.dev/s/skills newsletter&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;https://res.cloudinary.com/total typescript/image/upload/v1777382277/skills repo dark 2x.png&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +1,313 stars today · ⭐ &lt;b&gt;348,942&lt;/b&gt; stars · 🍴 &lt;b&gt;29,639&lt;/b&gt; forks · &lt;b&gt;Shell&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/mattpocock/skills&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Thu, 17 Dec 2026 05:04:23 GMT</pubDate>
+      <description>&lt;p &lt;a href=&quot;https://www.aihero.dev/s/skills newsletter&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://res.cloudinary.com/total typescript/image/upload/v1777382277/skills repo dark 2x.png&quot; — +1,313 stars today · 349,875 stars · 29,672 forks · Language: Shell</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p &amp;lt;a href=&amp;quot;https://www.aihero.dev/s/skills newsletter&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;https://res.cloudinary.com/total typescript/image/upload/v1777382277/skills repo dark 2x.png&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +1,313 stars today · ⭐ &lt;b&gt;349,875&lt;/b&gt; stars · 🍴 &lt;b&gt;29,672&lt;/b&gt; forks · &lt;b&gt;Shell&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/mattpocock/skills&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>horizon-rust/horizon</title>
       <link>https://github.com/horizon-rust/horizon</link>
       <guid isPermaLink="true">https://github.com/horizon-rust/horizon</guid>
-      <pubDate>Wed, 16 Dec 2026 11:20:41 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/media/readme/title dark.png&quot; &lt;img src=&quot;docs/media/readme/title light.png&quot; alt=&quot;Horizon&quot; width=&quot;320&quot; &lt;/picture &lt;/p — +1,040 stars today · 14,450 stars · 2,581 forks · Language: Rust</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;docs/media/readme/title dark.png&amp;quot; &amp;lt;img src=&amp;quot;docs/media/readme/title light.png&amp;quot; alt=&amp;quot;Horizon&amp;quot; width=&amp;quot;320&amp;quot; &amp;lt;/picture &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +1,040 stars today · ⭐ &lt;b&gt;14,450&lt;/b&gt; stars · 🍴 &lt;b&gt;2,581&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/horizon-rust/horizon&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Thu, 17 Dec 2026 05:04:23 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/media/readme/title dark.png&quot; &lt;img src=&quot;docs/media/readme/title light.png&quot; alt=&quot;Horizon&quot; width=&quot;320&quot; &lt;/picture &lt;/p — +1,040 stars today · 14,925 stars · 2,516 forks · Language: Rust</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;docs/media/readme/title dark.png&amp;quot; &amp;lt;img src=&amp;quot;docs/media/readme/title light.png&amp;quot; alt=&amp;quot;Horizon&amp;quot; width=&amp;quot;320&amp;quot; &amp;lt;/picture &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +1,040 stars today · ⭐ &lt;b&gt;14,925&lt;/b&gt; stars · 🍴 &lt;b&gt;2,516&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/horizon-rust/horizon&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>danieldaeschle/rusty-teams</title>
       <link>https://github.com/danieldaeschle/rusty-teams</link>
       <guid isPermaLink="true">https://github.com/danieldaeschle/rusty-teams</guid>
-      <pubDate>Wed, 16 Dec 2026 11:20:41 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;crates/app/assets/icon/teams fast 256.png&quot; alt=&quot;Rusty Teams logo&quot; width=&quot;112&quot; Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. ![Rust](https://www.rust lang.org/) ![GPUI](https://www.gpui.rs/) — +830 stars today · 2,214 stars · 257 forks · Language: Rust</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;crates/app/assets/icon/teams fast 256.png&amp;quot; alt=&amp;quot;Rusty Teams logo&amp;quot; width=&amp;quot;112&amp;quot; Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. ![Rust](https://www.rust lang.org/) ![GPUI](https://www.gpui.rs/)&lt;/p&gt;&lt;p&gt;🔥 +830 stars today · ⭐ &lt;b&gt;2,214&lt;/b&gt; stars · 🍴 &lt;b&gt;257&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/danieldaeschle/rusty-teams&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>openai/plugins</title>
-      <link>https://github.com/openai/plugins</link>
-      <guid isPermaLink="true">https://github.com/openai/plugins</guid>
-      <pubDate>Wed, 16 Dec 2026 11:20:41 GMT</pubDate>
-      <description>Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/&lt;name / with a required .codex plugin/plugin.json manifest and optional companion surfaces such as skills/ , .app.json , .mcp.json , plugin level agents/ , commands/ , — +621 stars today · 9,464 stars · 1,218 forks · Language: JavaScript</description>
-      <content:encoded>&lt;p&gt;Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/&amp;lt;name / with a required .codex plugin/plugin.json manifest and optional companion surfaces such as skills/ , .app.json , .mcp.json , plugin level agents/ , commands/ ,&lt;/p&gt;&lt;p&gt;🔥 +621 stars today · ⭐ &lt;b&gt;9,464&lt;/b&gt; stars · 🍴 &lt;b&gt;1,218&lt;/b&gt; forks · &lt;b&gt;JavaScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/openai/plugins&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Zaneris/passenger</title>
-      <link>https://github.com/Zaneris/passenger</link>
-      <guid isPermaLink="true">https://github.com/Zaneris/passenger</guid>
-      <pubDate>Wed, 16 Dec 2026 11:20:41 GMT</pubDate>
-      <description>Passenger Debugger, profiler and Hot Reload, built in. The free IDE for C and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query and edit your — +521 stars today · 1,654 stars · 119 forks · Language: C#</description>
-      <content:encoded>&lt;p&gt;Passenger Debugger, profiler and Hot Reload, built in. The free IDE for C and .NET: step back from any stop through what led to it, read every line&amp;#x27;s values, change the code while it runs, see where the time and memory go, query and edit your&lt;/p&gt;&lt;p&gt;🔥 +521 stars today · ⭐ &lt;b&gt;1,654&lt;/b&gt; stars · 🍴 &lt;b&gt;119&lt;/b&gt; forks · &lt;b&gt;C#&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Zaneris/passenger&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>jamwithai/production-agentic-rag-course</title>
-      <link>https://github.com/jamwithai/production-agentic-rag-course</link>
-      <guid isPermaLink="true">https://github.com/jamwithai/production-agentic-rag-course</guid>
-      <pubDate>Wed, 16 Dec 2026 11:20:41 GMT</pubDate>
-      <description>The Mother of AI Project Phase 1 RAG Systems: arXiv Paper Curator &lt;div align=&quot;center&quot; &lt;h3 A Learner Focused Journey into Production RAG Systems&lt;/h3 &lt;p Learn to build modern AI systems from the ground up through hands on implementation&lt;/p — +170 stars today · 10,681 stars · 2,331 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;The Mother of AI Project Phase 1 RAG Systems: arXiv Paper Curator &amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;h3 A Learner Focused Journey into Production RAG Systems&amp;lt;/h3 &amp;lt;p Learn to build modern AI systems from the ground up through hands on implementation&amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +170 stars today · ⭐ &lt;b&gt;10,681&lt;/b&gt; stars · 🍴 &lt;b&gt;2,331&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/jamwithai/production-agentic-rag-course&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Thu, 17 Dec 2026 05:04:23 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;crates/app/assets/icon/teams fast 256.png&quot; alt=&quot;Rusty Teams logo&quot; width=&quot;112&quot; Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. ![Rust](https://www.rust lang.org/) ![GPUI](https://www.gpui.rs/) — +825 stars today · 2,702 stars · 292 forks · Language: Rust</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;crates/app/assets/icon/teams fast 256.png&amp;quot; alt=&amp;quot;Rusty Teams logo&amp;quot; width=&amp;quot;112&amp;quot; Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. ![Rust](https://www.rust lang.org/) ![GPUI](https://www.gpui.rs/)&lt;/p&gt;&lt;p&gt;🔥 +825 stars today · ⭐ &lt;b&gt;2,702&lt;/b&gt; stars · 🍴 &lt;b&gt;292&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/danieldaeschle/rusty-teams&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>shanraisshan/claude-code-best-practice</title>
       <link>https://github.com/shanraisshan/claude-code-best-practice</link>
       <guid isPermaLink="true">https://github.com/shanraisshan/claude-code-best-practice</guid>
-      <pubDate>Wed, 16 Dec 2026 11:20:41 GMT</pubDate>
-      <description>claude code best practice from vibe coding to agentic engineering practice makes claude perfect — +160 stars today · 70,644 stars · 6,987 forks · Language: HTML</description>
-      <content:encoded>&lt;p&gt;claude code best practice from vibe coding to agentic engineering practice makes claude perfect&lt;/p&gt;&lt;p&gt;🔥 +160 stars today · ⭐ &lt;b&gt;70,644&lt;/b&gt; stars · 🍴 &lt;b&gt;6,987&lt;/b&gt; forks · &lt;b&gt;HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/shanraisshan/claude-code-best-practice&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Thu, 17 Dec 2026 05:04:23 GMT</pubDate>
+      <description>claude code best practice from vibe coding to agentic engineering practice makes claude perfect — +753 stars today · 71,547 stars · 7,040 forks · Language: HTML</description>
+      <content:encoded>&lt;p&gt;claude code best practice from vibe coding to agentic engineering practice makes claude perfect&lt;/p&gt;&lt;p&gt;🔥 +753 stars today · ⭐ &lt;b&gt;71,547&lt;/b&gt; stars · 🍴 &lt;b&gt;7,040&lt;/b&gt; forks · &lt;b&gt;HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/shanraisshan/claude-code-best-practice&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>openai/plugins</title>
+      <link>https://github.com/openai/plugins</link>
+      <guid isPermaLink="true">https://github.com/openai/plugins</guid>
+      <pubDate>Thu, 17 Dec 2026 05:04:23 GMT</pubDate>
+      <description>Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/&lt;name / with a required .codex plugin/plugin.json manifest and optional companion surfaces such as skills/ , .app.json , .mcp.json , plugin level agents/ , commands/ , — +620 stars today · 10,342 stars · 1,268 forks · Language: JavaScript</description>
+      <content:encoded>&lt;p&gt;Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/&amp;lt;name / with a required .codex plugin/plugin.json manifest and optional companion surfaces such as skills/ , .app.json , .mcp.json , plugin level agents/ , commands/ ,&lt;/p&gt;&lt;p&gt;🔥 +620 stars today · ⭐ &lt;b&gt;10,342&lt;/b&gt; stars · 🍴 &lt;b&gt;1,268&lt;/b&gt; forks · &lt;b&gt;JavaScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/openai/plugins&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Zaneris/passenger</title>
+      <link>https://github.com/Zaneris/passenger</link>
+      <guid isPermaLink="true">https://github.com/Zaneris/passenger</guid>
+      <pubDate>Thu, 17 Dec 2026 05:04:23 GMT</pubDate>
+      <description>Passenger Debugger, profiler and Hot Reload, built in. The free IDE for C and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query and edit your — +523 stars today · 1,948 stars · 141 forks · Language: C#</description>
+      <content:encoded>&lt;p&gt;Passenger Debugger, profiler and Hot Reload, built in. The free IDE for C and .NET: step back from any stop through what led to it, read every line&amp;#x27;s values, change the code while it runs, see where the time and memory go, query and edit your&lt;/p&gt;&lt;p&gt;🔥 +523 stars today · ⭐ &lt;b&gt;1,948&lt;/b&gt; stars · 🍴 &lt;b&gt;141&lt;/b&gt; forks · &lt;b&gt;C#&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Zaneris/passenger&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>jamwithai/production-agentic-rag-course</title>
+      <link>https://github.com/jamwithai/production-agentic-rag-course</link>
+      <guid isPermaLink="true">https://github.com/jamwithai/production-agentic-rag-course</guid>
+      <pubDate>Thu, 17 Dec 2026 05:04:23 GMT</pubDate>
+      <description>The Mother of AI Project Phase 1 RAG Systems: arXiv Paper Curator &lt;div align=&quot;center&quot; &lt;h3 A Learner Focused Journey into Production RAG Systems&lt;/h3 &lt;p Learn to build modern AI systems from the ground up through hands on implementation&lt;/p — +173 stars today · 10,996 stars · 2,362 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;The Mother of AI Project Phase 1 RAG Systems: arXiv Paper Curator &amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;h3 A Learner Focused Journey into Production RAG Systems&amp;lt;/h3 &amp;lt;p Learn to build modern AI systems from the ground up through hands on implementation&amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +173 stars today · ⭐ &lt;b&gt;10,996&lt;/b&gt; stars · 🍴 &lt;b&gt;2,362&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/jamwithai/production-agentic-rag-course&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>aquasecurity/trivy</title>
       <link>https://github.com/aquasecurity/trivy</link>
       <guid isPermaLink="true">https://github.com/aquasecurity/trivy</guid>
-      <pubDate>Wed, 16 Dec 2026 11:20:41 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;docs/imgs/logo.png&quot; width=&quot;200&quot; [![GitHub Release][release img]][release] [![Test][test img]][test] [![Go Report Card][go report img]][go report] [![License: Apache 2.0][license img]][license] — +48 stars today · 40,294 stars · 1,049 forks · Language: Go</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;docs/imgs/logo.png&amp;quot; width=&amp;quot;200&amp;quot; [![GitHub Release][release img]][release] [![Test][test img]][test] [![Go Report Card][go report img]][go report] [![License: Apache 2.0][license img]][license]&lt;/p&gt;&lt;p&gt;🔥 +48 stars today · ⭐ &lt;b&gt;40,294&lt;/b&gt; stars · 🍴 &lt;b&gt;1,049&lt;/b&gt; forks · &lt;b&gt;Go&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/aquasecurity/trivy&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Thu, 17 Dec 2026 05:04:23 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;docs/imgs/logo.png&quot; width=&quot;200&quot; [![GitHub Release][release img]][release] [![Test][test img]][test] [![Go Report Card][go report img]][go report] [![License: Apache 2.0][license img]][license] — +48 stars today · 40,561 stars · 1,069 forks · Language: Go</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;docs/imgs/logo.png&amp;quot; width=&amp;quot;200&amp;quot; [![GitHub Release][release img]][release] [![Test][test img]][test] [![Go Report Card][go report img]][go report] [![License: Apache 2.0][license img]][license]&lt;/p&gt;&lt;p&gt;🔥 +48 stars today · ⭐ &lt;b&gt;40,561&lt;/b&gt; stars · 🍴 &lt;b&gt;1,069&lt;/b&gt; forks · &lt;b&gt;Go&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/aquasecurity/trivy&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>gofiber/fiber</title>
       <link>https://github.com/gofiber/fiber</link>
       <guid isPermaLink="true">https://github.com/gofiber/fiber</guid>
-      <pubDate>Wed, 16 Dec 2026 11:20:41 GMT</pubDate>
-      <description>&lt;h1 align=&quot;center&quot; &lt;a href=&quot;https://gofiber.io&quot; &lt;picture &lt;source height=&quot;125&quot; media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://raw.githubusercontent.com/gofiber/docs/master/static/img/logo dark.svg&quot; — +27 stars today · 40,453 stars · 2,287 forks · Language: Go</description>
-      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://gofiber.io&amp;quot; &amp;lt;picture &amp;lt;source height=&amp;quot;125&amp;quot; media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;https://raw.githubusercontent.com/gofiber/docs/master/static/img/logo dark.svg&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +27 stars today · ⭐ &lt;b&gt;40,453&lt;/b&gt; stars · 🍴 &lt;b&gt;2,287&lt;/b&gt; forks · &lt;b&gt;Go&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/gofiber/fiber&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Thu, 17 Dec 2026 05:04:23 GMT</pubDate>
+      <description>&lt;h1 align=&quot;center&quot; &lt;a href=&quot;https://gofiber.io&quot; &lt;picture &lt;source height=&quot;125&quot; media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://raw.githubusercontent.com/gofiber/docs/master/static/img/logo dark.svg&quot; — +33 stars today · 40,752 stars · 2,238 forks · Language: Go</description>
+      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://gofiber.io&amp;quot; &amp;lt;picture &amp;lt;source height=&amp;quot;125&amp;quot; media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;https://raw.githubusercontent.com/gofiber/docs/master/static/img/logo dark.svg&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +33 stars today · ⭐ &lt;b&gt;40,752&lt;/b&gt; stars · 🍴 &lt;b&gt;2,238&lt;/b&gt; forks · &lt;b&gt;Go&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/gofiber/fiber&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>vllm-project/vllm-ascend</title>
       <link>https://github.com/vllm-project/vllm-ascend</link>
       <guid isPermaLink="true">https://github.com/vllm-project/vllm-ascend</guid>
-      <pubDate>Wed, 16 Dec 2026 11:20:41 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://raw.githubusercontent.com/vllm project/vllm ascend/main/docs/source/logos/vllm ascend logo text dark.png&quot; — +6 stars today · 3,290 stars · 3,045 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;https://raw.githubusercontent.com/vllm project/vllm ascend/main/docs/source/logos/vllm ascend logo text dark.png&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +6 stars today · ⭐ &lt;b&gt;3,290&lt;/b&gt; stars · 🍴 &lt;b&gt;3,045&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/vllm-project/vllm-ascend&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Thu, 17 Dec 2026 05:04:23 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://raw.githubusercontent.com/vllm project/vllm ascend/main/docs/source/logos/vllm ascend logo text dark.png&quot; — +6 stars today · 3,401 stars · 3,053 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;https://raw.githubusercontent.com/vllm project/vllm ascend/main/docs/source/logos/vllm ascend logo text dark.png&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +6 stars today · ⭐ &lt;b&gt;3,401&lt;/b&gt; stars · 🍴 &lt;b&gt;3,053&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/vllm-project/vllm-ascend&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
