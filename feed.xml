@@ -7,120 +7,112 @@
     <language>zh-CN</language>
     <generator>github-trending-rss/1.0.0</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Sun, 20 Dec 2026 04:07:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:39:43 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <atom:link rel="self" type="application/rss+xml" href="https://raw.githubusercontent.com/naier007/github-trending-rss/main/feed.xml"/>
     <item>
       <title>Leonxlnx/cinetic</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
       <guid isPermaLink="true">https://github.com/Leonxlnx/cinetic</guid>
-      <pubDate>Sun, 20 Dec 2026 04:07:32 GMT</pubDate>
-      <description>&lt;h1 align=&quot;center&quot; &lt;a href=&quot;https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic v3 launch.mp4&quot; — +1,319 stars today · 5,497 stars · 352 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic v3 launch.mp4&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +1,319 stars today · ⭐ &lt;b&gt;5,497&lt;/b&gt; stars · 🍴 &lt;b&gt;352&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Leonxlnx/cinetic&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>mattpocock/skills</title>
-      <link>https://github.com/mattpocock/skills</link>
-      <guid isPermaLink="true">https://github.com/mattpocock/skills</guid>
-      <pubDate>Sun, 20 Dec 2026 04:07:32 GMT</pubDate>
-      <description>&lt;p &lt;a href=&quot;https://www.aihero.dev/s/skills newsletter&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://res.cloudinary.com/total typescript/image/upload/v1777382277/skills repo dark 2x.png&quot; — +1,170 stars today · 353,171 stars · 29,935 forks · Language: Shell</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p &amp;lt;a href=&amp;quot;https://www.aihero.dev/s/skills newsletter&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;https://res.cloudinary.com/total typescript/image/upload/v1777382277/skills repo dark 2x.png&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +1,170 stars today · ⭐ &lt;b&gt;353,171&lt;/b&gt; stars · 🍴 &lt;b&gt;29,935&lt;/b&gt; forks · &lt;b&gt;Shell&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/mattpocock/skills&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>fastrepl/anarlog</title>
-      <link>https://github.com/fastrepl/anarlog</link>
-      <guid isPermaLink="true">https://github.com/fastrepl/anarlog</guid>
-      <pubDate>Sun, 20 Dec 2026 04:07:32 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;img width=&quot;110&quot; src=&quot;apps/desktop/packaging/icons/stable/128x128@2x.png&quot; alt=&quot;anarlog icon&quot; / &lt;h1 anarlog&lt;/h1 &lt;p &lt;b The local first, open source AI notepad for meetings.&lt;/b &lt;/p &lt;p &lt;a href=&quot;https://anarlog.so&quot; Website&lt;/a — +595 stars today · 11,160 stars · 909 forks · Language: Rust</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;img width=&amp;quot;110&amp;quot; src=&amp;quot;apps/desktop/packaging/icons/stable/128x128@2x.png&amp;quot; alt=&amp;quot;anarlog icon&amp;quot; / &amp;lt;h1 anarlog&amp;lt;/h1 &amp;lt;p &amp;lt;b The local first, open source AI notepad for meetings.&amp;lt;/b &amp;lt;/p &amp;lt;p &amp;lt;a href=&amp;quot;https://anarlog.so&amp;quot; Website&amp;lt;/a&lt;/p&gt;&lt;p&gt;🔥 +595 stars today · ⭐ &lt;b&gt;11,160&lt;/b&gt; stars · 🍴 &lt;b&gt;909&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/fastrepl/anarlog&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>google-gemini/gemini-skills</title>
-      <link>https://github.com/google-gemini/gemini-skills</link>
-      <guid isPermaLink="true">https://github.com/google-gemini/gemini-skills</guid>
-      <pubDate>Sun, 20 Dec 2026 04:07:32 GMT</pubDate>
-      <description>Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. — +464 stars today · 7,168 stars · 721 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly.&lt;/p&gt;&lt;p&gt;🔥 +464 stars today · ⭐ &lt;b&gt;7,168&lt;/b&gt; stars · 🍴 &lt;b&gt;721&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/google-gemini/gemini-skills&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>commaai/openpilot</title>
-      <link>https://github.com/commaai/openpilot</link>
-      <guid isPermaLink="true">https://github.com/commaai/openpilot</guid>
-      <pubDate>Sun, 20 Dec 2026 04:07:32 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; style=&quot;text align: center;&quot; &lt;h1 openpilot&lt;/h1 &lt;p &lt;b openpilot is an operating system for robotics.&lt;/b &lt;br Currently, it upgrades the driver assistance system in 325+ supported cars. — +382 stars today · 66,243 stars · 11,642 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; style=&amp;quot;text align: center;&amp;quot; &amp;lt;h1 openpilot&amp;lt;/h1 &amp;lt;p &amp;lt;b openpilot is an operating system for robotics.&amp;lt;/b &amp;lt;br Currently, it upgrades the driver assistance system in 325+ supported cars.&lt;/p&gt;&lt;p&gt;🔥 +382 stars today · ⭐ &lt;b&gt;66,243&lt;/b&gt; stars · 🍴 &lt;b&gt;11,642&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/commaai/openpilot&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Mon, 21 Dec 2026 04:39:43 GMT</pubDate>
+      <description>&lt;h1 align=&quot;center&quot; &lt;a href=&quot;https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic v3 launch.mp4&quot; — +1,369 stars today · 7,253 stars · 474 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic v3 launch.mp4&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +1,369 stars today · ⭐ &lt;b&gt;7,253&lt;/b&gt; stars · 🍴 &lt;b&gt;474&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Leonxlnx/cinetic&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>google/GNM</title>
       <link>https://github.com/google/GNM</link>
       <guid isPermaLink="true">https://github.com/google/GNM</guid>
-      <pubDate>Sun, 20 Dec 2026 04:07:32 GMT</pubDate>
-      <description>&lt;h1 align=&quot;center&quot; GNM: Generative aNthropometric Model and Ecosystem&lt;/h1 &lt;h3 align=&quot;center&quot; [ &lt;a href=&quot;https://google.github.io/GNM/&quot; 🌐 Project Webpage&lt;/a ] &lt;/h3 Welcome to the GNM Ecosystem repository. GNM pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome strives to be the most — +351 stars today · 3,090 stars · 292 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; GNM: Generative aNthropometric Model and Ecosystem&amp;lt;/h1 &amp;lt;h3 align=&amp;quot;center&amp;quot; [ &amp;lt;a href=&amp;quot;https://google.github.io/GNM/&amp;quot; 🌐 Project Webpage&amp;lt;/a ] &amp;lt;/h3 Welcome to the GNM Ecosystem repository. GNM pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome strives to be the most&lt;/p&gt;&lt;p&gt;🔥 +351 stars today · ⭐ &lt;b&gt;3,090&lt;/b&gt; stars · 🍴 &lt;b&gt;292&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/google/GNM&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>NVIDIA/physicsnemo</title>
-      <link>https://github.com/NVIDIA/physicsnemo</link>
-      <guid isPermaLink="true">https://github.com/NVIDIA/physicsnemo</guid>
-      <pubDate>Sun, 20 Dec 2026 04:07:32 GMT</pubDate>
-      <description>&lt;! markdownlint disable MD002 MD013 MD033 MD041 &lt;h1 align=&quot;center&quot; NVIDIA PhysicsNeMo&lt;/h1 &lt;p align=&quot;center&quot; &lt;strong Build, train, and scale physics AI models with PyTorch.&lt;/strong &lt;/p &lt;div align=&quot;center&quot; — +304 stars today · 4,159 stars · 909 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;! markdownlint disable MD002 MD013 MD033 MD041 &amp;lt;h1 align=&amp;quot;center&amp;quot; NVIDIA PhysicsNeMo&amp;lt;/h1 &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;strong Build, train, and scale physics AI models with PyTorch.&amp;lt;/strong &amp;lt;/p &amp;lt;div align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +304 stars today · ⭐ &lt;b&gt;4,159&lt;/b&gt; stars · 🍴 &lt;b&gt;909&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/NVIDIA/physicsnemo&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>0x4m4/hexstrike-ai</title>
-      <link>https://github.com/0x4m4/hexstrike-ai</link>
-      <guid isPermaLink="true">https://github.com/0x4m4/hexstrike-ai</guid>
-      <pubDate>Sun, 20 Dec 2026 04:07:32 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;assets/hexstrike logo.png&quot; alt=&quot;HexStrike AI Logo&quot; width=&quot;220&quot; style=&quot;margin bottom: 20px;&quot;/ HexStrike AI MCP Agents v6.0 AI Powered MCP Cybersecurity Automation Platform ![Python](https://www.python.org/) ![License](LICENSE) — +299 stars today · 15,820 stars · 3,280 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;assets/hexstrike logo.png&amp;quot; alt=&amp;quot;HexStrike AI Logo&amp;quot; width=&amp;quot;220&amp;quot; style=&amp;quot;margin bottom: 20px;&amp;quot;/ HexStrike AI MCP Agents v6.0 AI Powered MCP Cybersecurity Automation Platform ![Python](https://www.python.org/) ![License](LICENSE)&lt;/p&gt;&lt;p&gt;🔥 +299 stars today · ⭐ &lt;b&gt;15,820&lt;/b&gt; stars · 🍴 &lt;b&gt;3,280&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/0x4m4/hexstrike-ai&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Mon, 21 Dec 2026 04:39:43 GMT</pubDate>
+      <description>&lt;h1 align=&quot;center&quot; GNM: Generative aNthropometric Model and Ecosystem&lt;/h1 &lt;h3 align=&quot;center&quot; [ &lt;a href=&quot;https://google.github.io/GNM/&quot; 🌐 Project Webpage&lt;/a ] &lt;/h3 Welcome to the GNM Ecosystem repository. GNM pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome strives to be the most — +1,240 stars today · 4,606 stars · 408 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; GNM: Generative aNthropometric Model and Ecosystem&amp;lt;/h1 &amp;lt;h3 align=&amp;quot;center&amp;quot; [ &amp;lt;a href=&amp;quot;https://google.github.io/GNM/&amp;quot; 🌐 Project Webpage&amp;lt;/a ] &amp;lt;/h3 Welcome to the GNM Ecosystem repository. GNM pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome strives to be the most&lt;/p&gt;&lt;p&gt;🔥 +1,240 stars today · ⭐ &lt;b&gt;4,606&lt;/b&gt; stars · 🍴 &lt;b&gt;408&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/google/GNM&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>immich-app/immich</title>
       <link>https://github.com/immich-app/immich</link>
       <guid isPermaLink="true">https://github.com/immich-app/immich</guid>
-      <pubDate>Sun, 20 Dec 2026 04:07:32 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;br/ &lt;a href=&quot;https://opensource.org/license/agpl v3&quot; &lt;img src=&quot;https://img.shields.io/badge/License AGPL v3 blue.svg?color=3F51B5&amp;style=for the badge&amp;label=License&amp;logoColor=000000&amp;labelColor=ececec&quot; alt=&quot;License: AGPLv3&quot; &lt;/a &lt;a href=&quot;https://discord.immich.app&quot; — +165 stars today · 122,392 stars · 7,960 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;br/ &amp;lt;a href=&amp;quot;https://opensource.org/license/agpl v3&amp;quot; &amp;lt;img src=&amp;quot;https://img.shields.io/badge/License AGPL v3 blue.svg?color=3F51B5&amp;amp;style=for the badge&amp;amp;label=License&amp;amp;logoColor=000000&amp;amp;labelColor=ececec&amp;quot; alt=&amp;quot;License: AGPLv3&amp;quot; &amp;lt;/a &amp;lt;a href=&amp;quot;https://discord.immich.app&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +165 stars today · ⭐ &lt;b&gt;122,392&lt;/b&gt; stars · 🍴 &lt;b&gt;7,960&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/immich-app/immich&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Mon, 21 Dec 2026 04:39:43 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;br/ &lt;a href=&quot;https://opensource.org/license/agpl v3&quot; &lt;img src=&quot;https://img.shields.io/badge/License AGPL v3 blue.svg?color=3F51B5&amp;style=for the badge&amp;label=License&amp;logoColor=000000&amp;labelColor=ececec&quot; alt=&quot;License: AGPLv3&quot; &lt;/a &lt;a href=&quot;https://discord.immich.app&quot; — +682 stars today · 123,105 stars · 7,989 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;br/ &amp;lt;a href=&amp;quot;https://opensource.org/license/agpl v3&amp;quot; &amp;lt;img src=&amp;quot;https://img.shields.io/badge/License AGPL v3 blue.svg?color=3F51B5&amp;amp;style=for the badge&amp;amp;label=License&amp;amp;logoColor=000000&amp;amp;labelColor=ececec&amp;quot; alt=&amp;quot;License: AGPLv3&amp;quot; &amp;lt;/a &amp;lt;a href=&amp;quot;https://discord.immich.app&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +682 stars today · ⭐ &lt;b&gt;123,105&lt;/b&gt; stars · 🍴 &lt;b&gt;7,989&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/immich-app/immich&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>seemoo-lab/openhaystack</title>
-      <link>https://github.com/seemoo-lab/openhaystack</link>
-      <guid isPermaLink="true">https://github.com/seemoo-lab/openhaystack</guid>
-      <pubDate>Sun, 20 Dec 2026 04:07:32 GMT</pubDate>
-      <description>&lt;img src=&quot;Resources/Icon/OpenHaystackIcon.png&quot; alt=&quot;OpenHaystack application icon&quot; height=42 width=42 valign=bottom / OpenHaystack — +128 stars today · 15,003 stars · 755 forks · Language: Swift</description>
-      <content:encoded>&lt;p&gt;&amp;lt;img src=&amp;quot;Resources/Icon/OpenHaystackIcon.png&amp;quot; alt=&amp;quot;OpenHaystack application icon&amp;quot; height=42 width=42 valign=bottom / OpenHaystack&lt;/p&gt;&lt;p&gt;🔥 +128 stars today · ⭐ &lt;b&gt;15,003&lt;/b&gt; stars · 🍴 &lt;b&gt;755&lt;/b&gt; forks · &lt;b&gt;Swift&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/seemoo-lab/openhaystack&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>debpalash/VoiceStudio</title>
+      <link>https://github.com/debpalash/VoiceStudio</link>
+      <guid isPermaLink="true">https://github.com/debpalash/VoiceStudio</guid>
+      <pubDate>Mon, 21 Dec 2026 04:39:43 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;h1 &lt;sub &lt;img src=&quot;docs/logo.png&quot; alt=&quot;&quot; width=&quot;36&quot; height=&quot;36&quot; / &lt;/sub VoiceStudio&lt;/h1 &lt;p — +659 stars today · 131,781 stars · 14,832 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;h1 &amp;lt;sub &amp;lt;img src=&amp;quot;docs/logo.png&amp;quot; alt=&amp;quot;&amp;quot; width=&amp;quot;36&amp;quot; height=&amp;quot;36&amp;quot; / &amp;lt;/sub VoiceStudio&amp;lt;/h1 &amp;lt;p&lt;/p&gt;&lt;p&gt;🔥 +659 stars today · ⭐ &lt;b&gt;131,781&lt;/b&gt; stars · 🍴 &lt;b&gt;14,832&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/debpalash/VoiceStudio&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>sickn33/agentic-awesome-skills</title>
       <link>https://github.com/sickn33/agentic-awesome-skills</link>
       <guid isPermaLink="true">https://github.com/sickn33/agentic-awesome-skills</guid>
-      <pubDate>Sun, 20 Dec 2026 04:07:32 GMT</pubDate>
-      <description>&lt;! registry sync: version=22.8.0; skills=3873; stars=51986; updated at=2026 12 19T17:23:04+00:00 Agentic Awesome Skills AI Skills &amp; AAS Core &lt;a href=&quot;https://www.star history.com/sickn33/agentic awesome skills&quot; &lt;picture — +91 stars today · 52,229 stars · 7,600 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;! registry sync: version=22.8.0; skills=3873; stars=51986; updated at=2026 12 19T17:23:04+00:00 Agentic Awesome Skills AI Skills &amp;amp; AAS Core &amp;lt;a href=&amp;quot;https://www.star history.com/sickn33/agentic awesome skills&amp;quot; &amp;lt;picture&lt;/p&gt;&lt;p&gt;🔥 +91 stars today · ⭐ &lt;b&gt;52,229&lt;/b&gt; stars · 🍴 &lt;b&gt;7,600&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/sickn33/agentic-awesome-skills&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Mon, 21 Dec 2026 04:39:43 GMT</pubDate>
+      <description>&lt;! registry sync: version=22.9.0; skills=3882; stars=52556; updated at=2026 12 20T16:24:55+00:00 Agentic Awesome Skills AI Skills &amp; AAS Core — +613 stars today · 52,938 stars · 7,650 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;! registry sync: version=22.9.0; skills=3882; stars=52556; updated at=2026 12 20T16:24:55+00:00 Agentic Awesome Skills AI Skills &amp;amp; AAS Core&lt;/p&gt;&lt;p&gt;🔥 +613 stars today · ⭐ &lt;b&gt;52,938&lt;/b&gt; stars · 🍴 &lt;b&gt;7,650&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/sickn33/agentic-awesome-skills&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>HKUDS/Vibe-Trading</title>
-      <link>https://github.com/HKUDS/Vibe-Trading</link>
-      <guid isPermaLink="true">https://github.com/HKUDS/Vibe-Trading</guid>
-      <pubDate>Sun, 20 Dec 2026 04:07:32 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;b English&lt;/b &lt;a href=&quot;README zh.md&quot; 中文&lt;/a &lt;a href=&quot;README ja.md&quot; 日本語&lt;/a &lt;a href=&quot;README ko.md&quot; 한국어&lt;/a &lt;a href=&quot;README ar.md&quot; العربية&lt;/a &lt;a href=&quot;README es.md&quot; Español&lt;/a &lt;a href=&quot;README id.md&quot; Bahasa Indonesia&lt;/a &lt;/p &lt;p align=&quot;center&quot; — +78 stars today · 40,792 stars · 6,578 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;b English&amp;lt;/b &amp;lt;a href=&amp;quot;README zh.md&amp;quot; 中文&amp;lt;/a &amp;lt;a href=&amp;quot;README ja.md&amp;quot; 日本語&amp;lt;/a &amp;lt;a href=&amp;quot;README ko.md&amp;quot; 한국어&amp;lt;/a &amp;lt;a href=&amp;quot;README ar.md&amp;quot; العربية&amp;lt;/a &amp;lt;a href=&amp;quot;README es.md&amp;quot; Español&amp;lt;/a &amp;lt;a href=&amp;quot;README id.md&amp;quot; Bahasa Indonesia&amp;lt;/a &amp;lt;/p &amp;lt;p align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +78 stars today · ⭐ &lt;b&gt;40,792&lt;/b&gt; stars · 🍴 &lt;b&gt;6,578&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/HKUDS/Vibe-Trading&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>fastrepl/anarlog</title>
+      <link>https://github.com/fastrepl/anarlog</link>
+      <guid isPermaLink="true">https://github.com/fastrepl/anarlog</guid>
+      <pubDate>Mon, 21 Dec 2026 04:39:43 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;img width=&quot;110&quot; src=&quot;apps/desktop/packaging/icons/stable/128x128@2x.png&quot; alt=&quot;anarlog icon&quot; / &lt;h1 anarlog&lt;/h1 &lt;p &lt;b The local first, open source AI notepad for meetings.&lt;/b &lt;/p &lt;p &lt;a href=&quot;https://anarlog.so&quot; Website&lt;/a — +533 stars today · 11,931 stars · 942 forks · Language: Rust</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;img width=&amp;quot;110&amp;quot; src=&amp;quot;apps/desktop/packaging/icons/stable/128x128@2x.png&amp;quot; alt=&amp;quot;anarlog icon&amp;quot; / &amp;lt;h1 anarlog&amp;lt;/h1 &amp;lt;p &amp;lt;b The local first, open source AI notepad for meetings.&amp;lt;/b &amp;lt;/p &amp;lt;p &amp;lt;a href=&amp;quot;https://anarlog.so&amp;quot; Website&amp;lt;/a&lt;/p&gt;&lt;p&gt;🔥 +533 stars today · ⭐ &lt;b&gt;11,931&lt;/b&gt; stars · 🍴 &lt;b&gt;942&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/fastrepl/anarlog&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>antirez/ds4</title>
-      <link>https://github.com/antirez/ds4</link>
-      <guid isPermaLink="true">https://github.com/antirez/ds4</guid>
-      <pubDate>Sun, 20 Dec 2026 04:07:32 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;img src=&quot;logo.svg&quot; alt=&quot;DwarfStar logo&quot; width=&quot;220&quot; &lt;/p DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building — +77 stars today · 24,889 stars · 2,448 forks · Language: C</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;logo.svg&amp;quot; alt=&amp;quot;DwarfStar logo&amp;quot; width=&amp;quot;220&amp;quot; &amp;lt;/p DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building&lt;/p&gt;&lt;p&gt;🔥 +77 stars today · ⭐ &lt;b&gt;24,889&lt;/b&gt; stars · 🍴 &lt;b&gt;2,448&lt;/b&gt; forks · &lt;b&gt;C&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/antirez/ds4&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>openhackai/OpenHack</title>
+      <link>https://github.com/openhackai/OpenHack</link>
+      <guid isPermaLink="true">https://github.com/openhackai/OpenHack</guid>
+      <pubDate>Mon, 21 Dec 2026 04:39:43 GMT</pubDate>
+      <description>OpenHack &lt;p align=&quot;center&quot; &lt;a href=&quot;https://www.star history.com/openhackai/openhack&quot; — +511 stars today · 3,142 stars · 563 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;OpenHack &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://www.star history.com/openhackai/openhack&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +511 stars today · ⭐ &lt;b&gt;3,142&lt;/b&gt; stars · 🍴 &lt;b&gt;563&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/openhackai/OpenHack&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>google-research/harness2</title>
+      <link>https://github.com/google-research/harness2</link>
+      <guid isPermaLink="true">https://github.com/google-research/harness2</guid>
+      <pubDate>Mon, 21 Dec 2026 04:39:43 GMT</pubDate>
+      <description>&lt;h3 align=&quot;center&quot; &lt;img src=&quot;assets/Harness2 wordmark.png&quot; alt=&quot;Harness²&quot; width=&quot;360&quot; &lt;br Recursive Agent Harnessing for an Open World &lt;/h3 &lt;p align=&quot;center&quot; — +352 stars today · 31,111 stars · 3,089 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;h3 align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;assets/Harness2 wordmark.png&amp;quot; alt=&amp;quot;Harness²&amp;quot; width=&amp;quot;360&amp;quot; &amp;lt;br Recursive Agent Harnessing for an Open World &amp;lt;/h3 &amp;lt;p align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +352 stars today · ⭐ &lt;b&gt;31,111&lt;/b&gt; stars · 🍴 &lt;b&gt;3,089&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/google-research/harness2&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>HiveForensics-AI/knolo-core</title>
       <link>https://github.com/HiveForensics-AI/knolo-core</link>
       <guid isPermaLink="true">https://github.com/HiveForensics-AI/knolo-core</guid>
-      <pubDate>Sun, 20 Dec 2026 04:07:32 GMT</pubDate>
-      <description>Knolo ![Sponsor](https://github.com/sponsors/HiveForensics AI) Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used. — +21 stars today · 501 stars · 277 forks · Language: JavaScript</description>
-      <content:encoded>&lt;p&gt;Knolo ![Sponsor](https://github.com/sponsors/HiveForensics AI) Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used.&lt;/p&gt;&lt;p&gt;🔥 +21 stars today · ⭐ &lt;b&gt;501&lt;/b&gt; stars · 🍴 &lt;b&gt;277&lt;/b&gt; forks · &lt;b&gt;JavaScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/HiveForensics-AI/knolo-core&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Mon, 21 Dec 2026 04:39:43 GMT</pubDate>
+      <description>Knolo ![Sponsor](https://github.com/sponsors/HiveForensics AI) Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used. — +327 stars today · 916 stars · 334 forks · Language: JavaScript</description>
+      <content:encoded>&lt;p&gt;Knolo ![Sponsor](https://github.com/sponsors/HiveForensics AI) Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used.&lt;/p&gt;&lt;p&gt;🔥 +327 stars today · ⭐ &lt;b&gt;916&lt;/b&gt; stars · 🍴 &lt;b&gt;334&lt;/b&gt; forks · &lt;b&gt;JavaScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/HiveForensics-AI/knolo-core&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>antirez/ds4</title>
+      <link>https://github.com/antirez/ds4</link>
+      <guid isPermaLink="true">https://github.com/antirez/ds4</guid>
+      <pubDate>Mon, 21 Dec 2026 04:39:43 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;img src=&quot;logo.svg&quot; alt=&quot;DwarfStar logo&quot; width=&quot;220&quot; &lt;/p DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building — +202 stars today · 25,109 stars · 2,461 forks · Language: C</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;logo.svg&amp;quot; alt=&amp;quot;DwarfStar logo&amp;quot; width=&amp;quot;220&amp;quot; &amp;lt;/p DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building&lt;/p&gt;&lt;p&gt;🔥 +202 stars today · ⭐ &lt;b&gt;25,109&lt;/b&gt; stars · 🍴 &lt;b&gt;2,461&lt;/b&gt; forks · &lt;b&gt;C&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/antirez/ds4&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>SnailSploit/Claude-Red</title>
+      <link>https://github.com/SnailSploit/Claude-Red</link>
+      <guid isPermaLink="true">https://github.com/SnailSploit/Claude-Red</guid>
+      <pubDate>Mon, 21 Dec 2026 04:39:43 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; claude red Offensive security skills for Claude — drop in SKILL.md files that turn Claude into a context aware red team operator. ![License: MIT](LICENSE) ![Skills]( skill index) ![Categories]( categories) — +188 stars today · 13,068 stars · 1,851 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; claude red Offensive security skills for Claude — drop in SKILL.md files that turn Claude into a context aware red team operator. ![License: MIT](LICENSE) ![Skills]( skill index) ![Categories]( categories)&lt;/p&gt;&lt;p&gt;🔥 +188 stars today · ⭐ &lt;b&gt;13,068&lt;/b&gt; stars · 🍴 &lt;b&gt;1,851&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/SnailSploit/Claude-Red&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>1jehuang/jcode</title>
+      <link>https://github.com/1jehuang/jcode</link>
+      <guid isPermaLink="true">https://github.com/1jehuang/jcode</guid>
+      <pubDate>Mon, 21 Dec 2026 04:39:43 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;p — +180 stars today · 23,155 stars · 2,735 forks · Language: Rust</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;p&lt;/p&gt;&lt;p&gt;🔥 +180 stars today · ⭐ &lt;b&gt;23,155&lt;/b&gt; stars · 🍴 &lt;b&gt;2,735&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/1jehuang/jcode&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>ag-ui-protocol/ag-ui</title>
+      <link>https://github.com/ag-ui-protocol/ag-ui</link>
+      <guid isPermaLink="true">https://github.com/ag-ui-protocol/ag-ui</guid>
+      <pubDate>Mon, 21 Dec 2026 04:39:43 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://docs.ag ui.com&quot; &lt;img alt=&quot;AG UI&quot; src=&quot;.github/readme/wordmark.svg&quot; width=&quot;320&quot; &lt;/a The open protocol that connects any agent to any app. — +57 stars today · 23,461 stars · 2,069 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://docs.ag ui.com&amp;quot; &amp;lt;img alt=&amp;quot;AG UI&amp;quot; src=&amp;quot;.github/readme/wordmark.svg&amp;quot; width=&amp;quot;320&amp;quot; &amp;lt;/a The open protocol that connects any agent to any app.&lt;/p&gt;&lt;p&gt;🔥 +57 stars today · ⭐ &lt;b&gt;23,461&lt;/b&gt; stars · 🍴 &lt;b&gt;2,069&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ag-ui-protocol/ag-ui&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
