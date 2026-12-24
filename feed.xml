@@ -7,168 +7,192 @@
     <language>zh-CN</language>
     <generator>github-trending-rss/1.0.0</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Wed, 23 Dec 2026 05:16:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:22:18 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <atom:link rel="self" type="application/rss+xml" href="https://raw.githubusercontent.com/naier007/github-trending-rss/main/feed.xml"/>
     <item>
       <title>NVIDIA/NOCA</title>
       <link>https://github.com/NVIDIA/NOCA</link>
       <guid isPermaLink="true">https://github.com/NVIDIA/NOCA</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/readme/noca dark.svg&quot; &lt;img src=&quot;docs/readme/noca light.svg&quot; width=&quot;820&quot; alt=&quot;NVIDIA Labs Open Computer Agent (NOCA)&quot; &lt;/picture &lt;/p — +2,518 stars today · 9,315 stars · 808 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;docs/readme/noca dark.svg&amp;quot; &amp;lt;img src=&amp;quot;docs/readme/noca light.svg&amp;quot; width=&amp;quot;820&amp;quot; alt=&amp;quot;NVIDIA Labs Open Computer Agent (NOCA)&amp;quot; &amp;lt;/picture &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +2,518 stars today · ⭐ &lt;b&gt;9,315&lt;/b&gt; stars · 🍴 &lt;b&gt;808&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/NVIDIA/NOCA&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>google/GNM</title>
-      <link>https://github.com/google/GNM</link>
-      <guid isPermaLink="true">https://github.com/google/GNM</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>&lt;h1 align=&quot;center&quot; GNM: Generative aNthropometric Model and Ecosystem&lt;/h1 &lt;h3 align=&quot;center&quot; [ &lt;a href=&quot;https://google.github.io/GNM/&quot; 🌐 Project Webpage&lt;/a ] &lt;/h3 Welcome to the GNM Ecosystem repository. GNM pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome strives to be the most — +2,312 stars today · 8,410 stars · 760 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; GNM: Generative aNthropometric Model and Ecosystem&amp;lt;/h1 &amp;lt;h3 align=&amp;quot;center&amp;quot; [ &amp;lt;a href=&amp;quot;https://google.github.io/GNM/&amp;quot; 🌐 Project Webpage&amp;lt;/a ] &amp;lt;/h3 Welcome to the GNM Ecosystem repository. GNM pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome strives to be the most&lt;/p&gt;&lt;p&gt;🔥 +2,312 stars today · ⭐ &lt;b&gt;8,410&lt;/b&gt; stars · 🍴 &lt;b&gt;760&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/google/GNM&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Leonxlnx/cinetic</title>
-      <link>https://github.com/Leonxlnx/cinetic</link>
-      <guid isPermaLink="true">https://github.com/Leonxlnx/cinetic</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>&lt;h1 align=&quot;center&quot; &lt;a href=&quot;https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic v3 launch.mp4&quot; — +1,949 stars today · 10,683 stars · 661 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic v3 launch.mp4&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +1,949 stars today · ⭐ &lt;b&gt;10,683&lt;/b&gt; stars · 🍴 &lt;b&gt;661&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Leonxlnx/cinetic&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>openhackai/OpenHack</title>
-      <link>https://github.com/openhackai/OpenHack</link>
-      <guid isPermaLink="true">https://github.com/openhackai/OpenHack</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>OpenHack &lt;p align=&quot;center&quot; &lt;a href=&quot;https://www.star history.com/openhackai/openhack&quot; — +1,089 stars today · 5,155 stars · 797 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;OpenHack &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://www.star history.com/openhackai/openhack&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +1,089 stars today · ⭐ &lt;b&gt;5,155&lt;/b&gt; stars · 🍴 &lt;b&gt;797&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/openhackai/OpenHack&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>NVIDIA/garak</title>
-      <link>https://github.com/NVIDIA/garak</link>
-      <guid isPermaLink="true">https://github.com/NVIDIA/garak</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>garak, LLM vulnerability scanner Generative AI Red teaming &amp; Assessment Kit — +1,025 stars today · 12,618 stars · 1,882 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;garak, LLM vulnerability scanner Generative AI Red teaming &amp;amp; Assessment Kit&lt;/p&gt;&lt;p&gt;🔥 +1,025 stars today · ⭐ &lt;b&gt;12,618&lt;/b&gt; stars · 🍴 &lt;b&gt;1,882&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/NVIDIA/garak&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>MengTo/Skills</title>
-      <link>https://github.com/MengTo/Skills</link>
-      <guid isPermaLink="true">https://github.com/MengTo/Skills</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. At DesignCode, I teach courses on using AI tools to build apps and games. Skills from the cover — +920 stars today · 13,267 stars · 1,399 forks · Language: HTML</description>
-      <content:encoded>&lt;p&gt;Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. At DesignCode, I teach courses on using AI tools to build apps and games. Skills from the cover&lt;/p&gt;&lt;p&gt;🔥 +920 stars today · ⭐ &lt;b&gt;13,267&lt;/b&gt; stars · 🍴 &lt;b&gt;1,399&lt;/b&gt; forks · &lt;b&gt;HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/MengTo/Skills&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>HKUDS/Vibe-Trading</title>
-      <link>https://github.com/HKUDS/Vibe-Trading</link>
-      <guid isPermaLink="true">https://github.com/HKUDS/Vibe-Trading</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;b English&lt;/b &lt;a href=&quot;README zh.md&quot; 中文&lt;/a &lt;a href=&quot;README ja.md&quot; 日本語&lt;/a &lt;a href=&quot;README ko.md&quot; 한국어&lt;/a &lt;a href=&quot;README ar.md&quot; العربية&lt;/a &lt;a href=&quot;README es.md&quot; Español&lt;/a &lt;a href=&quot;README id.md&quot; Bahasa Indonesia&lt;/a &lt;/p &lt;p align=&quot;center&quot; — +838 stars today · 42,585 stars · 6,761 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;b English&amp;lt;/b &amp;lt;a href=&amp;quot;README zh.md&amp;quot; 中文&amp;lt;/a &amp;lt;a href=&amp;quot;README ja.md&amp;quot; 日本語&amp;lt;/a &amp;lt;a href=&amp;quot;README ko.md&amp;quot; 한국어&amp;lt;/a &amp;lt;a href=&amp;quot;README ar.md&amp;quot; العربية&amp;lt;/a &amp;lt;a href=&amp;quot;README es.md&amp;quot; Español&amp;lt;/a &amp;lt;a href=&amp;quot;README id.md&amp;quot; Bahasa Indonesia&amp;lt;/a &amp;lt;/p &amp;lt;p align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +838 stars today · ⭐ &lt;b&gt;42,585&lt;/b&gt; stars · 🍴 &lt;b&gt;6,761&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/HKUDS/Vibe-Trading&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>sickn33/agentic-awesome-skills</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <guid isPermaLink="true">https://github.com/sickn33/agentic-awesome-skills</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>&lt;! registry sync: version=23.1.0; skills=3913; stars=54158; updated at=2026 12 22T18:16:44+00:00 Agentic Awesome Skills AI Skills &amp; AAS Core — +828 stars today · 54,303 stars · 7,784 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;! registry sync: version=23.1.0; skills=3913; stars=54158; updated at=2026 12 22T18:16:44+00:00 Agentic Awesome Skills AI Skills &amp;amp; AAS Core&lt;/p&gt;&lt;p&gt;🔥 +828 stars today · ⭐ &lt;b&gt;54,303&lt;/b&gt; stars · 🍴 &lt;b&gt;7,784&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/sickn33/agentic-awesome-skills&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>fastrepl/anarlog</title>
-      <link>https://github.com/fastrepl/anarlog</link>
-      <guid isPermaLink="true">https://github.com/fastrepl/anarlog</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;img width=&quot;110&quot; src=&quot;apps/desktop/packaging/icons/stable/128x128@2x.png&quot; alt=&quot;anarlog icon&quot; / &lt;h1 anarlog&lt;/h1 &lt;p &lt;b The local first, open source AI notepad for meetings.&lt;/b &lt;/p &lt;p &lt;a href=&quot;https://anarlog.so&quot; Website&lt;/a — +802 stars today · 13,371 stars · 1,012 forks · Language: Rust</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;img width=&amp;quot;110&amp;quot; src=&amp;quot;apps/desktop/packaging/icons/stable/128x128@2x.png&amp;quot; alt=&amp;quot;anarlog icon&amp;quot; / &amp;lt;h1 anarlog&amp;lt;/h1 &amp;lt;p &amp;lt;b The local first, open source AI notepad for meetings.&amp;lt;/b &amp;lt;/p &amp;lt;p &amp;lt;a href=&amp;quot;https://anarlog.so&amp;quot; Website&amp;lt;/a&lt;/p&gt;&lt;p&gt;🔥 +802 stars today · ⭐ &lt;b&gt;13,371&lt;/b&gt; stars · 🍴 &lt;b&gt;1,012&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/fastrepl/anarlog&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>deepseek-ai/3FS</title>
-      <link>https://github.com/deepseek-ai/3FS</link>
-      <guid isPermaLink="true">https://github.com/deepseek-ai/3FS</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>Fire Flyer File System (3FS) ![License](LICENSE) ![Paper](docs/3fs paper.pdf) [!NOTE] — +568 stars today · 12,236 stars · 1,295 forks · Language: C++</description>
-      <content:encoded>&lt;p&gt;Fire Flyer File System (3FS) ![License](LICENSE) ![Paper](docs/3fs paper.pdf) [!NOTE]&lt;/p&gt;&lt;p&gt;🔥 +568 stars today · ⭐ &lt;b&gt;12,236&lt;/b&gt; stars · 🍴 &lt;b&gt;1,295&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/deepseek-ai/3FS&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>google-research/harness2</title>
-      <link>https://github.com/google-research/harness2</link>
-      <guid isPermaLink="true">https://github.com/google-research/harness2</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>&lt;h3 align=&quot;center&quot; &lt;img src=&quot;assets/Harness2 wordmark.png&quot; alt=&quot;Harness²&quot; width=&quot;360&quot; &lt;br Recursive Agent Harnessing for an Open World &lt;/h3 &lt;p align=&quot;center&quot; — +510 stars today · 32,584 stars · 3,216 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;h3 align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;assets/Harness2 wordmark.png&amp;quot; alt=&amp;quot;Harness²&amp;quot; width=&amp;quot;360&amp;quot; &amp;lt;br Recursive Agent Harnessing for an Open World &amp;lt;/h3 &amp;lt;p align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +510 stars today · ⭐ &lt;b&gt;32,584&lt;/b&gt; stars · 🍴 &lt;b&gt;3,216&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/google-research/harness2&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/readme/noca dark.svg&quot; &lt;img src=&quot;docs/readme/noca light.svg&quot; width=&quot;820&quot; alt=&quot;NVIDIA Labs Open Computer Agent (NOCA)&quot; &lt;/picture &lt;/p — +2,957 stars today · 11,387 stars · 942 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;docs/readme/noca dark.svg&amp;quot; &amp;lt;img src=&amp;quot;docs/readme/noca light.svg&amp;quot; width=&amp;quot;820&amp;quot; alt=&amp;quot;NVIDIA Labs Open Computer Agent (NOCA)&amp;quot; &amp;lt;/picture &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +2,957 stars today · ⭐ &lt;b&gt;11,387&lt;/b&gt; stars · 🍴 &lt;b&gt;942&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/NVIDIA/NOCA&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
       <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
       <guid isPermaLink="true">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>UI UX Pro Max &lt;p align=&quot;center&quot; &lt;a href=&quot;https://github.com/nextlevelbuilder/ui ux pro max skill/blob/main/README.az.md&quot; 🇦🇿 Azərbaycanca&lt;/a &lt;a href=&quot;https://github.com/nextlevelbuilder/ui ux pro max skill/blob/main/README.ar.md&quot; 🇸🇦 العربية&lt;/a — +432 stars today · 167,573 stars · 17,528 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;UI UX Pro Max &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://github.com/nextlevelbuilder/ui ux pro max skill/blob/main/README.az.md&amp;quot; 🇦🇿 Azərbaycanca&amp;lt;/a &amp;lt;a href=&amp;quot;https://github.com/nextlevelbuilder/ui ux pro max skill/blob/main/README.ar.md&amp;quot; 🇸🇦 العربية&amp;lt;/a&lt;/p&gt;&lt;p&gt;🔥 +432 stars today · ⭐ &lt;b&gt;167,573&lt;/b&gt; stars · 🍴 &lt;b&gt;17,528&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/nextlevelbuilder/ui-ux-pro-max-skill&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>UI UX Pro Max &lt;p align=&quot;center&quot; &lt;a href=&quot;https://github.com/nextlevelbuilder/ui ux pro max skill/blob/main/README.az.md&quot; 🇦🇿 Azərbaycanca&lt;/a &lt;a href=&quot;https://github.com/nextlevelbuilder/ui ux pro max skill/blob/main/README.ar.md&quot; 🇸🇦 العربية&lt;/a — +1,249 stars today · 168,784 stars · 17,625 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;UI UX Pro Max &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://github.com/nextlevelbuilder/ui ux pro max skill/blob/main/README.az.md&amp;quot; 🇦🇿 Azərbaycanca&amp;lt;/a &amp;lt;a href=&amp;quot;https://github.com/nextlevelbuilder/ui ux pro max skill/blob/main/README.ar.md&amp;quot; 🇸🇦 العربية&amp;lt;/a&lt;/p&gt;&lt;p&gt;🔥 +1,249 stars today · ⭐ &lt;b&gt;168,784&lt;/b&gt; stars · 🍴 &lt;b&gt;17,625&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/nextlevelbuilder/ui-ux-pro-max-skill&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>hacksider/Deep-Live-Cam</title>
-      <link>https://github.com/hacksider/Deep-Live-Cam</link>
-      <guid isPermaLink="true">https://github.com/hacksider/Deep-Live-Cam</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>&lt;h1 align=&quot;center&quot; Deep Live Cam 2.2&lt;/h1 &lt;p align=&quot;center&quot; Real time face swap and video deepfake with a single click and only a single image. &lt;/p &lt;p align=&quot;center&quot; — +417 stars today · 100,847 stars · 14,756 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; Deep Live Cam 2.2&amp;lt;/h1 &amp;lt;p align=&amp;quot;center&amp;quot; Real time face swap and video deepfake with a single click and only a single image. &amp;lt;/p &amp;lt;p align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +417 stars today · ⭐ &lt;b&gt;100,847&lt;/b&gt; stars · 🍴 &lt;b&gt;14,756&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/hacksider/Deep-Live-Cam&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>kalil0321/reverse-api-engineer</title>
+      <link>https://github.com/kalil0321/reverse-api-engineer</link>
+      <guid isPermaLink="true">https://github.com/kalil0321/reverse-api-engineer</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;https://raw.githubusercontent.com/kalil0321/reverse api engineer/main/assets/reverse api banner.png&quot; alt=&quot;Reverse API Engineer Banner&quot; &lt;br &lt;br — +851 stars today · 8,874 stars · 874 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;https://raw.githubusercontent.com/kalil0321/reverse api engineer/main/assets/reverse api banner.png&amp;quot; alt=&amp;quot;Reverse API Engineer Banner&amp;quot; &amp;lt;br &amp;lt;br&lt;/p&gt;&lt;p&gt;🔥 +851 stars today · ⭐ &lt;b&gt;8,874&lt;/b&gt; stars · 🍴 &lt;b&gt;874&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/kalil0321/reverse-api-engineer&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>1jehuang/jcode</title>
-      <link>https://github.com/1jehuang/jcode</link>
-      <guid isPermaLink="true">https://github.com/1jehuang/jcode</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;p — +338 stars today · 23,794 stars · 2,781 forks · Language: Rust</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;p&lt;/p&gt;&lt;p&gt;🔥 +338 stars today · ⭐ &lt;b&gt;23,794&lt;/b&gt; stars · 🍴 &lt;b&gt;2,781&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/1jehuang/jcode&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>ruvnet/RuView</title>
+      <link>https://github.com/ruvnet/RuView</link>
+      <guid isPermaLink="true">https://github.com/ruvnet/RuView</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>π RuView &lt;p align=&quot;center&quot; &lt;a href=&quot;https://cognitum.one/seed&quot; &lt;img src=&quot;assets/ruview hero h3 v3.gif&quot; alt=&quot;RuView WiFi DensePose — animated visualization of real time pose estimation, breathing, and heart rate sensing through WiFi&quot; width=&quot;100%&quot; &lt;/a &lt;/p — +649 stars today · 110,169 stars · 14,187 forks · Language: Rust</description>
+      <content:encoded>&lt;p&gt;π RuView &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://cognitum.one/seed&amp;quot; &amp;lt;img src=&amp;quot;assets/ruview hero h3 v3.gif&amp;quot; alt=&amp;quot;RuView WiFi DensePose — animated visualization of real time pose estimation, breathing, and heart rate sensing through WiFi&amp;quot; width=&amp;quot;100%&amp;quot; &amp;lt;/a &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +649 stars today · ⭐ &lt;b&gt;110,169&lt;/b&gt; stars · 🍴 &lt;b&gt;14,187&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ruvnet/RuView&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>earendil-works/pi</title>
       <link>https://github.com/earendil-works/pi</link>
       <guid isPermaLink="true">https://github.com/earendil-works/pi</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://pi.dev&quot; &lt;img alt=&quot;pi logo&quot; src=&quot;https://pi.dev/logo auto.svg&quot; width=&quot;128&quot; &lt;/a &lt;/p &lt;p align=&quot;center&quot; — +321 stars today · 128,634 stars · 16,726 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://pi.dev&amp;quot; &amp;lt;img alt=&amp;quot;pi logo&amp;quot; src=&amp;quot;https://pi.dev/logo auto.svg&amp;quot; width=&amp;quot;128&amp;quot; &amp;lt;/a &amp;lt;/p &amp;lt;p align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +321 stars today · ⭐ &lt;b&gt;128,634&lt;/b&gt; stars · 🍴 &lt;b&gt;16,726&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/earendil-works/pi&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Jakubantalik/transitions.dev</title>
-      <link>https://github.com/Jakubantalik/transitions.dev</link>
-      <guid isPermaLink="true">https://github.com/Jakubantalik/transitions.dev</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>Transitions.dev Transitions.dev is an interactive collection of reusable CSS transitions. Each card on the index page demonstrates a different interaction pattern and ships a copy ready, portable CSS snippet for each. Live site: https://transitions.dev/ Transitions Name What it shows — +127 stars today · 7,567 stars · 359 forks · Language: HTML</description>
-      <content:encoded>&lt;p&gt;Transitions.dev Transitions.dev is an interactive collection of reusable CSS transitions. Each card on the index page demonstrates a different interaction pattern and ships a copy ready, portable CSS snippet for each. Live site: https://transitions.dev/ Transitions Name What it shows&lt;/p&gt;&lt;p&gt;🔥 +127 stars today · ⭐ &lt;b&gt;7,567&lt;/b&gt; stars · 🍴 &lt;b&gt;359&lt;/b&gt; forks · &lt;b&gt;HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Jakubantalik/transitions.dev&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>google/skills</title>
-      <link>https://github.com/google/skills</link>
-      <guid isPermaLink="true">https://github.com/google/skills</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>Agent Skills ![Install via skills.sh](https://skills.sh/google/skills) This repository contains Agent Skills for Google products and technologies, including Google Cloud. Installation npx skills add google/skills — +117 stars today · 26,810 stars · 2,234 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;Agent Skills ![Install via skills.sh](https://skills.sh/google/skills) This repository contains Agent Skills for Google products and technologies, including Google Cloud. Installation npx skills add google/skills&lt;/p&gt;&lt;p&gt;🔥 +117 stars today · ⭐ &lt;b&gt;26,810&lt;/b&gt; stars · 🍴 &lt;b&gt;2,234&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/google/skills&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://pi.dev&quot; &lt;img alt=&quot;pi logo&quot; src=&quot;https://pi.dev/logo auto.svg&quot; width=&quot;128&quot; &lt;/a &lt;/p &lt;p align=&quot;center&quot; — +526 stars today · 129,056 stars · 16,775 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://pi.dev&amp;quot; &amp;lt;img alt=&amp;quot;pi logo&amp;quot; src=&amp;quot;https://pi.dev/logo auto.svg&amp;quot; width=&amp;quot;128&amp;quot; &amp;lt;/a &amp;lt;/p &amp;lt;p align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +526 stars today · ⭐ &lt;b&gt;129,056&lt;/b&gt; stars · 🍴 &lt;b&gt;16,775&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/earendil-works/pi&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>alibaba/open-code-review</title>
       <link>https://github.com/alibaba/open-code-review</link>
       <guid isPermaLink="true">https://github.com/alibaba/open-code-review</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://open codereview.ai&quot; &lt;img src=&quot;imgs/logo core.svg&quot; alt=&quot;OpenCodeReview logo&quot; width=&quot;180&quot; / &lt;/a &lt;h1 OpenCodeReview&lt;/h1 &lt;/div — +63 stars today · 60,086 stars · 4,658 forks · Language: Go</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://open codereview.ai&amp;quot; &amp;lt;img src=&amp;quot;imgs/logo core.svg&amp;quot; alt=&amp;quot;OpenCodeReview logo&amp;quot; width=&amp;quot;180&amp;quot; / &amp;lt;/a &amp;lt;h1 OpenCodeReview&amp;lt;/h1 &amp;lt;/div&lt;/p&gt;&lt;p&gt;🔥 +63 stars today · ⭐ &lt;b&gt;60,086&lt;/b&gt; stars · 🍴 &lt;b&gt;4,658&lt;/b&gt; forks · &lt;b&gt;Go&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/alibaba/open-code-review&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://open codereview.ai&quot; &lt;img src=&quot;imgs/logo core.svg&quot; alt=&quot;OpenCodeReview logo&quot; width=&quot;180&quot; / &lt;/a &lt;h1 OpenCodeReview&lt;/h1 &lt;/div — +414 stars today · 60,486 stars · 4,682 forks · Language: Go</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://open codereview.ai&amp;quot; &amp;lt;img src=&amp;quot;imgs/logo core.svg&amp;quot; alt=&amp;quot;OpenCodeReview logo&amp;quot; width=&amp;quot;180&amp;quot; / &amp;lt;/a &amp;lt;h1 OpenCodeReview&amp;lt;/h1 &amp;lt;/div&lt;/p&gt;&lt;p&gt;🔥 +414 stars today · ⭐ &lt;b&gt;60,486&lt;/b&gt; stars · 🍴 &lt;b&gt;4,682&lt;/b&gt; forks · &lt;b&gt;Go&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/alibaba/open-code-review&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>vitejs/vite</title>
-      <link>https://github.com/vitejs/vite</link>
-      <guid isPermaLink="true">https://github.com/vitejs/vite</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;br &lt;br &lt;a href=&quot;https://vite.dev&quot; target=&quot; blank&quot; rel=&quot;noopener noreferrer&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://vite.dev/vite light.svg&quot; — +42 stars today · 84,849 stars · 9,341 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;br &amp;lt;br &amp;lt;a href=&amp;quot;https://vite.dev&amp;quot; target=&amp;quot; blank&amp;quot; rel=&amp;quot;noopener noreferrer&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;https://vite.dev/vite light.svg&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +42 stars today · ⭐ &lt;b&gt;84,849&lt;/b&gt; stars · 🍴 &lt;b&gt;9,341&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/vitejs/vite&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>mrdoob/three.js</title>
+      <link>https://github.com/mrdoob/three.js</link>
+      <guid isPermaLink="true">https://github.com/mrdoob/three.js</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>three.js [![NPM Package][npm]][npm url] [![Build Size][build size]][build size url] [![NPM Downloads][npm downloads]][npmtrends url] [![jsDelivr Downloads][jsdelivr downloads]][jsdelivr url] [![Discord][discord]][discord url] — +150 stars today · 122,376 stars · 37,475 forks · Language: JavaScript</description>
+      <content:encoded>&lt;p&gt;three.js [![NPM Package][npm]][npm url] [![Build Size][build size]][build size url] [![NPM Downloads][npm downloads]][npmtrends url] [![jsDelivr Downloads][jsdelivr downloads]][jsdelivr url] [![Discord][discord]][discord url]&lt;/p&gt;&lt;p&gt;🔥 +150 stars today · ⭐ &lt;b&gt;122,376&lt;/b&gt; stars · 🍴 &lt;b&gt;37,475&lt;/b&gt; forks · &lt;b&gt;JavaScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/mrdoob/three.js&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>twbs/bootstrap</title>
-      <link>https://github.com/twbs/bootstrap</link>
-      <guid isPermaLink="true">https://github.com/twbs/bootstrap</guid>
-      <pubDate>Wed, 23 Dec 2026 05:16:33 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://getbootstrap.com/&quot; &lt;img src=&quot;site/static/docs/%5Bversion%5D/assets/brand/bootstrap logo.svg&quot; alt=&quot;Bootstrap logo&quot; width=&quot;200&quot; &lt;/a &lt;/p &lt;h3 align=&quot;center&quot; Bootstrap&lt;/h3 — +22 stars today · 175,463 stars · 78,585 forks · Language: JavaScript</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://getbootstrap.com/&amp;quot; &amp;lt;img src=&amp;quot;site/static/docs/%5Bversion%5D/assets/brand/bootstrap logo.svg&amp;quot; alt=&amp;quot;Bootstrap logo&amp;quot; width=&amp;quot;200&amp;quot; &amp;lt;/a &amp;lt;/p &amp;lt;h3 align=&amp;quot;center&amp;quot; Bootstrap&amp;lt;/h3&lt;/p&gt;&lt;p&gt;🔥 +22 stars today · ⭐ &lt;b&gt;175,463&lt;/b&gt; stars · 🍴 &lt;b&gt;78,585&lt;/b&gt; forks · &lt;b&gt;JavaScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/twbs/bootstrap&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>n8n-io/n8n</title>
+      <link>https://github.com/n8n-io/n8n</link>
+      <guid isPermaLink="true">https://github.com/n8n-io/n8n</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>n8n – The Platform for AI Agents and Workflow Automation — +139 stars today · 215,224 stars · 61,970 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;n8n – The Platform for AI Agents and Workflow Automation&lt;/p&gt;&lt;p&gt;🔥 +139 stars today · ⭐ &lt;b&gt;215,224&lt;/b&gt; stars · 🍴 &lt;b&gt;61,970&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/n8n-io/n8n&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>vllm-project/vllm</title>
+      <link>https://github.com/vllm-project/vllm</link>
+      <guid isPermaLink="true">https://github.com/vllm-project/vllm</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>&lt;! markdownlint disable MD001 MD041 &lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://raw.githubusercontent.com/vllm project/vllm/main/docs/assets/logos/vllm logo text dark.png&quot; — +55 stars today · 99,454 stars · 26,730 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;! markdownlint disable MD001 MD041 &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;https://raw.githubusercontent.com/vllm project/vllm/main/docs/assets/logos/vllm logo text dark.png&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +55 stars today · ⭐ &lt;b&gt;99,454&lt;/b&gt; stars · 🍴 &lt;b&gt;26,730&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/vllm-project/vllm&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>golang/go</title>
+      <link>https://github.com/golang/go</link>
+      <guid isPermaLink="true">https://github.com/golang/go</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>The Go Programming Language Go is an open source programming language that makes it easy to build simple, reliable, and efficient software. Gopher image by [Renee French][rf], licensed under [Creative Commons 4.0 Attribution license][cc4 by]. — +45 stars today · 138,439 stars · 19,604 forks · Language: Go</description>
+      <content:encoded>&lt;p&gt;The Go Programming Language Go is an open source programming language that makes it easy to build simple, reliable, and efficient software. Gopher image by [Renee French][rf], licensed under [Creative Commons 4.0 Attribution license][cc4 by].&lt;/p&gt;&lt;p&gt;🔥 +45 stars today · ⭐ &lt;b&gt;138,439&lt;/b&gt; stars · 🍴 &lt;b&gt;19,604&lt;/b&gt; forks · &lt;b&gt;Go&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/golang/go&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>appwrite/appwrite</title>
+      <link>https://github.com/appwrite/appwrite</link>
+      <guid isPermaLink="true">https://github.com/appwrite/appwrite</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>&lt;img width=&quot;1920&quot; height=&quot;1080&quot; alt=&quot;Appwrite Console&quot; src=&quot;public/images/console.png&quot; / &lt;br / &lt;p align=&quot;center&quot; &lt;h1 Appwrite&lt;/h1 — +34 stars today · 59,270 stars · 5,941 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;img width=&amp;quot;1920&amp;quot; height=&amp;quot;1080&amp;quot; alt=&amp;quot;Appwrite Console&amp;quot; src=&amp;quot;public/images/console.png&amp;quot; / &amp;lt;br / &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;h1 Appwrite&amp;lt;/h1&lt;/p&gt;&lt;p&gt;🔥 +34 stars today · ⭐ &lt;b&gt;59,270&lt;/b&gt; stars · 🍴 &lt;b&gt;5,941&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/appwrite/appwrite&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>pydantic/pydantic</title>
+      <link>https://github.com/pydantic/pydantic</link>
+      <guid isPermaLink="true">https://github.com/pydantic/pydantic</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>Pydantic Validation ![CI](https://github.com/pydantic/pydantic/actions?query=event%3Apush+branch%3Amain+workflow%3ACI) ![Coverage](https://coverage badge.samuelcolvin.workers.dev/redirect/pydantic/pydantic) ![pypi](https://pypi.python.org/pypi/pydantic) — +34 stars today · 30,260 stars · 3,411 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;Pydantic Validation ![CI](https://github.com/pydantic/pydantic/actions?query=event%3Apush+branch%3Amain+workflow%3ACI) ![Coverage](https://coverage badge.samuelcolvin.workers.dev/redirect/pydantic/pydantic) ![pypi](https://pypi.python.org/pypi/pydantic)&lt;/p&gt;&lt;p&gt;🔥 +34 stars today · ⭐ &lt;b&gt;30,260&lt;/b&gt; stars · 🍴 &lt;b&gt;3,411&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/pydantic/pydantic&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>sveltejs/svelte</title>
+      <link>https://github.com/sveltejs/svelte</link>
+      <guid isPermaLink="true">https://github.com/sveltejs/svelte</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>&lt;a href=&quot;https://svelte.dev&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;assets/banner dark.png&quot; &lt;img src=&quot;assets/banner.png&quot; alt=&quot;Svelte web development for the rest of us&quot; / &lt;/picture &lt;/a — +24 stars today · 90,270 stars · 5,449 forks · Language: JavaScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;a href=&amp;quot;https://svelte.dev&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;assets/banner dark.png&amp;quot; &amp;lt;img src=&amp;quot;assets/banner.png&amp;quot; alt=&amp;quot;Svelte web development for the rest of us&amp;quot; / &amp;lt;/picture &amp;lt;/a&lt;/p&gt;&lt;p&gt;🔥 +24 stars today · ⭐ &lt;b&gt;90,270&lt;/b&gt; stars · 🍴 &lt;b&gt;5,449&lt;/b&gt; forks · &lt;b&gt;JavaScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/sveltejs/svelte&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>keycloak/keycloak</title>
+      <link>https://github.com/keycloak/keycloak</link>
+      <guid isPermaLink="true">https://github.com/keycloak/keycloak</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>![OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/projects/6818) ![CLOMonitor](https://clomonitor.io/projects/cncf/keycloak) ![OpenSSF Scorecard](https://securityscorecards.dev/viewer/?uri=github.com/keycloak/keycloak) — +23 stars today · 38,647 stars · 9,421 forks · Language: Java</description>
+      <content:encoded>&lt;p&gt;![OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/projects/6818) ![CLOMonitor](https://clomonitor.io/projects/cncf/keycloak) ![OpenSSF Scorecard](https://securityscorecards.dev/viewer/?uri=github.com/keycloak/keycloak)&lt;/p&gt;&lt;p&gt;🔥 +23 stars today · ⭐ &lt;b&gt;38,647&lt;/b&gt; stars · 🍴 &lt;b&gt;9,421&lt;/b&gt; forks · &lt;b&gt;Java&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/keycloak/keycloak&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>electron/electron</title>
+      <link>https://github.com/electron/electron</link>
+      <guid isPermaLink="true">https://github.com/electron/electron</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>![Electron Logo](https://electronjs.org) ![GitHub Actions Build Status](https://github.com/electron/electron/actions/workflows/build.yml) :memo: Available Translations: 🇨🇳 🇧🇷 🇪🇸 🇯🇵 🇷🇺 🇫🇷 🇺🇸 🇩🇪. View these docs in other languages on our Crowdin project. — +17 stars today · 124,558 stars · 18,011 forks · Language: C++</description>
+      <content:encoded>&lt;p&gt;![Electron Logo](https://electronjs.org) ![GitHub Actions Build Status](https://github.com/electron/electron/actions/workflows/build.yml) :memo: Available Translations: 🇨🇳 🇧🇷 🇪🇸 🇯🇵 🇷🇺 🇫🇷 🇺🇸 🇩🇪. View these docs in other languages on our Crowdin project.&lt;/p&gt;&lt;p&gt;🔥 +17 stars today · ⭐ &lt;b&gt;124,558&lt;/b&gt; stars · 🍴 &lt;b&gt;18,011&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/electron/electron&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>apache/kafka</title>
+      <link>https://github.com/apache/kafka</link>
+      <guid isPermaLink="true">https://github.com/apache/kafka</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: light)&quot; srcset=&quot;docs/images/kafka logo readme light.svg&quot; &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/images/kafka logo readme dark.svg&quot; &lt;img src=&quot;docs/images/kafka logo readme light.svg&quot; alt=&quot;Kafka Logo&quot; width=&quot;50%&quot; — +17 stars today · 34,486 stars · 15,793 forks · Language: Java</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: light)&amp;quot; srcset=&amp;quot;docs/images/kafka logo readme light.svg&amp;quot; &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;docs/images/kafka logo readme dark.svg&amp;quot; &amp;lt;img src=&amp;quot;docs/images/kafka logo readme light.svg&amp;quot; alt=&amp;quot;Kafka Logo&amp;quot; width=&amp;quot;50%&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +17 stars today · ⭐ &lt;b&gt;34,486&lt;/b&gt; stars · 🍴 &lt;b&gt;15,793&lt;/b&gt; forks · &lt;b&gt;Java&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/apache/kafka&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>gohugoio/hugo</title>
+      <link>https://github.com/gohugoio/hugo</link>
+      <guid isPermaLink="true">https://github.com/gohugoio/hugo</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>[Git]: https://git scm.com/book/en/v2/Getting Started Installing Git [Go]: https://go.dev/doc/install [bep]: https://github.com/bep [bugs]: https://github.com/gohugoio/hugo/issues?q=is%3Aopen+is%3Aissue+label%3ABug [contributing]: CONTRIBUTING.md — +14 stars today · 90,943 stars · 8,494 forks · Language: Go</description>
+      <content:encoded>&lt;p&gt;[Git]: https://git scm.com/book/en/v2/Getting Started Installing Git [Go]: https://go.dev/doc/install [bep]: https://github.com/bep [bugs]: https://github.com/gohugoio/hugo/issues?q=is%3Aopen+is%3Aissue+label%3ABug [contributing]: CONTRIBUTING.md&lt;/p&gt;&lt;p&gt;🔥 +14 stars today · ⭐ &lt;b&gt;90,943&lt;/b&gt; stars · 🍴 &lt;b&gt;8,494&lt;/b&gt; forks · &lt;b&gt;Go&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/gohugoio/hugo&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>mlflow/mlflow</title>
+      <link>https://github.com/mlflow/mlflow</link>
+      <guid isPermaLink="true">https://github.com/mlflow/mlflow</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>&lt;h1 align=&quot;center&quot; style=&quot;border bottom: none&quot; &lt;a href=&quot;https://mlflow.org/&quot; &lt;img alt=&quot;MLflow logo&quot; src=&quot;https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/logo.svg&quot; width=&quot;200&quot; / &lt;/a &lt;/h1 — +14 stars today · 29,684 stars · 6,811 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; style=&amp;quot;border bottom: none&amp;quot; &amp;lt;a href=&amp;quot;https://mlflow.org/&amp;quot; &amp;lt;img alt=&amp;quot;MLflow logo&amp;quot; src=&amp;quot;https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/logo.svg&amp;quot; width=&amp;quot;200&amp;quot; / &amp;lt;/a &amp;lt;/h1&lt;/p&gt;&lt;p&gt;🔥 +14 stars today · ⭐ &lt;b&gt;29,684&lt;/b&gt; stars · 🍴 &lt;b&gt;6,811&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/mlflow/mlflow&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>mongodb/mongo</title>
+      <link>https://github.com/mongodb/mongo</link>
+      <guid isPermaLink="true">https://github.com/mongodb/mongo</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>!Logo MongoDB README Welcome to MongoDB! Components mongod The database server. mongos Sharding router. Download MongoDB — +7 stars today · 28,811 stars · 5,872 forks · Language: C++</description>
+      <content:encoded>&lt;p&gt;!Logo MongoDB README Welcome to MongoDB! Components mongod The database server. mongos Sharding router. Download MongoDB&lt;/p&gt;&lt;p&gt;🔥 +7 stars today · ⭐ &lt;b&gt;28,811&lt;/b&gt; stars · 🍴 &lt;b&gt;5,872&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/mongodb/mongo&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>dmlc/xgboost</title>
+      <link>https://github.com/dmlc/xgboost</link>
+      <guid isPermaLink="true">https://github.com/dmlc/xgboost</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>&lt;img src=&quot;https://xgboost.ai/images/logo/xgboost logo trimmed.png&quot; width=200/ eXtreme Gradient Boosting =========== ![XGBoost CI](https://github.com/dmlc/xgboost/actions) ![Documentation Status](https://xgboost.readthedocs.io) ![GitHub license](./LICENSE) — +5 stars today · 29,199 stars · 9,049 forks · Language: C++</description>
+      <content:encoded>&lt;p&gt;&amp;lt;img src=&amp;quot;https://xgboost.ai/images/logo/xgboost logo trimmed.png&amp;quot; width=200/ eXtreme Gradient Boosting =========== ![XGBoost CI](https://github.com/dmlc/xgboost/actions) ![Documentation Status](https://xgboost.readthedocs.io) ![GitHub license](./LICENSE)&lt;/p&gt;&lt;p&gt;🔥 +5 stars today · ⭐ &lt;b&gt;29,199&lt;/b&gt; stars · 🍴 &lt;b&gt;9,049&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/dmlc/xgboost&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>evanw/esbuild</title>
+      <link>https://github.com/evanw/esbuild</link>
+      <guid isPermaLink="true">https://github.com/evanw/esbuild</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;./images/wordmark dark.svg&quot; &lt;source media=&quot;(prefers color scheme: light)&quot; srcset=&quot;./images/wordmark light.svg&quot; &lt;img alt=&quot;esbuild: An extremely fast JavaScript bundler&quot; src=&quot;./images/wordmark light.svg&quot; &lt;/picture — +4 stars today · 40,350 stars · 1,448 forks · Language: Go</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;./images/wordmark dark.svg&amp;quot; &amp;lt;source media=&amp;quot;(prefers color scheme: light)&amp;quot; srcset=&amp;quot;./images/wordmark light.svg&amp;quot; &amp;lt;img alt=&amp;quot;esbuild: An extremely fast JavaScript bundler&amp;quot; src=&amp;quot;./images/wordmark light.svg&amp;quot; &amp;lt;/picture&lt;/p&gt;&lt;p&gt;🔥 +4 stars today · ⭐ &lt;b&gt;40,350&lt;/b&gt; stars · 🍴 &lt;b&gt;1,448&lt;/b&gt; forks · &lt;b&gt;Go&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/evanw/esbuild&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>eslint/eslint</title>
+      <link>https://github.com/eslint/eslint</link>
+      <guid isPermaLink="true">https://github.com/eslint/eslint</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>![npm version](https://www.npmjs.com/package/eslint) ![Downloads](https://www.npmjs.com/package/eslint) ![Build Status](https://github.com/eslint/eslint/actions) &lt;br ![Open Collective Backers](https://opencollective.com/eslint) ![Open Collective Sponsors](https://opencollective.com/eslint) — +4 stars today · 27,792 stars · 5,241 forks · Language: JavaScript</description>
+      <content:encoded>&lt;p&gt;![npm version](https://www.npmjs.com/package/eslint) ![Downloads](https://www.npmjs.com/package/eslint) ![Build Status](https://github.com/eslint/eslint/actions) &amp;lt;br ![Open Collective Backers](https://opencollective.com/eslint) ![Open Collective Sponsors](https://opencollective.com/eslint)&lt;/p&gt;&lt;p&gt;🔥 +4 stars today · ⭐ &lt;b&gt;27,792&lt;/b&gt; stars · 🍴 &lt;b&gt;5,241&lt;/b&gt; forks · &lt;b&gt;JavaScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/eslint/eslint&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>solidjs/solid</title>
+      <link>https://github.com/solidjs/solid</link>
+      <guid isPermaLink="true">https://github.com/solidjs/solid</guid>
+      <pubDate>Thu, 24 Dec 2026 05:22:18 GMT</pubDate>
+      <description>&lt;p &lt;img src=&quot;https://assets.solidjs.com/banner?project=Library&amp;type=core&amp;version=2.0&quot; alt=&quot;SolidJS&quot; / &lt;/p ![Build Status](https://github.com/solidjs/solid/actions/workflows/main ci.yml) ![Coverage Status](https://coveralls.io/github/solidjs/solid?branch=main) — +1 stars today · 37,226 stars · 1,265 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p &amp;lt;img src=&amp;quot;https://assets.solidjs.com/banner?project=Library&amp;amp;type=core&amp;amp;version=2.0&amp;quot; alt=&amp;quot;SolidJS&amp;quot; / &amp;lt;/p ![Build Status](https://github.com/solidjs/solid/actions/workflows/main ci.yml) ![Coverage Status](https://coveralls.io/github/solidjs/solid?branch=main)&lt;/p&gt;&lt;p&gt;🔥 +1 stars today · ⭐ &lt;b&gt;37,226&lt;/b&gt; stars · 🍴 &lt;b&gt;1,265&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/solidjs/solid&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
