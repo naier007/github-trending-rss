@@ -7,96 +7,96 @@
     <language>zh-CN</language>
     <generator>github-trending-rss/1.0.0</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Tue, 29 Dec 2026 06:24:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:30:08 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <atom:link rel="self" type="application/rss+xml" href="https://raw.githubusercontent.com/naier007/github-trending-rss/main/feed.xml"/>
-    <item>
-      <title>Panniantong/Agent-Reach</title>
-      <link>https://github.com/Panniantong/Agent-Reach</link>
-      <guid isPermaLink="true">https://github.com/Panniantong/Agent-Reach</guid>
-      <pubDate>Tue, 29 Dec 2026 06:24:01 GMT</pubDate>
-      <description>&lt;h1 align=&quot;center&quot; 👁️ Agent Reach&lt;/h1 &lt;p align=&quot;center&quot; &lt;strong 让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题&lt;/strong &lt;/p &lt;p align=&quot;center&quot; 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent&lt;br — +2,232 stars today · 129,092 stars · 11,628 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; 👁️ Agent Reach&amp;lt;/h1 &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;strong 让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题&amp;lt;/strong &amp;lt;/p &amp;lt;p align=&amp;quot;center&amp;quot; 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent&amp;lt;br&lt;/p&gt;&lt;p&gt;🔥 +2,232 stars today · ⭐ &lt;b&gt;129,092&lt;/b&gt; stars · 🍴 &lt;b&gt;11,628&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Panniantong/Agent-Reach&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Thysrael/Horizon</title>
-      <link>https://github.com/Thysrael/Horizon</link>
-      <guid isPermaLink="true">https://github.com/Thysrael/Horizon</guid>
-      <pubDate>Tue, 29 Dec 2026 06:24:01 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;h1 🌅 Horizon&lt;/h1 &lt;p &lt;strong Enjoy the News itself. Leave others to Horizon&lt;/strong &lt;/p — +1,853 stars today · 22,974 stars · 2,989 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;h1 🌅 Horizon&amp;lt;/h1 &amp;lt;p &amp;lt;strong Enjoy the News itself. Leave others to Horizon&amp;lt;/strong &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +1,853 stars today · ⭐ &lt;b&gt;22,974&lt;/b&gt; stars · 🍴 &lt;b&gt;2,989&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Thysrael/Horizon&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
     <item>
       <title>BitterSecurity/Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
       <guid isPermaLink="true">https://github.com/BitterSecurity/Decepticon</guid>
-      <pubDate>Tue, 29 Dec 2026 06:24:01 GMT</pubDate>
-      <description>&lt;a href=&quot;README.md&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://img.shields.io/badge/Language English blue?style=for the badge&amp;amp;labelColor=30363d&quot;/ &lt;img src=&quot;https://img.shields.io/badge/Language English blue?style=for the badge&quot; alt=&quot;English&quot;/ &lt;/picture &lt;/a — +1,546 stars today · 28,740 stars · 5,050 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;a href=&amp;quot;README.md&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;https://img.shields.io/badge/Language English blue?style=for the badge&amp;amp;amp;labelColor=30363d&amp;quot;/ &amp;lt;img src=&amp;quot;https://img.shields.io/badge/Language English blue?style=for the badge&amp;quot; alt=&amp;quot;English&amp;quot;/ &amp;lt;/picture &amp;lt;/a&lt;/p&gt;&lt;p&gt;🔥 +1,546 stars today · ⭐ &lt;b&gt;28,740&lt;/b&gt; stars · 🍴 &lt;b&gt;5,050&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/BitterSecurity/Decepticon&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 05:30:08 GMT</pubDate>
+      <description>&lt;a href=&quot;README.md&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://img.shields.io/badge/Language English blue?style=for the badge&amp;amp;labelColor=30363d&quot;/ &lt;img src=&quot;https://img.shields.io/badge/Language English blue?style=for the badge&quot; alt=&quot;English&quot;/ &lt;/picture &lt;/a — +2,508 stars today · 30,760 stars · 5,411 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;a href=&amp;quot;README.md&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;https://img.shields.io/badge/Language English blue?style=for the badge&amp;amp;amp;labelColor=30363d&amp;quot;/ &amp;lt;img src=&amp;quot;https://img.shields.io/badge/Language English blue?style=for the badge&amp;quot; alt=&amp;quot;English&amp;quot;/ &amp;lt;/picture &amp;lt;/a&lt;/p&gt;&lt;p&gt;🔥 +2,508 stars today · ⭐ &lt;b&gt;30,760&lt;/b&gt; stars · 🍴 &lt;b&gt;5,411&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/BitterSecurity/Decepticon&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>0x0funky/agent-sprite-forge</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
       <guid isPermaLink="true">https://github.com/0x0funky/agent-sprite-forge</guid>
-      <pubDate>Tue, 29 Dec 2026 06:24:01 GMT</pubDate>
-      <description>Agent Sprite Forge Languages: English 繁體中文 简体中文 日本語 한국어 &lt;p align=&quot;center&quot; &lt;img src=&quot;./src/banner.png&quot; alt=&quot;Agent Sprite Forge banner&quot; width=&quot;900&quot; / &lt;/p &lt;p align=&quot;center&quot; — +1,492 stars today · 11,418 stars · 953 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;Agent Sprite Forge Languages: English 繁體中文 简体中文 日本語 한국어 &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;./src/banner.png&amp;quot; alt=&amp;quot;Agent Sprite Forge banner&amp;quot; width=&amp;quot;900&amp;quot; / &amp;lt;/p &amp;lt;p align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +1,492 stars today · ⭐ &lt;b&gt;11,418&lt;/b&gt; stars · 🍴 &lt;b&gt;953&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/0x0funky/agent-sprite-forge&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>opendatalab/MinerU</title>
-      <link>https://github.com/opendatalab/MinerU</link>
-      <guid isPermaLink="true">https://github.com/opendatalab/MinerU</guid>
-      <pubDate>Tue, 29 Dec 2026 06:24:01 GMT</pubDate>
-      <description>name: mineru description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block. — +1,071 stars today · 88,609 stars · 7,174 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;name: mineru description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block.&lt;/p&gt;&lt;p&gt;🔥 +1,071 stars today · ⭐ &lt;b&gt;88,609&lt;/b&gt; stars · 🍴 &lt;b&gt;7,174&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/opendatalab/MinerU&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>lusor-ai/lusor</title>
-      <link>https://github.com/lusor-ai/lusor</link>
-      <guid isPermaLink="true">https://github.com/lusor-ai/lusor</guid>
-      <pubDate>Tue, 29 Dec 2026 06:24:01 GMT</pubDate>
-      <description>![Lusor: Bring agents to mobile. Real Cloud iPhones and Androids. Open Source.](https://data.lusor.ai/demos/lusor snapmotion 1080p60.mp4) &lt;p align=&quot;center&quot; &lt;a href=&quot;https://data.lusor.ai/demos/lusor snapmotion 1080p60.mp4&quot; &lt;strong Watch the product video&lt;/strong &lt;/a &lt;/p &lt;p align=&quot;center&quot; — +920 stars today · 2,812 stars · 411 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;![Lusor: Bring agents to mobile. Real Cloud iPhones and Androids. Open Source.](https://data.lusor.ai/demos/lusor snapmotion 1080p60.mp4) &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://data.lusor.ai/demos/lusor snapmotion 1080p60.mp4&amp;quot; &amp;lt;strong Watch the product video&amp;lt;/strong &amp;lt;/a &amp;lt;/p &amp;lt;p align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +920 stars today · ⭐ &lt;b&gt;2,812&lt;/b&gt; stars · 🍴 &lt;b&gt;411&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/lusor-ai/lusor&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>sergebulaev/linkedin-skills</title>
-      <link>https://github.com/sergebulaev/linkedin-skills</link>
-      <guid isPermaLink="true">https://github.com/sergebulaev/linkedin-skills</guid>
-      <pubDate>Tue, 29 Dec 2026 06:24:01 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;img src=&quot;assets/linkedin skills hero.png&quot; alt=&quot;12 Claude Code and Codex skills for LinkedIn marketing — open source, MIT licensed&quot; width=&quot;900&quot; / &lt;/p LinkedIn Marketing Skills for Claude Code and Codex &lt;p align=&quot;center&quot; — +910 stars today · 9,121 stars · 1,204 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;assets/linkedin skills hero.png&amp;quot; alt=&amp;quot;12 Claude Code and Codex skills for LinkedIn marketing — open source, MIT licensed&amp;quot; width=&amp;quot;900&amp;quot; / &amp;lt;/p LinkedIn Marketing Skills for Claude Code and Codex &amp;lt;p align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +910 stars today · ⭐ &lt;b&gt;9,121&lt;/b&gt; stars · 🍴 &lt;b&gt;1,204&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/sergebulaev/linkedin-skills&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 05:30:08 GMT</pubDate>
+      <description>Agent Sprite Forge Languages: English 繁體中文 简体中文 日本語 한국어 Français Tiếng Việt &lt;p align=&quot;center&quot; &lt;img src=&quot;./src/banner.png&quot; alt=&quot;Agent Sprite Forge banner&quot; width=&quot;900&quot; / &lt;/p &lt;p align=&quot;center&quot; — +2,086 stars today · 13,535 stars · 1,101 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;Agent Sprite Forge Languages: English 繁體中文 简体中文 日本語 한국어 Français Tiếng Việt &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;./src/banner.png&amp;quot; alt=&amp;quot;Agent Sprite Forge banner&amp;quot; width=&amp;quot;900&amp;quot; / &amp;lt;/p &amp;lt;p align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +2,086 stars today · ⭐ &lt;b&gt;13,535&lt;/b&gt; stars · 🍴 &lt;b&gt;1,101&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/0x0funky/agent-sprite-forge&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>thisnick/agent-wechat</title>
       <link>https://github.com/thisnick/agent-wechat</link>
       <guid isPermaLink="true">https://github.com/thisnick/agent-wechat</guid>
-      <pubDate>Tue, 29 Dec 2026 06:24:01 GMT</pubDate>
-      <description>Agent WeChat English 简体中文 &lt;a href=&quot;https://trendshift.io/repositories/202471&quot; &lt;img src=&quot;https://trendshift.io/api/badge/repositories/202471&quot; alt=&quot;thisnick/agent wechat on Trendshift&quot; width=&quot;250&quot; height=&quot;55&quot; &lt;/a Open source WeChat client alternative for desktop, AI agents, and automation. — +841 stars today · 4,211 stars · 1,814 forks · Language: Rust</description>
-      <content:encoded>&lt;p&gt;Agent WeChat English 简体中文 &amp;lt;a href=&amp;quot;https://trendshift.io/repositories/202471&amp;quot; &amp;lt;img src=&amp;quot;https://trendshift.io/api/badge/repositories/202471&amp;quot; alt=&amp;quot;thisnick/agent wechat on Trendshift&amp;quot; width=&amp;quot;250&amp;quot; height=&amp;quot;55&amp;quot; &amp;lt;/a Open source WeChat client alternative for desktop, AI agents, and automation.&lt;/p&gt;&lt;p&gt;🔥 +841 stars today · ⭐ &lt;b&gt;4,211&lt;/b&gt; stars · 🍴 &lt;b&gt;1,814&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/thisnick/agent-wechat&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 05:30:08 GMT</pubDate>
+      <description>Agent WeChat English 简体中文 &lt;a href=&quot;https://trendshift.io/repositories/202471&quot; &lt;img src=&quot;https://trendshift.io/api/badge/repositories/202471&quot; alt=&quot;thisnick/agent wechat on Trendshift&quot; width=&quot;250&quot; height=&quot;55&quot; &lt;/a Open source WeChat client alternative for desktop, AI agents, and automation. — +1,877 stars today · 5,391 stars · 2,207 forks · Language: Rust</description>
+      <content:encoded>&lt;p&gt;Agent WeChat English 简体中文 &amp;lt;a href=&amp;quot;https://trendshift.io/repositories/202471&amp;quot; &amp;lt;img src=&amp;quot;https://trendshift.io/api/badge/repositories/202471&amp;quot; alt=&amp;quot;thisnick/agent wechat on Trendshift&amp;quot; width=&amp;quot;250&amp;quot; height=&amp;quot;55&amp;quot; &amp;lt;/a Open source WeChat client alternative for desktop, AI agents, and automation.&lt;/p&gt;&lt;p&gt;🔥 +1,877 stars today · ⭐ &lt;b&gt;5,391&lt;/b&gt; stars · 🍴 &lt;b&gt;2,207&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/thisnick/agent-wechat&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>NVIDIA/warp</title>
-      <link>https://github.com/NVIDIA/warp</link>
-      <guid isPermaLink="true">https://github.com/NVIDIA/warp</guid>
-      <pubDate>Tue, 29 Dec 2026 06:24:01 GMT</pubDate>
-      <description>![PyPI version](https://badge.fury.io/py/warp lang) ![License](https://opensource.org/license/Apache 2.0) ![Downloads](https://pepy.tech/projects/warp lang) ![codecov](https://codecov.io/github/NVIDIA/warp) NVIDIA Warp Documentation Changelog — +680 stars today · 8,823 stars · 875 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;![PyPI version](https://badge.fury.io/py/warp lang) ![License](https://opensource.org/license/Apache 2.0) ![Downloads](https://pepy.tech/projects/warp lang) ![codecov](https://codecov.io/github/NVIDIA/warp) NVIDIA Warp Documentation Changelog&lt;/p&gt;&lt;p&gt;🔥 +680 stars today · ⭐ &lt;b&gt;8,823&lt;/b&gt; stars · 🍴 &lt;b&gt;875&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/NVIDIA/warp&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>Panniantong/Agent-Reach</title>
+      <link>https://github.com/Panniantong/Agent-Reach</link>
+      <guid isPermaLink="true">https://github.com/Panniantong/Agent-Reach</guid>
+      <pubDate>Wed, 30 Dec 2026 05:30:08 GMT</pubDate>
+      <description>&lt;h1 align=&quot;center&quot; 👁️ Agent Reach&lt;/h1 &lt;p align=&quot;center&quot; &lt;strong 让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题&lt;/strong &lt;/p &lt;p align=&quot;center&quot; 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent&lt;br — +1,676 stars today · 130,587 stars · 11,718 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; 👁️ Agent Reach&amp;lt;/h1 &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;strong 让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题&amp;lt;/strong &amp;lt;/p &amp;lt;p align=&amp;quot;center&amp;quot; 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent&amp;lt;br&lt;/p&gt;&lt;p&gt;🔥 +1,676 stars today · ⭐ &lt;b&gt;130,587&lt;/b&gt; stars · 🍴 &lt;b&gt;11,718&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Panniantong/Agent-Reach&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>google/or-tools</title>
-      <link>https://github.com/google/or-tools</link>
-      <guid isPermaLink="true">https://github.com/google/or-tools</guid>
-      <pubDate>Tue, 29 Dec 2026 06:24:01 GMT</pubDate>
-      <description>OR Tools Google Optimization Tools ![PyPI version](https://pypi.org/project/ortools/) ![PyPI download](https://pypi.org/project/ortools/ files) \ ![NuGet version](https://www.nuget.org/packages/Google.OrTools) ![NuGet download](https://www.nuget.org/packages/Google.OrTools) — +605 stars today · 16,694 stars · 2,801 forks · Language: C++</description>
-      <content:encoded>&lt;p&gt;OR Tools Google Optimization Tools ![PyPI version](https://pypi.org/project/ortools/) ![PyPI download](https://pypi.org/project/ortools/ files) \ ![NuGet version](https://www.nuget.org/packages/Google.OrTools) ![NuGet download](https://www.nuget.org/packages/Google.OrTools)&lt;/p&gt;&lt;p&gt;🔥 +605 stars today · ⭐ &lt;b&gt;16,694&lt;/b&gt; stars · 🍴 &lt;b&gt;2,801&lt;/b&gt; forks · &lt;b&gt;C++&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/google/or-tools&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>Thysrael/Horizon</title>
+      <link>https://github.com/Thysrael/Horizon</link>
+      <guid isPermaLink="true">https://github.com/Thysrael/Horizon</guid>
+      <pubDate>Wed, 30 Dec 2026 05:30:08 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;h1 🌅 Horizon&lt;/h1 &lt;p &lt;strong Enjoy the News itself. Leave others to Horizon&lt;/strong &lt;/p — +1,197 stars today · 24,041 stars · 3,103 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;h1 🌅 Horizon&amp;lt;/h1 &amp;lt;p &amp;lt;strong Enjoy the News itself. Leave others to Horizon&amp;lt;/strong &amp;lt;/p&lt;/p&gt;&lt;p&gt;🔥 +1,197 stars today · ⭐ &lt;b&gt;24,041&lt;/b&gt; stars · 🍴 &lt;b&gt;3,103&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Thysrael/Horizon&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>yushui2022/Moltskin-Browser</title>
-      <link>https://github.com/yushui2022/Moltskin-Browser</link>
-      <guid isPermaLink="true">https://github.com/yushui2022/Moltskin-Browser</guid>
-      <pubDate>Tue, 29 Dec 2026 06:24:01 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;picture &lt;img src=&quot;docs/logo wordmark.svg&quot; width=&quot;280&quot; alt=&quot;Moltskin&quot; &lt;/picture Open Source Anti Detect Fingerprint Browser for Multi Account &amp; AI Agents &lt;p — +532 stars today · 1,859 stars · 296 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;img src=&amp;quot;docs/logo wordmark.svg&amp;quot; width=&amp;quot;280&amp;quot; alt=&amp;quot;Moltskin&amp;quot; &amp;lt;/picture Open Source Anti Detect Fingerprint Browser for Multi Account &amp;amp; AI Agents &amp;lt;p&lt;/p&gt;&lt;p&gt;🔥 +532 stars today · ⭐ &lt;b&gt;1,859&lt;/b&gt; stars · 🍴 &lt;b&gt;296&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/yushui2022/Moltskin-Browser&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <title>mattpocock/skills</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <guid isPermaLink="true">https://github.com/mattpocock/skills</guid>
+      <pubDate>Wed, 30 Dec 2026 05:30:08 GMT</pubDate>
+      <description>&lt;p &lt;a href=&quot;https://www.aihero.dev/s/skills newsletter&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://res.cloudinary.com/total typescript/image/upload/v1777382277/skills repo dark 2x.png&quot; — +1,134 stars today · 361,178 stars · 30,561 forks · Language: Shell</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p &amp;lt;a href=&amp;quot;https://www.aihero.dev/s/skills newsletter&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;https://res.cloudinary.com/total typescript/image/upload/v1777382277/skills repo dark 2x.png&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +1,134 stars today · ⭐ &lt;b&gt;361,178&lt;/b&gt; stars · 🍴 &lt;b&gt;30,561&lt;/b&gt; forks · &lt;b&gt;Shell&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/mattpocock/skills&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>HeyPuter/everything</title>
+      <link>https://github.com/HeyPuter/everything</link>
+      <guid isPermaLink="true">https://github.com/HeyPuter/everything</guid>
+      <pubDate>Wed, 30 Dec 2026 05:30:08 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;img src=&quot;assets/everything.png&quot; width=&quot;300&quot; alt=&quot;Everything&quot; &lt;/p &lt;h3 align=&quot;center&quot; The world’s software. Rebuilt, and open sourced.&lt;/h3 — +692 stars today · 17,931 stars · 1,713 forks · Language: JavaScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;assets/everything.png&amp;quot; width=&amp;quot;300&amp;quot; alt=&amp;quot;Everything&amp;quot; &amp;lt;/p &amp;lt;h3 align=&amp;quot;center&amp;quot; The world’s software. Rebuilt, and open sourced.&amp;lt;/h3&lt;/p&gt;&lt;p&gt;🔥 +692 stars today · ⭐ &lt;b&gt;17,931&lt;/b&gt; stars · 🍴 &lt;b&gt;1,713&lt;/b&gt; forks · &lt;b&gt;JavaScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/HeyPuter/everything&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>pbakaus/impeccable</title>
+      <link>https://github.com/pbakaus/impeccable</link>
+      <guid isPermaLink="true">https://github.com/pbakaus/impeccable</guid>
+      <pubDate>Wed, 30 Dec 2026 05:30:08 GMT</pubDate>
+      <description>Impeccable The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with critique and audit . From your project root: npx impeccable install — +561 stars today · 133,216 stars · 8,159 forks · Language: Rust</description>
+      <content:encoded>&lt;p&gt;Impeccable The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what&amp;#x27;s there, creates what&amp;#x27;s new, and checks the result with critique and audit . From your project root: npx impeccable install&lt;/p&gt;&lt;p&gt;🔥 +561 stars today · ⭐ &lt;b&gt;133,216&lt;/b&gt; stars · 🍴 &lt;b&gt;8,159&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/pbakaus/impeccable&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>NousResearch/hermes-agent</title>
+      <link>https://github.com/NousResearch/hermes-agent</link>
+      <guid isPermaLink="true">https://github.com/NousResearch/hermes-agent</guid>
+      <pubDate>Wed, 30 Dec 2026 05:30:08 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://hermesagent.com/&quot; &lt;img src=&quot;assets/banner.png&quot; alt=&quot;Hermes Agent&quot; width=&quot;100%&quot; &lt;/a &lt;/p &lt;h1 align=&quot;center&quot; Hermes Agent ☤&lt;/h1 &lt;p align=&quot;center&quot; &lt;strong The self improving AI agent from &lt;a href=&quot;https://nousresearch.com&quot; Nous Research&lt;/a &lt;/strong — +390 stars today · 277,660 stars · 63,854 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://hermesagent.com/&amp;quot; &amp;lt;img src=&amp;quot;assets/banner.png&amp;quot; alt=&amp;quot;Hermes Agent&amp;quot; width=&amp;quot;100%&amp;quot; &amp;lt;/a &amp;lt;/p &amp;lt;h1 align=&amp;quot;center&amp;quot; Hermes Agent ☤&amp;lt;/h1 &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;strong The self improving AI agent from &amp;lt;a href=&amp;quot;https://nousresearch.com&amp;quot; Nous Research&amp;lt;/a &amp;lt;/strong&lt;/p&gt;&lt;p&gt;🔥 +390 stars today · ⭐ &lt;b&gt;277,660&lt;/b&gt; stars · 🍴 &lt;b&gt;63,854&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/NousResearch/hermes-agent&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>shinyobjectz/raea</title>
+      <link>https://github.com/shinyobjectz/raea</link>
+      <guid isPermaLink="true">https://github.com/shinyobjectz/raea</guid>
+      <pubDate>Wed, 30 Dec 2026 05:30:08 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://renderanything.ai&quot; &lt;img src=&quot;.github/readme/banner.webp&quot; width=&quot;100%&quot; alt=&quot;Render Anything. Make more. Learn faster. Videos, graphics and games, with your AI agent.&quot; &lt;/a &lt;/p &lt;p align=&quot;center&quot; &lt;a href=&quot; get it&quot; &lt;b Install&lt;/b &lt;/a · — +295 stars today · 8,161 stars · 614 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://renderanything.ai&amp;quot; &amp;lt;img src=&amp;quot;.github/readme/banner.webp&amp;quot; width=&amp;quot;100%&amp;quot; alt=&amp;quot;Render Anything. Make more. Learn faster. Videos, graphics and games, with your AI agent.&amp;quot; &amp;lt;/a &amp;lt;/p &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot; get it&amp;quot; &amp;lt;b Install&amp;lt;/b &amp;lt;/a ·&lt;/p&gt;&lt;p&gt;🔥 +295 stars today · ⭐ &lt;b&gt;8,161&lt;/b&gt; stars · 🍴 &lt;b&gt;614&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/shinyobjectz/raea&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>infiniflow/ragflow</title>
+      <link>https://github.com/infiniflow/ragflow</link>
+      <guid isPermaLink="true">https://github.com/infiniflow/ragflow</guid>
+      <pubDate>Wed, 30 Dec 2026 05:30:08 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://cloud.ragflow.io/&quot; &lt;img src=&quot;https://raw.githubusercontent.com/infiniflow/ragflow/main/web/src/assets/logo with text.svg&quot; width=&quot;520&quot; alt=&quot;ragflow logo&quot; &lt;/a &lt;/div &lt;p align=&quot;center&quot; — +280 stars today · 96,809 stars · 11,871 forks · Language: Go</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://cloud.ragflow.io/&amp;quot; &amp;lt;img src=&amp;quot;https://raw.githubusercontent.com/infiniflow/ragflow/main/web/src/assets/logo with text.svg&amp;quot; width=&amp;quot;520&amp;quot; alt=&amp;quot;ragflow logo&amp;quot; &amp;lt;/a &amp;lt;/div &amp;lt;p align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +280 stars today · ⭐ &lt;b&gt;96,809&lt;/b&gt; stars · 🍴 &lt;b&gt;11,871&lt;/b&gt; forks · &lt;b&gt;Go&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/infiniflow/ragflow&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
