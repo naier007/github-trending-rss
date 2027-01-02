@@ -7,96 +7,128 @@
     <language>zh-CN</language>
     <generator>github-trending-rss/1.0.0</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Fri, 01 Jan 2027 05:52:51 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:21:16 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <atom:link rel="self" type="application/rss+xml" href="https://raw.githubusercontent.com/naier007/github-trending-rss/main/feed.xml"/>
     <item>
       <title>physicsdolphin/nv-uefi-unlocker</title>
       <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
       <guid isPermaLink="true">https://github.com/physicsdolphin/nv-uefi-unlocker</guid>
-      <pubDate>Fri, 01 Jan 2027 05:52:51 GMT</pubDate>
-      <description>nv uefi unlocker 之 老黄刀法回退器 · 常见问题 FAQ UPDATE:2026/12/31 UTC+8 GTX 1650（TU106 版 1f0a ）解锁成满血 TU106：14→36 SM（CUDA 核心 +157%）、7→18 TPC、3/3 GPC；Tensor / RT 阵列随 SM 全部恢复，Tensor 路径从死到活（HMMA 0.79→45.41/61.43 TFLOPS；Cyberpunk DLSS/RT ×1.39–3.54）——GTX 变 RTX！（ 449） — +1,774 stars today · 8,037 stars · 565 forks · Language: Rust</description>
-      <content:encoded>&lt;p&gt;nv uefi unlocker 之 老黄刀法回退器 · 常见问题 FAQ UPDATE:2026/12/31 UTC+8 GTX 1650（TU106 版 1f0a ）解锁成满血 TU106：14→36 SM（CUDA 核心 +157%）、7→18 TPC、3/3 GPC；Tensor / RT 阵列随 SM 全部恢复，Tensor 路径从死到活（HMMA 0.79→45.41/61.43 TFLOPS；Cyberpunk DLSS/RT ×1.39–3.54）——GTX 变 RTX！（ 449）&lt;/p&gt;&lt;p&gt;🔥 +1,774 stars today · ⭐ &lt;b&gt;8,037&lt;/b&gt; stars · 🍴 &lt;b&gt;565&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/physicsdolphin/nv-uefi-unlocker&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Sat, 02 Jan 2027 05:21:16 GMT</pubDate>
+      <description>nv uefi unlocker 之 老黄刀法回退器 · 常见问题 FAQ · 文档导航 · Wiki UPDATE:2026/12/31 UTC+8 GTX 1650（TU106 版 1f0a ）解锁成满血 TU106：14→36 SM（CUDA 核心 +157%）、7→18 TPC、3/3 GPC；Tensor / RT 阵列随 SM 全部恢复，Tensor 路径从死到活（HMMA 0.79→45.41/61.43 TFLOPS；Cyberpunk DLSS/RT ×1.39–3.54）——GTX 变 RTX！（ 449） — +1,564 stars today · 9,921 stars · 660 forks · Language: Rust</description>
+      <content:encoded>&lt;p&gt;nv uefi unlocker 之 老黄刀法回退器 · 常见问题 FAQ · 文档导航 · Wiki UPDATE:2026/12/31 UTC+8 GTX 1650（TU106 版 1f0a ）解锁成满血 TU106：14→36 SM（CUDA 核心 +157%）、7→18 TPC、3/3 GPC；Tensor / RT 阵列随 SM 全部恢复，Tensor 路径从死到活（HMMA 0.79→45.41/61.43 TFLOPS；Cyberpunk DLSS/RT ×1.39–3.54）——GTX 变 RTX！（ 449）&lt;/p&gt;&lt;p&gt;🔥 +1,564 stars today · ⭐ &lt;b&gt;9,921&lt;/b&gt; stars · 🍴 &lt;b&gt;660&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/physicsdolphin/nv-uefi-unlocker&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>mattpocock/skills</title>
       <link>https://github.com/mattpocock/skills</link>
       <guid isPermaLink="true">https://github.com/mattpocock/skills</guid>
-      <pubDate>Fri, 01 Jan 2027 05:52:51 GMT</pubDate>
-      <description>&lt;p &lt;a href=&quot;https://www.aihero.dev/s/skills newsletter&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://res.cloudinary.com/total typescript/image/upload/v1777382277/skills repo dark 2x.png&quot; — +1,489 stars today · 363,784 stars · 30,763 forks · Language: Shell</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p &amp;lt;a href=&amp;quot;https://www.aihero.dev/s/skills newsletter&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;https://res.cloudinary.com/total typescript/image/upload/v1777382277/skills repo dark 2x.png&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +1,489 stars today · ⭐ &lt;b&gt;363,784&lt;/b&gt; stars · 🍴 &lt;b&gt;30,763&lt;/b&gt; forks · &lt;b&gt;Shell&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/mattpocock/skills&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>0x0funky/agent-sprite-forge</title>
-      <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <guid isPermaLink="true">https://github.com/0x0funky/agent-sprite-forge</guid>
-      <pubDate>Fri, 01 Jan 2027 05:52:51 GMT</pubDate>
-      <description>Agent Sprite Forge Languages: English 繁體中文 简体中文 日本語 한국어 Français Tiếng Việt Türkçe &lt;p align=&quot;center&quot; &lt;img src=&quot;./src/banner.png&quot; alt=&quot;Agent Sprite Forge banner&quot; width=&quot;900&quot; / &lt;/p &lt;p align=&quot;center&quot; — +1,260 stars today · 16,135 stars · 1,309 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;Agent Sprite Forge Languages: English 繁體中文 简体中文 日本語 한국어 Français Tiếng Việt Türkçe &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;./src/banner.png&amp;quot; alt=&amp;quot;Agent Sprite Forge banner&amp;quot; width=&amp;quot;900&amp;quot; / &amp;lt;/p &amp;lt;p align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +1,260 stars today · ⭐ &lt;b&gt;16,135&lt;/b&gt; stars · 🍴 &lt;b&gt;1,309&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/0x0funky/agent-sprite-forge&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Sat, 02 Jan 2027 05:21:16 GMT</pubDate>
+      <description>&lt;p &lt;a href=&quot;https://www.aihero.dev/s/skills newsletter&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://res.cloudinary.com/total typescript/image/upload/v1777382277/skills repo dark 2x.png&quot; — +1,051 stars today · 365,112 stars · 30,862 forks · Language: Shell</description>
+      <content:encoded>&lt;p&gt;&amp;lt;p &amp;lt;a href=&amp;quot;https://www.aihero.dev/s/skills newsletter&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;https://res.cloudinary.com/total typescript/image/upload/v1777382277/skills repo dark 2x.png&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +1,051 stars today · ⭐ &lt;b&gt;365,112&lt;/b&gt; stars · 🍴 &lt;b&gt;30,862&lt;/b&gt; forks · &lt;b&gt;Shell&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/mattpocock/skills&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>firecrawl/firecrawl</title>
       <link>https://github.com/firecrawl/firecrawl</link>
       <guid isPermaLink="true">https://github.com/firecrawl/firecrawl</guid>
-      <pubDate>Fri, 01 Jan 2027 05:52:51 GMT</pubDate>
-      <description>&lt;h3 align=&quot;center&quot; &lt;a name=&quot;readme top&quot; &lt;/a &lt;img src=&quot;https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawl logo.png&quot; height=&quot;200&quot; &lt;/h3 — +1,189 stars today · 227,541 stars · 11,866 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;&amp;lt;h3 align=&amp;quot;center&amp;quot; &amp;lt;a name=&amp;quot;readme top&amp;quot; &amp;lt;/a &amp;lt;img src=&amp;quot;https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawl logo.png&amp;quot; height=&amp;quot;200&amp;quot; &amp;lt;/h3&lt;/p&gt;&lt;p&gt;🔥 +1,189 stars today · ⭐ &lt;b&gt;227,541&lt;/b&gt; stars · 🍴 &lt;b&gt;11,866&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/firecrawl/firecrawl&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>opendatalab/MinerU</title>
-      <link>https://github.com/opendatalab/MinerU</link>
-      <guid isPermaLink="true">https://github.com/opendatalab/MinerU</guid>
-      <pubDate>Fri, 01 Jan 2027 05:52:51 GMT</pubDate>
-      <description>name: mineru — +968 stars today · 90,730 stars · 7,283 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;name: mineru&lt;/p&gt;&lt;p&gt;🔥 +968 stars today · ⭐ &lt;b&gt;90,730&lt;/b&gt; stars · 🍴 &lt;b&gt;7,283&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/opendatalab/MinerU&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>bytedance/deer-flow</title>
-      <link>https://github.com/bytedance/deer-flow</link>
-      <guid isPermaLink="true">https://github.com/bytedance/deer-flow</guid>
-      <pubDate>Fri, 01 Jan 2027 05:52:51 GMT</pubDate>
-      <description>English 中文 日本語 Français Русский Português 한국어 ![Python](backend/pyproject.toml) ![Node.js](Makefile) ![License: MIT](LICENSE) — +376 stars today · 88,392 stars · 12,662 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;English 中文 日本語 Français Русский Português 한국어 ![Python](backend/pyproject.toml) ![Node.js](Makefile) ![License: MIT](LICENSE)&lt;/p&gt;&lt;p&gt;🔥 +376 stars today · ⭐ &lt;b&gt;88,392&lt;/b&gt; stars · 🍴 &lt;b&gt;12,662&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/bytedance/deer-flow&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>shinyobjectz/raea</title>
-      <link>https://github.com/shinyobjectz/raea</link>
-      <guid isPermaLink="true">https://github.com/shinyobjectz/raea</guid>
-      <pubDate>Fri, 01 Jan 2027 05:52:51 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://renderanything.ai&quot; &lt;img src=&quot;.github/readme/banner.webp&quot; width=&quot;100%&quot; alt=&quot;Render Anything. Make more. Learn faster. Videos, graphics and games, with your AI agent.&quot; &lt;/a &lt;/p &lt;p align=&quot;center&quot; &lt;a href=&quot; get it&quot; &lt;b Install&lt;/b &lt;/a · — +318 stars today · 9,789 stars · 700 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;&amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot;https://renderanything.ai&amp;quot; &amp;lt;img src=&amp;quot;.github/readme/banner.webp&amp;quot; width=&amp;quot;100%&amp;quot; alt=&amp;quot;Render Anything. Make more. Learn faster. Videos, graphics and games, with your AI agent.&amp;quot; &amp;lt;/a &amp;lt;/p &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot; get it&amp;quot; &amp;lt;b Install&amp;lt;/b &amp;lt;/a ·&lt;/p&gt;&lt;p&gt;🔥 +318 stars today · ⭐ &lt;b&gt;9,789&lt;/b&gt; stars · 🍴 &lt;b&gt;700&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/shinyobjectz/raea&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>OpenBMB/MiniCPM-o</title>
-      <link>https://github.com/OpenBMB/MiniCPM-o</link>
-      <guid isPermaLink="true">https://github.com/OpenBMB/MiniCPM-o</guid>
-      <pubDate>Fri, 01 Jan 2027 05:52:51 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;a href=&quot; minicpm o 55&quot; &lt;img src=&quot;./assets/minicpmo5dot5/minicpm o 5 5.png&quot; alt=&quot;MiniCPM o 5.5 · Native full duplex omni modal agent model, 35B A3B MoE&quot; width=&quot;100%&quot; &lt;/a &lt;p align=&quot;center&quot; — +213 stars today · 28,122 stars · 2,214 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot; minicpm o 55&amp;quot; &amp;lt;img src=&amp;quot;./assets/minicpmo5dot5/minicpm o 5 5.png&amp;quot; alt=&amp;quot;MiniCPM o 5.5 · Native full duplex omni modal agent model, 35B A3B MoE&amp;quot; width=&amp;quot;100%&amp;quot; &amp;lt;/a &amp;lt;p align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +213 stars today · ⭐ &lt;b&gt;28,122&lt;/b&gt; stars · 🍴 &lt;b&gt;2,214&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/OpenBMB/MiniCPM-o&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>KeygraphHQ/shannon</title>
-      <link>https://github.com/KeygraphHQ/shannon</link>
-      <guid isPermaLink="true">https://github.com/KeygraphHQ/shannon</guid>
-      <pubDate>Fri, 01 Jan 2027 05:52:51 GMT</pubDate>
-      <description>[!NOTE] Git worktrees, run limits and OpenAI cyber access checks: scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. &lt;div align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;./assets/github banner dark.png&quot; — +207 stars today · 56,084 stars · 6,623 forks · Language: TypeScript</description>
-      <content:encoded>&lt;p&gt;[!NOTE] Git worktrees, run limits and OpenAI cyber access checks: scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. &amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;./assets/github banner dark.png&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +207 stars today · ⭐ &lt;b&gt;56,084&lt;/b&gt; stars · 🍴 &lt;b&gt;6,623&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/KeygraphHQ/shannon&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Sat, 02 Jan 2027 05:21:16 GMT</pubDate>
+      <description>&lt;h3 align=&quot;center&quot; &lt;a name=&quot;readme top&quot; &lt;/a &lt;img src=&quot;https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawl logo.png&quot; height=&quot;200&quot; &lt;/h3 — +909 stars today · 228,539 stars · 11,928 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;h3 align=&amp;quot;center&amp;quot; &amp;lt;a name=&amp;quot;readme top&amp;quot; &amp;lt;/a &amp;lt;img src=&amp;quot;https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawl logo.png&amp;quot; height=&amp;quot;200&amp;quot; &amp;lt;/h3&lt;/p&gt;&lt;p&gt;🔥 +909 stars today · ⭐ &lt;b&gt;228,539&lt;/b&gt; stars · 🍴 &lt;b&gt;11,928&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/firecrawl/firecrawl&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>soxoj/maigret</title>
       <link>https://github.com/soxoj/maigret</link>
       <guid isPermaLink="true">https://github.com/soxoj/maigret</guid>
-      <pubDate>Fri, 01 Jan 2027 05:52:51 GMT</pubDate>
-      <description>Maigret &lt;div align=&quot;center&quot; &lt;div &lt;a href=&quot;https://pypi.org/project/maigret/&quot; &lt;img alt=&quot;PyPI version badge for Maigret&quot; src=&quot;https://img.shields.io/pypi/v/maigret?style=flat square&quot; / &lt;/a — +152 stars today · 43,088 stars · 3,585 forks · Language: Python</description>
-      <content:encoded>&lt;p&gt;Maigret &amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;div &amp;lt;a href=&amp;quot;https://pypi.org/project/maigret/&amp;quot; &amp;lt;img alt=&amp;quot;PyPI version badge for Maigret&amp;quot; src=&amp;quot;https://img.shields.io/pypi/v/maigret?style=flat square&amp;quot; / &amp;lt;/a&lt;/p&gt;&lt;p&gt;🔥 +152 stars today · ⭐ &lt;b&gt;43,088&lt;/b&gt; stars · 🍴 &lt;b&gt;3,585&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/soxoj/maigret&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Sat, 02 Jan 2027 05:21:16 GMT</pubDate>
+      <description>Maigret &lt;div align=&quot;center&quot; &lt;div &lt;a href=&quot;https://pypi.org/project/maigret/&quot; &lt;img alt=&quot;PyPI version badge for Maigret&quot; src=&quot;https://img.shields.io/pypi/v/maigret?style=flat square&quot; / &lt;/a — +684 stars today · 43,902 stars · 3,637 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;Maigret &amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;div &amp;lt;a href=&amp;quot;https://pypi.org/project/maigret/&amp;quot; &amp;lt;img alt=&amp;quot;PyPI version badge for Maigret&amp;quot; src=&amp;quot;https://img.shields.io/pypi/v/maigret?style=flat square&amp;quot; / &amp;lt;/a&lt;/p&gt;&lt;p&gt;🔥 +684 stars today · ⭐ &lt;b&gt;43,902&lt;/b&gt; stars · 🍴 &lt;b&gt;3,637&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/soxoj/maigret&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>KeygraphHQ/shannon</title>
+      <link>https://github.com/KeygraphHQ/shannon</link>
+      <guid isPermaLink="true">https://github.com/KeygraphHQ/shannon</guid>
+      <pubDate>Sat, 02 Jan 2027 05:21:16 GMT</pubDate>
+      <description>[!NOTE] Git worktrees, run limits and OpenAI cyber access checks: scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. &lt;div align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;./assets/github banner dark.png&quot; — +444 stars today · 56,541 stars · 6,660 forks · Language: TypeScript</description>
+      <content:encoded>&lt;p&gt;[!NOTE] Git worktrees, run limits and OpenAI cyber access checks: scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. &amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;./assets/github banner dark.png&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +444 stars today · ⭐ &lt;b&gt;56,541&lt;/b&gt; stars · 🍴 &lt;b&gt;6,660&lt;/b&gt; forks · &lt;b&gt;TypeScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/KeygraphHQ/shannon&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>DavidHDev/react-bits</title>
+      <link>https://github.com/DavidHDev/react-bits</link>
+      <guid isPermaLink="true">https://github.com/DavidHDev/react-bits</guid>
+      <pubDate>Sat, 02 Jan 2027 05:21:16 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;br / &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;src/assets/logos/reactbits gh white.svg&quot; &lt;source media=&quot;(prefers color scheme: light)&quot; srcset=&quot;src/assets/logos/reactbits gh black.svg&quot; — +397 stars today · 56,867 stars · 2,968 forks · Language: JavaScript</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;br / &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;src/assets/logos/reactbits gh white.svg&amp;quot; &amp;lt;source media=&amp;quot;(prefers color scheme: light)&amp;quot; srcset=&amp;quot;src/assets/logos/reactbits gh black.svg&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +397 stars today · ⭐ &lt;b&gt;56,867&lt;/b&gt; stars · 🍴 &lt;b&gt;2,968&lt;/b&gt; forks · &lt;b&gt;JavaScript&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/DavidHDev/react-bits&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>OpenBMB/MiniCPM-o</title>
+      <link>https://github.com/OpenBMB/MiniCPM-o</link>
+      <guid isPermaLink="true">https://github.com/OpenBMB/MiniCPM-o</guid>
+      <pubDate>Sat, 02 Jan 2027 05:21:16 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;a href=&quot; minicpm o 55&quot; &lt;img src=&quot;./assets/minicpmo5dot5/minicpm o 5 5.png&quot; alt=&quot;MiniCPM o 5.5 · Native full duplex omni modal agent model, 35B A3B MoE&quot; width=&quot;100%&quot; &lt;/a &lt;p align=&quot;center&quot; — +362 stars today · 28,426 stars · 2,234 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;a href=&amp;quot; minicpm o 55&amp;quot; &amp;lt;img src=&amp;quot;./assets/minicpmo5dot5/minicpm o 5 5.png&amp;quot; alt=&amp;quot;MiniCPM o 5.5 · Native full duplex omni modal agent model, 35B A3B MoE&amp;quot; width=&amp;quot;100%&amp;quot; &amp;lt;/a &amp;lt;p align=&amp;quot;center&amp;quot;&lt;/p&gt;&lt;p&gt;🔥 +362 stars today · ⭐ &lt;b&gt;28,426&lt;/b&gt; stars · 🍴 &lt;b&gt;2,234&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/OpenBMB/MiniCPM-o&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>hatchet-dev/hatchet</title>
       <link>https://github.com/hatchet-dev/hatchet</link>
       <guid isPermaLink="true">https://github.com/hatchet-dev/hatchet</guid>
-      <pubDate>Fri, 01 Jan 2027 05:52:51 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; &lt;a href =&quot;https://hatchet.run?utm source=github&amp;utm campaign=readme&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;./assets/hatchet logo dark.svg&quot; &lt;img width=&quot;200&quot; alt=&quot;Hatchet Logo&quot; src=&quot;./assets/hatchet logo light.svg&quot; &lt;/picture — +35 stars today · 8,832 stars · 601 forks · Language: Go</description>
-      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;a href =&amp;quot;https://hatchet.run?utm source=github&amp;amp;utm campaign=readme&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;./assets/hatchet logo dark.svg&amp;quot; &amp;lt;img width=&amp;quot;200&amp;quot; alt=&amp;quot;Hatchet Logo&amp;quot; src=&amp;quot;./assets/hatchet logo light.svg&amp;quot; &amp;lt;/picture&lt;/p&gt;&lt;p&gt;🔥 +35 stars today · ⭐ &lt;b&gt;8,832&lt;/b&gt; stars · 🍴 &lt;b&gt;601&lt;/b&gt; forks · &lt;b&gt;Go&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/hatchet-dev/hatchet&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Sat, 02 Jan 2027 05:21:16 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;a href =&quot;https://hatchet.run?utm source=github&amp;utm campaign=readme&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;./assets/hatchet logo dark.svg&quot; &lt;img width=&quot;200&quot; alt=&quot;Hatchet Logo&quot; src=&quot;./assets/hatchet logo light.svg&quot; &lt;/picture — +309 stars today · 9,204 stars · 625 forks · Language: Go</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;a href =&amp;quot;https://hatchet.run?utm source=github&amp;amp;utm campaign=readme&amp;quot; &amp;lt;picture &amp;lt;source media=&amp;quot;(prefers color scheme: dark)&amp;quot; srcset=&amp;quot;./assets/hatchet logo dark.svg&amp;quot; &amp;lt;img width=&amp;quot;200&amp;quot; alt=&amp;quot;Hatchet Logo&amp;quot; src=&amp;quot;./assets/hatchet logo light.svg&amp;quot; &amp;lt;/picture&lt;/p&gt;&lt;p&gt;🔥 +309 stars today · ⭐ &lt;b&gt;9,204&lt;/b&gt; stars · 🍴 &lt;b&gt;625&lt;/b&gt; forks · &lt;b&gt;Go&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/hatchet-dev/hatchet&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>unslothai/unsloth</title>
+      <link>https://github.com/unslothai/unsloth</link>
+      <guid isPermaLink="true">https://github.com/unslothai/unsloth</guid>
+      <pubDate>Sat, 02 Jan 2027 05:21:16 GMT</pubDate>
+      <description>&lt;h1 align=&quot;center&quot; style=&quot;margin:0;&quot; &lt;a href=&quot;https://unsloth.ai/docs gh light mode only&quot; &lt;img alt=&quot;Unsloth logo&quot; src=&quot;https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png&quot; height=&quot;76&quot; style=&quot;max width:100%;&quot; &lt;/a — +200 stars today · 86,669 stars · 8,137 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;h1 align=&amp;quot;center&amp;quot; style=&amp;quot;margin:0;&amp;quot; &amp;lt;a href=&amp;quot;https://unsloth.ai/docs gh light mode only&amp;quot; &amp;lt;img alt=&amp;quot;Unsloth logo&amp;quot; src=&amp;quot;https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png&amp;quot; height=&amp;quot;76&amp;quot; style=&amp;quot;max width:100%;&amp;quot; &amp;lt;/a&lt;/p&gt;&lt;p&gt;🔥 +200 stars today · ⭐ &lt;b&gt;86,669&lt;/b&gt; stars · 🍴 &lt;b&gt;8,137&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/unslothai/unsloth&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>huggingface/speech-to-speech</title>
+      <link>https://github.com/huggingface/speech-to-speech</link>
+      <guid isPermaLink="true">https://github.com/huggingface/speech-to-speech</guid>
+      <pubDate>Sat, 02 Jan 2027 05:21:16 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;div &amp;nbsp;&lt;/div &lt;img src=&quot;https://raw.githubusercontent.com/huggingface/speech to speech/main/logo.png&quot; width=&quot;600&quot;/ Speech To Speech: Build voice agents with open source models &lt;p — +195 stars today · 14,846 stars · 1,819 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;div &amp;amp;nbsp;&amp;lt;/div &amp;lt;img src=&amp;quot;https://raw.githubusercontent.com/huggingface/speech to speech/main/logo.png&amp;quot; width=&amp;quot;600&amp;quot;/ Speech To Speech: Build voice agents with open source models &amp;lt;p&lt;/p&gt;&lt;p&gt;🔥 +195 stars today · ⭐ &lt;b&gt;14,846&lt;/b&gt; stars · 🍴 &lt;b&gt;1,819&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/huggingface/speech-to-speech&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>NVIDIA/SkillEvaluator</title>
+      <link>https://github.com/NVIDIA/SkillEvaluator</link>
+      <guid isPermaLink="true">https://github.com/NVIDIA/SkillEvaluator</guid>
+      <pubDate>Sat, 02 Jan 2027 05:21:16 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; !SkillEvaluator &lt;h4 Evaluate and improve AI agent skills and plugins: quality, security, overlap, compatibility, and real impact across agents&lt;/h4 ![License](LICENSE) ![Python](https://www.python.org/) ![PyPI](https://pypi.org/project/skillevaluator/) — +177 stars today · 6,005 stars · 528 forks · Language: Python</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; !SkillEvaluator &amp;lt;h4 Evaluate and improve AI agent skills and plugins: quality, security, overlap, compatibility, and real impact across agents&amp;lt;/h4 ![License](LICENSE) ![Python](https://www.python.org/) ![PyPI](https://pypi.org/project/skillevaluator/)&lt;/p&gt;&lt;p&gt;🔥 +177 stars today · ⭐ &lt;b&gt;6,005&lt;/b&gt; stars · 🍴 &lt;b&gt;528&lt;/b&gt; forks · &lt;b&gt;Python&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/NVIDIA/SkillEvaluator&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>LadybirdBrowser/ladybird</title>
+      <link>https://github.com/LadybirdBrowser/ladybird</link>
+      <guid isPermaLink="true">https://github.com/LadybirdBrowser/ladybird</guid>
+      <pubDate>Sat, 02 Jan 2027 05:21:16 GMT</pubDate>
+      <description>Ladybird Ladybird is a truly independent web browser, using a novel engine based on web standards. [!IMPORTANT] Ladybird is alpha software, so some websites won’t work, and it will crash sometimes. When that happens, tell us! You can report a broken site from inside the browser. — +161 stars today · 73,687 stars · 3,564 forks · Language: Rust</description>
+      <content:encoded>&lt;p&gt;Ladybird Ladybird is a truly independent web browser, using a novel engine based on web standards. [!IMPORTANT] Ladybird is alpha software, so some websites won’t work, and it will crash sometimes. When that happens, tell us! You can report a broken site from inside the browser.&lt;/p&gt;&lt;p&gt;🔥 +161 stars today · ⭐ &lt;b&gt;73,687&lt;/b&gt; stars · 🍴 &lt;b&gt;3,564&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/LadybirdBrowser/ladybird&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>google/osv-scanner</title>
+      <link>https://github.com/google/osv-scanner</link>
+      <guid isPermaLink="true">https://github.com/google/osv-scanner</guid>
+      <pubDate>Sat, 02 Jan 2027 05:21:16 GMT</pubDate>
+      <description>&lt;picture &lt;source srcset=&quot;/docs/images/osv scanner full logo darkmode.svg&quot; media=&quot;(prefers color scheme: dark)&quot; &lt;! markdown link check disable next line &lt;img src=&quot;/docs/images/osv scanner full logo lightmode.svg&quot; &lt;/picture — +144 stars today · 12,715 stars · 983 forks · Language: Go</description>
+      <content:encoded>&lt;p&gt;&amp;lt;picture &amp;lt;source srcset=&amp;quot;/docs/images/osv scanner full logo darkmode.svg&amp;quot; media=&amp;quot;(prefers color scheme: dark)&amp;quot; &amp;lt;! markdown link check disable next line &amp;lt;img src=&amp;quot;/docs/images/osv scanner full logo lightmode.svg&amp;quot; &amp;lt;/picture&lt;/p&gt;&lt;p&gt;🔥 +144 stars today · ⭐ &lt;b&gt;12,715&lt;/b&gt; stars · 🍴 &lt;b&gt;983&lt;/b&gt; forks · &lt;b&gt;Go&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/google/osv-scanner&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>t8y2/motty</title>
+      <link>https://github.com/t8y2/motty</link>
+      <guid isPermaLink="true">https://github.com/t8y2/motty</guid>
+      <pubDate>Sat, 02 Jan 2027 05:21:16 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; &lt;p English &lt;a href=&quot;README.zh CN.md&quot; 简体中文&lt;/a &lt;a href=&quot;README.ja.md&quot; 日本語&lt;/a &lt;a href=&quot;README.ru.md&quot; Русский&lt;/a &lt;/p &lt;p &lt;a href=&quot;https://qm.qq.com/cgi bin/qm/qr?k=&amp;group code=1131573299&quot; &lt;img src=&quot;assets/badge qq.svg&quot; alt=&quot;QQ 群 1131573299&quot; / &lt;/a — +124 stars today · 7,045 stars · 638 forks · Language: Go</description>
+      <content:encoded>&lt;p&gt;&amp;lt;div align=&amp;quot;center&amp;quot; &amp;lt;p English &amp;lt;a href=&amp;quot;README.zh CN.md&amp;quot; 简体中文&amp;lt;/a &amp;lt;a href=&amp;quot;README.ja.md&amp;quot; 日本語&amp;lt;/a &amp;lt;a href=&amp;quot;README.ru.md&amp;quot; Русский&amp;lt;/a &amp;lt;/p &amp;lt;p &amp;lt;a href=&amp;quot;https://qm.qq.com/cgi bin/qm/qr?k=&amp;amp;group code=1131573299&amp;quot; &amp;lt;img src=&amp;quot;assets/badge qq.svg&amp;quot; alt=&amp;quot;QQ 群 1131573299&amp;quot; / &amp;lt;/a&lt;/p&gt;&lt;p&gt;🔥 +124 stars today · ⭐ &lt;b&gt;7,045&lt;/b&gt; stars · 🍴 &lt;b&gt;638&lt;/b&gt; forks · &lt;b&gt;Go&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/t8y2/motty&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>AlexsJones/llmfit</title>
+      <link>https://github.com/AlexsJones/llmfit</link>
+      <guid isPermaLink="true">https://github.com/AlexsJones/llmfit</guid>
+      <pubDate>Sat, 02 Jan 2027 05:21:16 GMT</pubDate>
+      <description>llmfit &lt;p align=&quot;center&quot; &lt;img src=&quot;assets/icon.svg&quot; alt=&quot;llmfit icon&quot; width=&quot;128&quot; height=&quot;128&quot; &lt;/p &lt;p align=&quot;center&quot; &lt;b English&lt;/b · — +45 stars today · 42,548 stars · 2,816 forks · Language: Rust</description>
+      <content:encoded>&lt;p&gt;llmfit &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;img src=&amp;quot;assets/icon.svg&amp;quot; alt=&amp;quot;llmfit icon&amp;quot; width=&amp;quot;128&amp;quot; height=&amp;quot;128&amp;quot; &amp;lt;/p &amp;lt;p align=&amp;quot;center&amp;quot; &amp;lt;b English&amp;lt;/b ·&lt;/p&gt;&lt;p&gt;🔥 +45 stars today · ⭐ &lt;b&gt;42,548&lt;/b&gt; stars · 🍴 &lt;b&gt;2,816&lt;/b&gt; forks · &lt;b&gt;Rust&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/AlexsJones/llmfit&quot;&gt;View on GitHub&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
